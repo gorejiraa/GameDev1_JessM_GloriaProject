@@ -38,7 +38,7 @@ public class TimingVisualizer : MonoBehaviour
         }
     }
 
-    private void GetOffset(int offset) 
+    private void GetOffset(int offset, int vis) 
     {
         _offset = offset;
     }

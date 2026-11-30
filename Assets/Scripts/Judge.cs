@@ -92,6 +92,13 @@ public class Judge : MonoBehaviour
         _nextCorrectInput = input;
     }
 
+    public double GetCalibrationProximity(double inputTime, int visualOffset) 
+    {
+        double expectedInputTime = GameManager.Instance.Metronome.BeatTimeMs(_targetBeat) + visualOffset;
+        double songInputTime = GameManager.Instance.Music.RealtimeToSongMs(inputTime);
+        return songInputTime - expectedInputTime;
+    }
+
     public void ReceiveInput(int input, double inputTime)
     {
         if (!_inputReceived) 

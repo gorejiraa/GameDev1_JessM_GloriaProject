@@ -13,6 +13,7 @@ public class MusicController : MonoBehaviour
 
     private readonly HashSet<AudioClip> _loadedAudio = new HashSet<AudioClip>();
     private Coroutine _previewRoutine;
+    private Coroutine _playRoutine;
 
     private double _songStartDsp;
     private double _lastDsp;
@@ -43,15 +44,22 @@ public class MusicController : MonoBehaviour
         }
     }
 
-    public void PlaySong()
+    private IEnumerator PlayRoutine(AudioClip clip)
     {
-        if (AudioSource.clip == null) return;
-        AudioSource.Stop();
-        AudioSource.pitch = 1f;
-        _playingMusic = true;
-        AudioSource.time = 0;
+        if (clip.loadState == AudioDataLoadState.Unloaded) clip.LoadAudioData();
+        while (clip.loadState == AudioDataLoadState.Loading) yield return null;
+        if (clip.loadState != AudioDataLoadState.Loaded) yield break;
 
-        if (AudioSource.clip.loadState != AudioDataLoadState.Loaded) 
+        Debug.Log("Song loaded");
+
+        _loadedAudio.Add(clip);
+        AudioSource.clip = clip;
+        AudioSource.pitch = 1f;
+        AudioSource.time = 0;
+        _playingMusic = true;
+        _playRoutine = null;
+
+        if (AudioSource.clip.loadState != AudioDataLoadState.Loaded)
         {
             Debug.LogWarning("Song not fully loaded: the start will be late and the clock will be off.");
         }
@@ -62,8 +70,12 @@ public class MusicController : MonoBehaviour
 
     public void PlaySong(AudioClip clip) 
     {
-        AudioSource.clip = clip;
-        PlaySong();
+        Debug.Log("Attempting to play song: " + clip.name);
+
+        if (clip == null) return;
+        if (_playRoutine != null) StopCoroutine(_playRoutine);
+        AudioSource.Stop();
+        _playRoutine = StartCoroutine(PlayRoutine(clip));
     }
 
     public void PreviewSong(AudioClip clip, float startTime, float delay = 0.4f)
@@ -122,7 +134,7 @@ public class MusicController : MonoBehaviour
 
     public double SongTimeInSeconds()
     {
-        return AudioSettings.dspTime - _songStartDsp; ;
+        return AudioSettings.dspTime - _songStartDsp;
     }
 
     private void ToggleMusic(bool toggle) 

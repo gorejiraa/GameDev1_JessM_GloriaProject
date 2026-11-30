@@ -25,6 +25,7 @@ public class GameManager : MonoBehaviour
 
     public OffsetCalculator OffsetCalculator;
     public int InputOffset = 0;
+    public int VisualOffset = 0;
     public int TimingWindow = 160;
     private bool _calibrating = false;
     private bool _firstTimePlaying = true;
@@ -68,6 +69,7 @@ public class GameManager : MonoBehaviour
         _currentTrack = track;
 
         SetTrackDetails(track);
+        Music.PlaySong(track.Song);
 
         StartGameplay();
 
@@ -84,7 +86,6 @@ public class GameManager : MonoBehaviour
 
     public void StartGameplay() 
     {
-        Music.PlaySong();
         Metronome.ToggleGameplay(true);
     }
 
@@ -130,12 +131,13 @@ public class GameManager : MonoBehaviour
         UIManager.ToggleFirstTimePopup(false);
         UIManager.ToggleOffsetCalculationPanel(true);
         UIManager.ToggleDisplayOffsetCalculation(false);
-        StartGameplay();
+        StartTrack(track);
     }
 
-    public void OnCompleteOffsetCalculation(int offset) 
+    public void OnCompleteOffsetCalculation(int inputOffset, int visualOffset) 
     {
-        InputOffset = offset;
+        InputOffset = inputOffset;
+        VisualOffset = visualOffset;
         OffsetCalculator.gameObject.SetActive(false);
         UIManager.ToggleDisplayOffsetCalculation(true);
         _calibrating = false;
@@ -234,14 +236,16 @@ public class GameManager : MonoBehaviour
 
     public void SaveOffset()
     {
-        PlayerPrefs.SetInt("GeneralOffset", InputOffset);
+        PlayerPrefs.SetInt("InputOffset", InputOffset);
+        PlayerPrefs.SetInt("VisualOffset", VisualOffset);
 
         PlayerPrefs.Save();
     }
 
     public void LoadSettings()
     {
-        InputOffset = PlayerPrefs.GetInt("GeneralOffset", 0);
+        InputOffset = PlayerPrefs.GetInt("InputOffset", 0);
+        InputOffset = PlayerPrefs.GetInt("VisualOffset", 0);
         _firstTimePlaying = PlayerPrefs.GetInt("FirstTimePlaying", 0) == 0;
     }
 }

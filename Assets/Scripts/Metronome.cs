@@ -112,6 +112,11 @@ public class Metronome : MonoBehaviour
         return GameManager.Instance.Music.SongTimeToDspTime((_audio.NextBeat) / 1000);
     }
 
+    public void ShiftJudgeDelta(double delta) 
+    {
+        _judge.Shift(delta);
+    }
+
     private class WindowClock
     {
         public event Action<int> Opened;     
@@ -156,6 +161,11 @@ public class Metronome : MonoBehaviour
                 ActiveBeat = -1;
                 Closed?.Invoke();
             }
+        }
+
+        public void Shift(double delta) 
+        {
+            NextBeat += delta;
         }
     }
 }

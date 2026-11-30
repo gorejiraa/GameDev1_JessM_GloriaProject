@@ -110,7 +110,7 @@ public class Choreographer : MonoBehaviour
             {
                 // Demo the beat using pattern[CurrentPatternBeat]
                 OnBeatDemo.Invoke((int)_currentPattern[_currentPatternBeat]);
-                float noteHitTime = (float)GameManager.Instance.Metronome.BeatTimeMs(_activeBeat + _currentPatternLength);
+                float noteHitTime = (float)GameManager.Instance.Metronome.BeatTimeMs(_activeBeat + _currentPatternLength) - GameManager.Instance.VisualOffset;
                 SpawnNote(noteHitTime, (Note)_currentPattern[_currentPatternBeat]);
 
                 if (_debugMessages) Debug.Log($"Demo: {_currentPattern[_currentPatternBeat]} (Bar {_currentPatternBeat + 1}/{_currentPatternLength})");

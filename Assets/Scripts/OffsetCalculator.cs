@@ -4,24 +4,44 @@ using System.Linq;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 public class OffsetCalculator : MonoBehaviour
 {
-    public static event Action<int> Complete;
+    public static event Action<int, int> Complete;
 
     public Track CalculationTrack;
     public GameObject OffsetDialogueBox;
+    public GameObject PhaseOnePanel;
+    public GameObject PhaseTwoPanel;
     public TextMeshProUGUI OffsetDialogueText;
+    public TextMeshProUGUI VisualOffsetText;
+    public List<Image> VisualizerImages;
 
     [SerializeField] private int _inputsNeeded = 10;
-    private List<int> _proximityReads = new List<int>();
+    private List<double> _proximityReads = new List<double>();
 
     [SerializeField] private bool _debugMessages = false;
+    private int _phase = 0;
+    private int _visImageIndex = 0;
+    private int _tempVisualOffset = 0;
+
+    private void Start()
+    {
+        Metronome.OnJudgeWindowOpened += FlashImageEnable;
+        Metronome.OnJudgeWindowClosed += FlashImageDisable;
+    }
 
     private void OnEnable()
     {
         Debug.Log("offset calculator enabled");
+        _visImageIndex = 0;
+        _tempVisualOffset = 0;
+        _phase = 1;
         OffsetDialogueBox.SetActive(true);
+        PhaseOnePanel.SetActive(true);
+        PhaseTwoPanel.SetActive(false);
+        UpdateVisualOffsetText();
     }
 
     private void OnDisable()
@@ -31,16 +51,15 @@ public class OffsetCalculator : MonoBehaviour
 
     public void OnBeatPress(InputAction.CallbackContext context)
     {
-        if (!context.started || _proximityReads.Count >= _inputsNeeded) return;
+        if (!context.started || _proximityReads.Count >= _inputsNeeded || _phase != 2) return;
 
-        double songMs = GameManager.Instance.Music.RealtimeToSongMs(context.time);
-        int proximity = GameManager.Instance.Metronome.GetProximityToNearestBeat(songMs);
+        double proximity = GameManager.Instance.Judge.GetCalibrationProximity(context.time, _tempVisualOffset);
 
         _proximityReads.Add(proximity);
 
         if (_proximityReads.Count >= _inputsNeeded) 
         {
-            Complete?.Invoke(GetOffsetAverageInt());
+            Complete?.Invoke(GetOffsetAverageInt(), _tempVisualOffset);
             OffsetDialogueText.SetText("This is your input offset! If it doesn't seem correct, try recalibrating again!");
         }
     }
@@ -78,6 +97,41 @@ public class OffsetCalculator : MonoBehaviour
         if (_debugMessages) Debug.Log($"Average after trimming: ({average})");
 
         return average;
+    }
+
+    private void FlashImageEnable(int beat) 
+    {
+        VisualizerImages[_visImageIndex].color = Color.yellow;
+    }
+
+    private void FlashImageDisable() 
+    {
+        VisualizerImages[_visImageIndex].color = Color.white;
+
+        _visImageIndex += 1;
+        if (_visImageIndex >= VisualizerImages.Count)
+        {
+            _visImageIndex = 0;
+        }
+    }
+
+    public void ShiftJudge(int i) 
+    {
+        GameManager.Instance.Metronome.ShiftJudgeDelta(i);
+        _tempVisualOffset += i;
+        UpdateVisualOffsetText();
+    }
+
+    public void UpdateVisualOffsetText() 
+    {
+        VisualOffsetText.text = $"{(_tempVisualOffset > 0 ? "+" : "")}{_tempVisualOffset}";
+    }
+
+    public void CompletePhaseOne() 
+    {
+        _phase = 2;
+        PhaseOnePanel.SetActive(false);
+        PhaseTwoPanel.SetActive(true);
     }
 
     public void Reset()
