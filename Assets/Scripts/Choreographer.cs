@@ -16,7 +16,6 @@ public enum ChoreographerState
 public class Choreographer : MonoBehaviour
 {
     public static event Action<int> OnBeatDemo;
-    public static event Action<int> OnBeatListen;
     public static event Action OnSwitchToDemoState;
     public static event Action OnSwitchToListenState;
     public static event Action OnEndListenPhase;
@@ -109,11 +108,9 @@ public class Choreographer : MonoBehaviour
         {
             if (_activeBeat == _nextDemoBeat)
             {
-                OnBeatListen.Invoke(0);
-
                 // Demo the beat using pattern[CurrentPatternBeat]
                 OnBeatDemo.Invoke((int)_currentPattern[_currentPatternBeat]);
-                float noteHitTime = (float)GameManager.Instance.Metronome.GetTimingOfSpecificBeatInMs(_activeBeat+_currentPatternLength);
+                float noteHitTime = (float)GameManager.Instance.Metronome.BeatTimeMs(_activeBeat + _currentPatternLength);
                 SpawnNote(noteHitTime, (Note)_currentPattern[_currentPatternBeat]);
 
                 if (_debugMessages) Debug.Log($"Demo: {_currentPattern[_currentPatternBeat]} (Bar {_currentPatternBeat + 1}/{_currentPatternLength})");
@@ -127,6 +124,7 @@ public class Choreographer : MonoBehaviour
                 _nextDemoBeat += _currentPatternLength;
                 _currentPatternBeat = 0;
                 _state = ChoreographerState.Listening;
+                GameManager.Instance.Judge.SetListenPhase(_currentPattern, _nextListenBeat);
                 OnSwitchToListenState?.Invoke();
             }
         }
@@ -137,7 +135,6 @@ public class Choreographer : MonoBehaviour
                 OnBeatDemo.Invoke(-1);
 
                 // Tell judge to listen for pattern[CurrentBeatPattern]
-                OnBeatListen.Invoke((int)_currentPattern[_currentPatternBeat]);
                 if (_debugMessages) Debug.Log($"Listening for: {_currentPattern[_currentPatternBeat]} (Bar {_currentPatternBeat + 1}/{_currentPatternLength})");
 
                 _nextListenBeat++;

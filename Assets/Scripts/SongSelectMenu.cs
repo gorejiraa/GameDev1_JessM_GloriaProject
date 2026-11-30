@@ -42,18 +42,24 @@ public class SongSelectMenu : MonoBehaviour
 
     public void OnStart() 
     {
+        if (Songs[_trackIndex].Song.loadState != AudioDataLoadState.Loaded) return;
+
         GameManager.Instance.StartTrack(Songs[_trackIndex]);
     }
 
     public void OnBack() 
     {
         GameManager.Instance.ToggleSongSelect(false);
+
+        GameManager.Instance.Music.UnloadSongsExcept(null);
     }
 
     public void DisplaySongDetails() 
     {
         TitleText.text = Songs[_trackIndex].Name;
         DifficultyText.text = $"{Songs[_trackIndex].Difficulty.ToString()}\n{Songs[_trackIndex].BPM.ToString()} BPM";
+
+        GameManager.Instance.Music.PreviewSong(Songs[_trackIndex].Song, 30f);
 
         switch (Songs[_trackIndex].Difficulty) 
         {

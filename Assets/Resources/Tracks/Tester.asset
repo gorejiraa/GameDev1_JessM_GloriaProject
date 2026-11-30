@@ -12,9 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 74dedcd54da02394a892896cb1029da0, type: 3}
   m_Name: Tester
   m_EditorClassIdentifier: Assembly-CSharp::Track
+  Name: 
+  Difficulty: 0
   Song: {fileID: 8300000, guid: bc17756ee45b64f419e5d06fa1cc8ef8, type: 3}
   BPM: 129
-  Offset: -238
+  Offset: 0
   GameplayStartBeat: 80
   BeatsInBar: 4
   HalfBeatsEnabled: 0
+  EnemyHealth: 10
+  PlayerHealth: 5
+  Tutorial: 0
+  RandomPatterns: 1
+  OrderedPatterns: 
+  Dialogue: []

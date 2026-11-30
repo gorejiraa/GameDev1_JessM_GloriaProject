@@ -57,14 +57,6 @@ public class VisualDemo : MonoBehaviour
         transform.localScale = baseScale * Math.Max((1.2f - (Math.Abs(proximity) / (float)GameManager.Instance.Metronome.TimingWindowMargin) / 5), 1);
     }
 
-    public void StartButton() 
-    {
-        GameManager.Instance.Music.PlaySong();
-        GameManager.Instance.Metronome.ResetValues();
-
-        proximityReads.Clear();
-    }
-
     public void OnBeatPress(InputAction.CallbackContext context) 
     {
         if (!context.started) return;

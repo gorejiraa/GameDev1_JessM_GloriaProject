@@ -19,6 +19,7 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameObject _offsetCalculationPanel;
     [SerializeField] private GameObject _offsetCalculationDetailsPanel;
     [SerializeField] private TextMeshProUGUI _offsetDisplayText;
+    [SerializeField] private GameObject _firstTimePopupPanel;
 
     [Header("Audio")]
     public AudioClip DefaultClickSound;
@@ -175,5 +176,10 @@ public class UIManager : MonoBehaviour
     public void ToggleMainMenu(bool toggle) 
     {
         _menuPanel.SetActive(toggle);
+    }
+
+    public void ToggleFirstTimePopup(bool toggle) 
+    {
+        _firstTimePopupPanel.SetActive(toggle);
     }
 }

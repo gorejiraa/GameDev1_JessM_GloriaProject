@@ -31,9 +31,10 @@ public class OffsetCalculator : MonoBehaviour
 
     public void OnBeatPress(InputAction.CallbackContext context)
     {
-        if (!context.started) return;
+        if (!context.started || _proximityReads.Count >= _inputsNeeded) return;
 
-        int proximity = GameManager.Instance.Metronome.GetProximityToNearestBeat();
+        double songMs = GameManager.Instance.Music.RealtimeToSongMs(context.time);
+        int proximity = GameManager.Instance.Metronome.GetProximityToNearestBeat(songMs);
 
         _proximityReads.Add(proximity);
 

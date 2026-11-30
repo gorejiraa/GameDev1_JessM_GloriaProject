@@ -1,57 +1,115 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class MusicController : MonoBehaviour
 {
-    public AudioSource audioSource;
-    [SerializeField] private float pitchReduction = 1f;
-    [SerializeField] private double leadInSeconds = 0.25;
-    [SerializeField] private AudioClip TitleScreenMusic;
-    private bool PlayingMusic = true;
-    [SerializeField] private bool Debugging = false;
+    public AudioSource AudioSource;
+    [SerializeField] private float _pitchReduction = 1f;
+    [SerializeField] private double _leadInSeconds = 0.25;
+    [SerializeField] private AudioClip _titleScreenMusic;
+    private bool _playingMusic = true;
+    [SerializeField] private bool _debugging = false;
 
-    private double songStartDsp;
-    private double lastDsp;
-    private double lastDspRealtime;
+    private readonly HashSet<AudioClip> _loadedAudio = new HashSet<AudioClip>();
+    private Coroutine _previewRoutine;
+
+    private double _songStartDsp;
+    private double _lastDsp;
+    private double _lastDspRealtime;
 
     public void Start()
     {
-        audioSource = GetComponent<AudioSource>();
-        audioSource.clip = TitleScreenMusic;
+        AudioSource = GetComponent<AudioSource>();
+        AudioSource.clip = _titleScreenMusic;
         GameManager.ToggleMusic += ToggleMusic;
     }
 
     private void Update()
     {
-        if (Debugging) return;
-
-        if (PlayingMusic)
+        if (_debugging)
         {
-            audioSource.pitch = Mathf.Min(1f, audioSource.pitch + Time.deltaTime * pitchReduction);
+            Debug.Log($"audio {AudioSource.time:F3}s  vs clock {SongTimeInSeconds():F3}s");
+            return;
+        }
+
+        if (_playingMusic)
+        {
+            AudioSource.pitch = Mathf.Min(1f, AudioSource.pitch + Time.deltaTime * _pitchReduction);
         }
         else 
         {
-            audioSource.pitch = Mathf.Max(0f, audioSource.pitch - Time.deltaTime * pitchReduction);
+            AudioSource.pitch = Mathf.Max(0f, AudioSource.pitch - Time.deltaTime * _pitchReduction);
         }
     }
 
-    public void PlaySong() 
+    public void PlaySong()
     {
-        if (audioSource.clip == null) return;
+        if (AudioSource.clip == null) return;
+        AudioSource.Stop();
+        AudioSource.pitch = 1f;
+        _playingMusic = true;
+        AudioSource.time = 0;
 
-        audioSource.pitch = 1f;
-        PlayingMusic = true;
-        audioSource.time = 0;
+        if (AudioSource.clip.loadState != AudioDataLoadState.Loaded) 
+        {
+            Debug.LogWarning("Song not fully loaded: the start will be late and the clock will be off.");
+        }
 
-        songStartDsp = AudioSettings.dspTime + leadInSeconds;
-        if (!audioSource.isPlaying) audioSource.PlayScheduled(songStartDsp);
+        _songStartDsp = AudioSettings.dspTime + _leadInSeconds;
+        AudioSource.PlayScheduled(_songStartDsp);
+    }
+
+    public void PlaySong(AudioClip clip) 
+    {
+        AudioSource.clip = clip;
+        PlaySong();
+    }
+
+    public void PreviewSong(AudioClip clip, float startTime, float delay = 0.4f)
+    {
+        if (_previewRoutine != null) StopCoroutine(_previewRoutine);
+        AudioSource.Stop();
+        _previewRoutine = StartCoroutine(PreviewRoutine(clip, startTime, delay));
+    }
+
+    private IEnumerator PreviewRoutine(AudioClip clip, float startTime, float delay)
+    {
+        yield return new WaitForSecondsRealtime(delay);
+
+        if (clip.loadState == AudioDataLoadState.Unloaded) clip.LoadAudioData();
+        while (clip.loadState == AudioDataLoadState.Loading) yield return null;
+        if (clip.loadState != AudioDataLoadState.Loaded) yield break;
+
+        _loadedAudio.Add(clip);
+        AudioSource.clip = clip;
+        AudioSource.pitch = 1f;
+        AudioSource.time = Mathf.Min(startTime, clip.length - 1f);
+        AudioSource.Play();
+        _previewRoutine = null;
+    }
+
+    public void UnloadSongsExcept(AudioClip keep)
+    {
+        if (AudioSource.clip != keep && _loadedAudio.Contains(AudioSource.clip))
+        {
+            AudioSource.Stop();
+        }
+
+        foreach (AudioClip clip in _loadedAudio) 
+        {
+            if (clip != keep) clip.UnloadAudioData();
+        }
+            
+        _loadedAudio.RemoveWhere(c => c != keep);
     }
 
     public float SongTimeInMilliseconds() 
     {
-        if (!audioSource.isPlaying) return 0f;
+        if (!AudioSource.isPlaying) return 0f;
 
         // Current hardware time minus the start hardware time equals elapsed seconds
-        double elapsedSeconds = AudioSettings.dspTime - songStartDsp;
+        double elapsedSeconds = AudioSettings.dspTime - _songStartDsp;
 
         // Convert to milliseconds
         return (float)(elapsedSeconds * 1000.0);
@@ -59,30 +117,29 @@ public class MusicController : MonoBehaviour
 
     public double SongTimeToDspTime(double songTime) 
     {
-        return songStartDsp + songTime;
+        return _songStartDsp + songTime;
     }
 
     public double SongTimeInSeconds()
     {
-        return AudioSettings.dspTime - songStartDsp; ;
+        return AudioSettings.dspTime - _songStartDsp; ;
     }
 
     private void ToggleMusic(bool toggle) 
     {
-        PlayingMusic = toggle;
+        _playingMusic = toggle;
     }
 
     public void PlayMenuMusic() 
     {
-        audioSource.clip = TitleScreenMusic;
-        PlaySong();
+        PlaySong(_titleScreenMusic);
     }
 
     public double RealtimeToSongMs(double realtime)
     {
         double dsp = AudioSettings.dspTime;
-        if (dsp != lastDsp) { lastDsp = dsp; lastDspRealtime = Time.realtimeSinceStartupAsDouble; }
-        double dspAtThatTime = lastDsp + (realtime - lastDspRealtime);
-        return (dspAtThatTime - songStartDsp) * 1000.0;
+        if (dsp != _lastDsp) { _lastDsp = dsp; _lastDspRealtime = Time.realtimeSinceStartupAsDouble; }
+        double dspAtThatTime = _lastDsp + (realtime - _lastDspRealtime);
+        return (dspAtThatTime - _songStartDsp) * 1000.0;
     }
 }

@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Drawing;
 using UnityEngine;
 
@@ -21,7 +22,11 @@ public class Judge : MonoBehaviour
     [SerializeField] private int _perfectRange;
     [SerializeField] private int _greatRange;
 
+    private List<Note> _phase = new List<Note>();
+    private int _phaseFirstBeat;
+
     private double _lastInputProximity;
+    private int _targetBeat;
     private bool _inputReceived = false;
     private bool _ranValidation = false;
     private bool _successfulSequence = true;
@@ -40,11 +45,41 @@ public class Judge : MonoBehaviour
     {
         _audioSource = GetComponent<AudioSource>();
 
-        Choreographer.OnBeatListen += SetNextInput;
         PlayerController.OnPlayerAction += ReceiveInput;
-        Metronome.OnBeatWindowClosed += ValidateLastInput;
-        Choreographer.OnEndListenPhase += EndSequenceCheck;
+        Metronome.OnJudgeWindowOpened += OnWindowOpened;
+        Metronome.OnJudgeWindowClosed += OnWindowClosed;
         GameManager.ResetGameState += ResetState;
+    }
+
+    public void SetListenPhase(List<Note> pattern, int firstBeat)
+    {
+        _phase = new List<Note>(pattern);
+        _phaseFirstBeat = firstBeat;
+    }
+
+    private void OnWindowOpened(int beat)
+    {
+        _targetBeat = beat;
+        int i = beat - _phaseFirstBeat;
+
+        int inputNote = 0;
+
+        if (i >= 0 && i < _phase.Count)
+        {
+            inputNote = (int)_phase[i];
+        }
+
+        SetNextInput(inputNote);
+    }
+
+    private void OnWindowClosed()
+    {
+        ValidateLastInput();
+        if (_phase.Count > 0 && _targetBeat - _phaseFirstBeat == _phase.Count - 1)
+        {
+            OnSequenceEnd?.Invoke(_successfulSequence);
+            _successfulSequence = true;
+        }
     }
 
     public void SetNextInput(int input) 
@@ -63,8 +98,9 @@ public class Judge : MonoBehaviour
         {
             if (_debugMessages) Debug.Log($"Judge received player input: {(Note)input}");
 
+            double expectedInputTime = GameManager.Instance.Metronome.BeatTimeMs(_targetBeat) + GameManager.Instance.InputOffset;
             double songInputTime = GameManager.Instance.Music.RealtimeToSongMs(inputTime);
-            double inputProximity = songInputTime - (GameManager.Instance.Metronome.ActiveBeatTimeMs() + GameManager.Instance.GeneralOffset);
+            double inputProximity = songInputTime - expectedInputTime;
 
             _lastReceivedInput = input;
             _lastInputProximity = inputProximity;
@@ -95,12 +131,6 @@ public class Judge : MonoBehaviour
         else _audioSource.PlayOneShot(_hitFailureSound);
 
         if (_nextCorrectInput != 0 && _debugMessages) Debug.Log($"Player succeeded note: {valid} (Expected {_nextCorrectInput}, Received {_lastReceivedInput})");
-    }
-
-    private void EndSequenceCheck() 
-    {
-        OnSequenceEnd?.Invoke(_successfulSequence);
-        _successfulSequence = true;
     }
 
     private Judgement GetJudgementFromProximity(double proximity) 

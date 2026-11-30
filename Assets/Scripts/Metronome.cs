@@ -6,6 +6,8 @@ public class Metronome : MonoBehaviour
     public static event Action OnBeatWindowOpened;
     public static event Action OnBeatPassed;
     public static event Action OnBeatWindowClosed;
+    public static event Action<int> OnJudgeWindowOpened;
+    public static event Action OnJudgeWindowClosed;
     public static event Action<int> OnBeatWindowOpenedWithBeat;
     public static event Action<double> OnBeatDurationSet;
 
@@ -15,20 +17,16 @@ public class Metronome : MonoBehaviour
     public double BPM;
     public int BeatsInBar;
     public double TimingWindowMargin = 80;
-    public double Offset;
     public bool HalfBeatsEnabled = false;
 
-    private int _lastBeat;
-    private double _nextBeatPosition;
-    private double _activeBeatStartPos;
-    private double _activeBeatEndPos;
-    private double _firstBeatMs;
-    private bool _beatPassed = false;
+    private readonly WindowClock _audio = new WindowClock();
+    private readonly WindowClock _judge = new WindowClock();
+
+    private double _trackOffsetMs;
 
     [Header("Debug Info")]
     [SerializeField] private double _beatDurationMs;
     [SerializeField] private double _bufferTimeMs = 50;
-    [SerializeField] private int _activeBeat = -1;
 
     public bool GameplayActive { get; private set; } = false;
 
@@ -36,105 +34,67 @@ public class Metronome : MonoBehaviour
     {
         _music = GameManager.Instance.Music;
 
-        ResetValues();
-    }
-
-    public void ResetValues()
-    {
-        _lastBeat = 0;
-        _beatDurationMs = (60 / BPM) * 1000;
-        if (HalfBeatsEnabled) _beatDurationMs /= 2;
-        OnBeatDurationSet?.Invoke(_beatDurationMs / 1000);
-        _nextBeatPosition = _beatDurationMs + Offset;
-        SetNextBeatWindow();
-    }
-
-    public void ResetValues(Track track, int generalOffset, int timingWindow)
-    {
-        BPM = track.BPM;
-        BeatsInBar = track.BeatsInBar;
-        Offset = generalOffset;
-        
-        HalfBeatsEnabled = track.HalfBeatsEnabled;
-        TimingWindowMargin = timingWindow;
-
-        _activeBeat = -1;
-        _lastBeat = 0;
-        _beatDurationMs = (60 / BPM) * 1000;
-        if (HalfBeatsEnabled) _beatDurationMs /= 2;
-        OnBeatDurationSet?.Invoke(_beatDurationMs / 1000);
-        _nextBeatPosition = _beatDurationMs + Offset + track.Offset;
-        _firstBeatMs = _nextBeatPosition;
-
-        if (_beatDurationMs / 2 <= TimingWindowMargin) TimingWindowMargin = _beatDurationMs * 0.5f;
-
-        SetNextBeatWindow();
-    }
-
-    public double GetCurrentBeat() 
-    {
-        double currentSongTime = _music.SongTimeInMilliseconds();
-
-        return currentSongTime / _beatDurationMs;
+        _audio.Opened += beat => 
+        { 
+            OnBeatWindowOpened?.Invoke(); 
+            OnBeatWindowOpenedWithBeat?.Invoke(beat); 
+        };
+        _audio.Passed += () => OnBeatPassed?.Invoke();
+        _audio.Closed += () => OnBeatWindowClosed?.Invoke();
+        _judge.Opened += beat => OnJudgeWindowOpened?.Invoke(beat);
+        _judge.Closed += () => OnJudgeWindowClosed?.Invoke();
     }
 
     public void Update()
     {
         if (!GameplayActive) return;
 
-        double currentPosition = _music.SongTimeInMilliseconds();
-
-        if (_activeBeat == -1) 
-        {
-            // Open the beat timing window
-            if (currentPosition >= _activeBeatStartPos)
-            {
-                _activeBeat = _lastBeat + 1;
-                OnBeatWindowOpened?.Invoke();
-                OnBeatWindowOpenedWithBeat?.Invoke(_activeBeat);
-                _beatPassed = false;
-            }
-        }
-
-        if (currentPosition >= _nextBeatPosition && !_beatPassed) 
-        {
-            OnBeatPassed?.Invoke();
-            _beatPassed = true;
-        }
-
-        // Close the beat timing window
-        if (currentPosition >= _activeBeatEndPos) 
-        {
-            _lastBeat += 1;
-            _nextBeatPosition += _beatDurationMs;
-            _activeBeat = -1;
-            SetNextBeatWindow();
-            OnBeatWindowClosed?.Invoke();
-        }
+        double now = _music.SongTimeInMilliseconds();
+        _audio.Tick(now);
+        _judge.Tick(now);
     }
 
-    private void SetNextBeatWindow() 
+    public void ResetValues(Track track, int inputOffset, int timingWindow)
     {
-        _activeBeatStartPos = _nextBeatPosition - TimingWindowMargin;
-        _activeBeatEndPos = _nextBeatPosition + TimingWindowMargin;
+        BPM = track.BPM;
+        BeatsInBar = track.BeatsInBar;
+        _trackOffsetMs = track.Offset;
+        
+        HalfBeatsEnabled = track.HalfBeatsEnabled;
+        TimingWindowMargin = timingWindow;
+
+        _beatDurationMs = (60 / BPM) * 1000;
+        if (HalfBeatsEnabled) _beatDurationMs /= 2;
+        OnBeatDurationSet?.Invoke(_beatDurationMs / 1000);
+
+        if (_beatDurationMs / 2 <= TimingWindowMargin) TimingWindowMargin = _beatDurationMs * 0.5f;
+
+        _audio.Reset(track.Offset, _beatDurationMs, TimingWindowMargin);
+        _judge.Reset(track.Offset + inputOffset, _beatDurationMs, TimingWindowMargin);
+    }
+
+    public double GetCurrentBeat()
+    {
+        double currentSongTime = _music.SongTimeInMilliseconds();
+
+        return currentSongTime / _beatDurationMs;
     }
 
     public int GetActiveBeat() 
     {
-        return _activeBeat;
+        return _audio.ActiveBeat;
     }
 
-    public double GetTimingOfSpecificBeatInMs(int beat) 
+    public int GetProximityToNearestBeat()
     {
-        return (_beatDurationMs * beat) + Offset;
+        return GetProximityToNearestBeat(_music.SongTimeInMilliseconds());
     }
 
-    public int GetProximityToNearestBeat() 
+    public int GetProximityToNearestBeat(double songTimeMs)
     {
-        double songTimeMs = _music.SongTimeInMilliseconds();
-
-        int beat = (int)Math.Round((songTimeMs - _firstBeatMs) / _beatDurationMs) + 1;
-        return (int)Math.Round((songTimeMs - BeatTimeMs(beat)));
+        if (_beatDurationMs <= 0) return 0;
+        int beat = (int)Math.Round((songTimeMs - _trackOffsetMs) / _beatDurationMs) + 1;
+        return (int)Math.Round(songTimeMs - BeatTimeMs(beat));
     }
 
     public void ToggleGameplay(bool toggle) 
@@ -142,18 +102,61 @@ public class Metronome : MonoBehaviour
         GameplayActive = toggle;
     }
 
-    private double BeatTimeMs(int beat) 
+    public double BeatTimeMs(int beat)
     {
-        return _firstBeatMs + ((beat-1) * _beatDurationMs);
+        return _beatDurationMs * (beat - 1) + _trackOffsetMs;
     }
 
-    public double ActiveBeatTimeMs() 
+    public double NextBeatPositionDspTime()
     {
-        return BeatTimeMs(_activeBeat);
+        return GameManager.Instance.Music.SongTimeToDspTime((_audio.NextBeat) / 1000);
     }
 
-    public double NextBeatPositionDspTime() 
+    private class WindowClock
     {
-        return GameManager.Instance.Music.SongTimeToDspTime(_nextBeatPosition / 1000);
+        public event Action<int> Opened;     
+        public event Action Passed;          
+        public event Action Closed;
+
+        public int ActiveBeat = -1;
+        public double NextBeat;
+
+        private int _lastBeat;
+        private double _dur;
+        private double _margin;
+        private bool _passed;
+
+        public void Reset(double firstBeatMs, double dur, double margin)
+        {
+            _lastBeat = 0; 
+            ActiveBeat = -1; 
+            _passed = false;
+            NextBeat = firstBeatMs; 
+            _dur = dur; 
+            _margin = margin;
+        }
+
+        public void Tick(double now)
+        {
+            if (ActiveBeat == -1 && now >= NextBeat - _margin)
+            {
+                ActiveBeat = _lastBeat + 1;
+                _passed = false;
+                Opened?.Invoke(ActiveBeat);
+            }
+            if (now >= NextBeat && !_passed) 
+            {
+                _passed = true; 
+                Passed?.Invoke(); 
+            }
+            if (now >= NextBeat + _margin)
+            {
+                _lastBeat++; 
+                NextBeat += _dur; 
+                ActiveBeat = -1;
+                Closed?.Invoke();
+            }
+        }
     }
 }
+
