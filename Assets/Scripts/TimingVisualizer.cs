@@ -1,7 +1,4 @@
-using System;
-using UnityEditor.PackageManager.UI;
 using UnityEngine;
-using UnityEngine.Rendering;
 using UnityEngine.UI;
 
 public class TimingVisualizer : MonoBehaviour
