@@ -203,6 +203,8 @@ public class Choreographer : MonoBehaviour
     {
         _currentPattern = new List<Note>(_activePresetPatterns[index].Notes);
 
+        int barLength = _currentPattern.Count < _beatsInBar ? _currentPattern.Count : _beatsInBar;
+
         if (!_activePresetPatterns[index].HalfBeats && GameManager.Instance.Metronome.HalfBeatsEnabled) 
         {
             for (int i = _currentPattern.Count - 1; i >= 0; i--)
@@ -211,7 +213,7 @@ public class Choreographer : MonoBehaviour
             }
         }
 
-        _currentPatternLength = _halfBeats ? _beatsInBar * 2 : _beatsInBar;
+        _currentPatternLength = _halfBeats ? barLength * 2 : barLength;
     }
 
     public void SetActivePatterns(string patternIndexes) 

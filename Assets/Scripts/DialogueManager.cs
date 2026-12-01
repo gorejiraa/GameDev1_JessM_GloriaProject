@@ -159,6 +159,7 @@ public class DialogueManager : MonoBehaviour
     {
         _timedDialogueSections?.Clear();
         _dialogueQueue?.Clear();
+        _audioSource.Stop();
         _showingText = false;
         _dialogueStartTimer = 0;
     }

@@ -19,6 +19,7 @@ public class GameManager : MonoBehaviour
     public DialogueManager DialogueManager;
     public TutorialManager TutorialManager;
     public SongSelectMenu SongSelectMenu;
+    public AudioManager AudioManager;
 
     public PlayerStatus PlayerStatus;
     public EnemyEncounter Enemy;
@@ -55,10 +56,13 @@ public class GameManager : MonoBehaviour
         LoadSettings();
 
         UIManager.ToggleMainMenu(true);
+        UIManager.ToggleSettings(false);
         OffsetCalculator.gameObject.SetActive(false);
         TutorialManager.gameObject.SetActive(false);
         SongSelectMenu.gameObject.SetActive(false);
         DialogueManager.gameObject.SetActive(true);
+
+        LoadVolumeSettings();
 
         UIManager.ToggleFirstTimePopup(_firstTimePlaying);
         PlayerPrefs.SetInt("FirstTimePlaying", 1);
@@ -94,11 +98,8 @@ public class GameManager : MonoBehaviour
 
     public void StartTutorial() 
     {
-        Track tutorialTrack = Instantiate(Resources.Load<Track>("Tracks/Tutorial"));
-
-        SetTrackDetails(tutorialTrack);
-
-        StartTrack(tutorialTrack);
+        SetTrackDetails(TutorialManager.TutorialTrack);
+        StartTrack(TutorialManager.TutorialTrack);
         EnableGameplayUI(false);
     }
 
@@ -121,12 +122,14 @@ public class GameManager : MonoBehaviour
         VisualOffset = 0;
         Calibrating = true;
 
+        UIManager.ToggleOffsetCalculationPanel(true);
+        UIManager.ToggleFirstTimePopup(false);
+        UIManager.ToggleDisplayOffsetCalculation(false);
+        UIManager.ToggleSettings(false);
+
         Track track = OffsetCalculator.CalculationTrack;
 
         SetTrackDetails(track);
-        UIManager.ToggleFirstTimePopup(false);
-        UIManager.ToggleOffsetCalculationPanel(true);
-        UIManager.ToggleDisplayOffsetCalculation(false);
         StartTrack(track);
     }
 
@@ -219,6 +222,12 @@ public class GameManager : MonoBehaviour
         UIManager.ToggleMainMenu(!toggle);
     }
 
+    public void ToggleSettings(bool toggle) 
+    {
+        UIManager.ToggleSettings(toggle);
+        UIManager.ToggleMainMenu(!toggle);
+    }
+
     public void QuitGame() 
     {
         #if UNITY_EDITOR
@@ -241,5 +250,21 @@ public class GameManager : MonoBehaviour
         InputOffset = PlayerPrefs.GetInt("InputOffset", 0);
         VisualOffset = PlayerPrefs.GetInt("VisualOffset", 0);
         _firstTimePlaying = PlayerPrefs.GetInt("FirstTimePlaying", 0) == 0;
+    }
+
+    public void SaveVolume(float volume, string setting) 
+    {
+        PlayerPrefs.SetFloat(setting, volume);
+    }
+
+    public void LoadVolumeSettings() 
+    {
+        AudioManager.LoadVolumeSettings(
+            PlayerPrefs.GetFloat("MasterVolume", 0.5f),
+            PlayerPrefs.GetFloat("MusicVolume", 0.8f),
+            PlayerPrefs.GetFloat("SFXVolume", 0.8f),
+            PlayerPrefs.GetFloat("DialogueVolume", 1f),
+            PlayerPrefs.GetFloat("UIVolume", 0.8f)
+        );
     }
 }

@@ -22,30 +22,9 @@ MonoBehaviour:
   HalfBeatsEnabled: 0
   EnemyHealth: 999
   PlayerHealth: 999
-  TimingWindow: 100
   Tutorial: 1
   RandomPatterns: 0
-  Patterns:
-  - HalfBeats: 0
-    Notes: 00000000000000000000000000000000
-  - HalfBeats: 0
-    Notes: 01000000
-  - HalfBeats: 0
-    Notes: 02000000
-  - HalfBeats: 0
-    Notes: 03000000
-  - HalfBeats: 0
-    Notes: 04000000
-  - HalfBeats: 0
-    Notes: 01000000020000000300000007000000
-  - HalfBeats: 0
-    Notes: 02000000040000000100000007000000
-  - HalfBeats: 0
-    Notes: 0100000001000000030000000400000001000000020000000400000007000000
-  - HalfBeats: 0
-    Notes: 0100000001000000030000000400000001000000040000000200000007000000
-  - HalfBeats: 0
-    Notes: 0200000003000000010000000000000004000000020000000400000007000000
+  OrderedPatterns: 
   Dialogue:
   - Time: 0
     Dialogue:
@@ -61,17 +40,17 @@ MonoBehaviour:
     - Text: '[s="tutorial"]First, let''s start with just one note. When Gloria moves
         on the beat, you move on the next beat. For now, she''ll just go up'
       Audio: {fileID: 8300000, guid: 7430197a7e3b950409d9c77b0e65b131, type: 3}
-    - Text: '[s="tutorial"][tutorial="Hit(5)"][patterns="1"]Okay, now you give it
+    - Text: '[s="tutorial"][tutorial="Hit(5)"][patterns="13"]Okay, now you give it
         a try!'
       Audio: {fileID: 8300000, guid: de2074533e824d94b83fccf17f04d691, type: 3}
     - Text: '[s="tutorial"][patterns="0"]Great job! '
       Audio: {fileID: 8300000, guid: 6cbc715e49e9a2e4b969b825666b0c9c, type: 3}
-    - Text: '[s="tutorial"][tutorial="Hit(5)"][patterns="1,2,3,4"]Now, let''s try
-        different directions'
+    - Text: '[s="tutorial"][tutorial="Hit(5)"][patterns="13,14,15,16"]Now, let''s
+        try different directions'
       Audio: {fileID: 8300000, guid: c22b31e95f5d158478a85cab557f5dfd, type: 3}
     - Text: '[s="tutorial"][patterns="0"]Now you''re getting it! '
       Audio: {fileID: 8300000, guid: e4079ef26f8587e4b911f5910d789ecb, type: 3}
-    - Text: '[s="tutorial"][tutorial="Sequence(3)"][patterns="5,6"]Let''s try to
+    - Text: '[s="tutorial"][tutorial="Sequence(3)"][patterns="17,18"]Let''s try to
         get all four directions in, can you get all the patterns?'
       Audio: {fileID: 8300000, guid: 8d9290c3c12cae44f9cd4664daf6f723, type: 3}
     - Text: '[s="tutorial"][patterns="0"]Fantastic! If you miss a note, you''ll fail
@@ -80,7 +59,7 @@ MonoBehaviour:
     - Text: '[s="tutorial"]Now, try and beat a few harder sequences here to prove
         you''ve got what it takes to take on Gloria'
       Audio: {fileID: 8300000, guid: c4f10de4c3c1b29409fffff714bf1611, type: 3}
-    - Text: '[s="tutorial"][tutorial="Sequence(3)"][patterns="7,8,9"]Good luck!!'
+    - Text: '[s="tutorial"][tutorial="Sequence(3)"][patterns="1,2,3"]Good luck!!'
       Audio: {fileID: 8300000, guid: 066a2b7abf2e4654687ae9d0cec4d641, type: 3}
     - Text: '[s="tutorial"][patterns="0"][auto]Great work! Looks like you''re ready
         to take on the real thing. Good luck!'
