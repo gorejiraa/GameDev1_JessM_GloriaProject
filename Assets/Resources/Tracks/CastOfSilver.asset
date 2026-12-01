@@ -25,4 +25,34 @@ MonoBehaviour:
   Tutorial: 0
   RandomPatterns: 1
   OrderedPatterns: 
-  Dialogue: []
+  Dialogue:
+  - Time: 0
+    Dialogue:
+    - Text: '[s="gloria"]Think you can keep up with me?'
+      Audio: {fileID: 0}
+    - Text: '[s="you"]Think you can keep up with me?'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]OH, copying my routine already? CHEEKY! I LIKE IT!'
+      Audio: {fileID: 0}
+  - Time: 100
+    Dialogue:
+    - Text: '[s="gloria"]Oh, I must say, you''ve got some rather impressive footwork!'
+      Audio: {fileID: 0}
+    - Text: '[s="you"]You sound surprised'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]Well, I wasn''t expecting such a NATURAL on my stage this
+        evening!'
+      Audio: {fileID: 0}
+    - Text: '[s="you"]Your stage? I thought this was a fight?'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]Why must you insist on separating the two?'
+      Audio: {fileID: 0}
+    - Text: '[s="you"]Because you''re trying to hit me!'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]AND YOU''RE MAKING IT SO DIFFICULT!'
+      Audio: {fileID: 0}
+    - Text: '[s="you"]Funny, you seemed pretty confident a minute ago, don''t let
+        me steal your spotlight!'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]HA! Oh, we''re going to get along just wonderfully!'
+      Audio: {fileID: 0}

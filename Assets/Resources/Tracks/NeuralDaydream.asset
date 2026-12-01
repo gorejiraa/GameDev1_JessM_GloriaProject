@@ -25,4 +25,31 @@ MonoBehaviour:
   Tutorial: 0
   RandomPatterns: 1
   OrderedPatterns: 
-  Dialogue: []
+  Dialogue:
+  - Time: 0
+    Dialogue:
+    - Text: '[s="gloria"]Pinch me! Am I dreaming?'
+      Audio: {fileID: 0}
+    - Text: "[s=\"you\"]I think that's supposed to be my line, Gloria\u2026"
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"] HAHA! HOW DELIGHTFULLY CONFUSING!'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]OOHHH HOHOHO '
+      Audio: {fileID: 0}
+  - Time: 100
+    Dialogue:
+    - Text: "[s=\"gloria\"]Just a thought I had my dear\u2026 "
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]but have you ever wondered why dreams never make any sense?'
+      Audio: {fileID: 0}
+    - Text: "[s=\"you\"]I can\u2019t say I spend much time thinking about it"
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]A staircase made of jelly! A fish wearing a waistcoat! OOHOHOH
+        HAHAHAHA!! '
+      Audio: {fileID: 0}
+    - Text: '[s="you"]Are you describing a dream or having one? '
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]OOHOHOH  '
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]HAHAHA! '
+      Audio: {fileID: 0}

@@ -25,4 +25,27 @@ MonoBehaviour:
   Tutorial: 0
   RandomPatterns: 1
   OrderedPatterns: 
-  Dialogue: []
+  Dialogue:
+  - Time: 0
+    Dialogue:
+    - Text: '[s="gloria"]Oh, honestly! You''re terribly difficult to get a read on!'
+      Audio: {fileID: 0}
+    - Text: '[s="you"]Have you tried asking nicely?'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]ASKING NICELY?! Where''s the fun in that?'
+      Audio: {fileID: 0}
+    - Text: '[s="you"]I thought you''d appreciate good manners'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]Oh, I appreciate LOTS of things, sweetheart!'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]OH! I HAVE JUST THE THING!'
+      Audio: {fileID: 0}
+    - Text: '[s="you"]I don''t like the sound of that'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]Nonsense! It''s going to be MARVELLOUS!'
+      Audio: {fileID: 0}
+    - Text: '[s="you"]That''s what I''m worried about'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]NOW, CUE MY MOST EXQUISTISELY DREADFUL SURPRISE MADE JUST
+        FOR YOU!!!'
+      Audio: {fileID: 0}
