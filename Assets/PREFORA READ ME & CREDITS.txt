@@ -70,7 +70,7 @@ Original Song Composition, production, mixing by Sebastien Roy
 
 
 Playtesters:
-Max Bruce, Xander Doucette, Zander Goodwin, Robert ______, Mattias Schroer, Charlie Dobson, Kaelen Sheppard, Sebastien Roy, & Matt Englehart,
+Max Bruce, Xander Doucette, Zander Goodwin, Robert Atkinson, Mattias Schroer, Charlie Dobson, Kaelen Sheppard, Sebastien Roy, & Matt Englehart,
 
 
 Code Reviewers:
