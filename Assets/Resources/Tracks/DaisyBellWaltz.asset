@@ -28,15 +28,16 @@ MonoBehaviour:
   Dialogue:
   - Time: 0
     Dialogue:
-    - Text: '[s="gloria"][patterns="1,2,3,4,5,6"]A proper waltz! One must ALWAYS
-        make time for a little elegance!'
-      Audio: {fileID: 0}
+    - Text: '[s="gloria"][patterns="1,2,3,4,5,6"]A proper waltz! How positively delightful!'
+      Audio: {fileID: 8300000, guid: f3cf83d3e7a944443ac4e4777caf7f88, type: 3}
     - Text: '[s="gloria"]Now, let''s see if you can manage a little three step...'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 0ec7dd3481c0b42458667297d60dfe5a, type: 3}
     - Text: '[s="you"]Oh, you have GOT TO BE KIDDING ME!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 5b5a4f150f1fefa4da5df588e272ad5e, type: 3}
     - Text: '[s="gloria"][auto="2"]A little faster, darling! We are not dancing the
         FUNERAL WALTZ! '
-      Audio: {fileID: 0}
-    - Text: '[s="gloria"][auto="1"]Come now! One, two, three! One, two, THREE! '
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 5e8592ac3b0bab14a9eaf810a6efa53f, type: 3}
+    - Text: '[s="gloria"][auto="1"]One, two, THREE! '
+      Audio: {fileID: 8300000, guid: ff67e76ed797bb54b9b73665ffe359c2, type: 3}
+    - Text: '[s="gloria"][auto="1"]One, two, THREE! '
+      Audio: {fileID: 8300000, guid: ff67e76ed797bb54b9b73665ffe359c2, type: 3}
