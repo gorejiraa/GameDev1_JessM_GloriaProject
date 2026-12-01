@@ -23,7 +23,7 @@ MonoBehaviour:
   EnemyHealth: 15
   PlayerHealth: 5
   Tutorial: 0
-  RandomPatterns: 0
+  RandomPatterns: 1
   OrderedPatterns: 
   Dialogue:
   - Time: 0
@@ -33,28 +33,30 @@ MonoBehaviour:
   - Time: 75
     Dialogue:
     - Text: '[s="gloria"][patterns="0"]OHOHO!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 4bb3e7cd6b294d44ea518536136b18d4, type: 3}
     - Text: '[s="gloria"]A little footwork!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 0f825a63553245e49a39cbbaa00f0715, type: 3}
     - Text: '[s="gloria"]How DELIGHTFUL!'
-      Audio: {fileID: 0}
-    - Text: '[s="gloria"]A little to the left! A little to the right!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 10fd98cb3365a104d88a925a9d885a9a, type: 3}
+    - Text: '[s="gloria"]A little to the left! '
+      Audio: {fileID: 8300000, guid: fdc82f21b8816394c877ecebd866f312, type: 3}
+    - Text: '[s="gloria"]A little to the right!'
+      Audio: {fileID: 8300000, guid: 60fdb78924ad06549a3628d0af774f60, type: 3}
     - Text: '[s="gloria"]Now THAT is what I call a dramatic entrance!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 044cd6fe947bbe94ea785131e9ebe51b, type: 3}
     - Text: '[s="gloria"]Careful with this choreography, sweetheart, you will end
         up ruining the whole number!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: b48d23ef8c0db704cafd05d25bef64ae, type: 3}
     - Text: '[s="you"]You''re the one throwing things at me!'
-      Audio: {fileID: 0}
-    - Text: '[s="gloria"]ALL A PART OF THE SHOW, DARLING!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: c2f268ba3a0b09c4eadd67161ef9a738, type: 3}
+    - Text: '[s="gloria"]ALL PART OF THE SHOW, DARLING!'
+      Audio: {fileID: 8300000, guid: fa9ce21c0b43a6a4991dd235120fb9eb, type: 3}
     - Text: '[s="gloria"]And a one, and a two, and a DODGE!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: fc17ba5bfc367c147b690ecebbe52eb0, type: 3}
     - Text: '[s="gloria"]OHOHOHOHOHOHO! HAHAHAHA! OH, I SIMPLY CANNOT!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 1129bd45081b76248b487ab76dcf6476, type: 3}
     - Text: '[s="you"]What is wrong with you..?'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 637e6f51e4129044b825f730852aa368, type: 3}
     - Text: '[s="gloria"][patterns="2,4,5,6"]Don''t look so serious! This is supposed
         to be FUN!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 8013292ea6c920244940498528375a6c, type: 3}

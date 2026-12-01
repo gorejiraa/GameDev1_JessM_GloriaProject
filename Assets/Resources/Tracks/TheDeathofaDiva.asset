@@ -35,47 +35,47 @@ MonoBehaviour:
     - Text: '[patterns="0"][s="you"]...'
       Audio: {fileID: 0}
     - Text: '[s="gloria"]Oh, sweetheart!!! How are you still standing?'
-      Audio: {fileID: 0}
-    - Text: '[s="you"]you sound disappointed by that, gloria.'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 663b7af8376c8ee4cb1df58b0d433302, type: 3}
+    - Text: '[s="you"]You sound disappointed by that, gloria.'
+      Audio: {fileID: 8300000, guid: 2b427c4f14a14c24694d22be4052de49, type: 3}
     - Text: '[s="gloria"]Disappointed?? Oh no darling, FAR from the truth! I haven''t
         had an audience this engaged in one of my performances in YEARS!'
-      Audio: {fileID: 0}
-    - Text: '[s="gloria"]Oh, how silly of me! You are NOT my audience at all, darling...'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 3ef4d82b97b1774489f34305608e0c48, type: 3}
+    - Text: '[s="gloria"]Oh, how silly of me! You are not my audience at all, darling...'
+      Audio: {fileID: 8300000, guid: 7076144741dba644c916a8410415f3d8, type: 3}
     - Text: '[s="gloria"]YOU''RE MY LEADING CO-STAR!!!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: fa15a8aafd06b9a41b85d5a24f60bfa6, type: 3}
     - Text: '[s="gloria"]Although, between you and me...'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 2345f10a247070e44b34f42d606670ba, type: 3}
     - Text: '[s="gloria"]Your footwork could use a little work... you keep missing
         your cues'
-      Audio: {fileID: 0}
-    - Text: '[s="you"]are you ever going to shut up?'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 6ff4e522bfd74bd4789240d914ea8e52, type: 3}
+    - Text: '[s="you"]Are you ever going to shut up...?'
+      Audio: {fileID: 8300000, guid: 2818192e6aeeaad4c8f15091c996c80b, type: 3}
     - Text: '[s="gloria"]If I stopped talking, you''d only have yourself to listen
         to...  how incredibly BORING!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 66d87e791b3e43c4d91792abebeec19d, type: 3}
     - Text: '[s="gloria"]Anyways sweetpea, you know how the show goes.'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: ee0cc4fabc964ad418cfd25d71462010, type: 3}
     - Text: '[s="gloria"]The lights, the music, the screaming... and that dreadful
         little voice in your head, ME, telling you that you are going to flop your
         performance like a fish.'
-      Audio: {fileID: 0}
-    - Text: '[s="you"]you''re insufferable.'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: c34d04150467eca4ab7e07b5510c110e, type: 3}
+    - Text: '[s="you"]You''re insufferable.'
+      Audio: {fileID: 8300000, guid: ca292810eaac3f7459e9fcd125279cdd, type: 3}
     - Text: '[s="gloria"]Now, I do hope you''ve enjoyed the intermission!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: b7387ee7603b3ef408cec4377f898749, type: 3}
     - Text: '[s="you"]We''re in the middle of your song STILL?!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 94d57973906034e4ebbe8ea21693da4b, type: 3}
     - Text: '[s="gloria"]I KNOW!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 177b917f7258d63448d1a9707c1d0cd8, type: 3}
     - Text: '[s="gloria"]Now, EVERYBODY!!! give our little star a BIG round of applause!
         A total A FOR EFFORT!!!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 044bd3c76695bcb4e9ffc10f9989e70b, type: 3}
     - Text: '[s="gloria"]...You hear that?! I hear the people insisting on an ENCOREEEEE!!!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 3d143d0967ac6ca4ca0ebdf7b74c24e1, type: 3}
     - Text: '[s="gloria"]HOW DELIGHTFUL!!!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 2a63919d24cef964394c52b6d8e1f678, type: 3}
     - Text: '[patterns="10,11,12"][s="gloria"]PLACES, DARLING!!! LET''S MAKE A BLOODY
         MESS OF THINGS!!!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 04f929ffb12ae644a98bfcf6235edda6, type: 3}
