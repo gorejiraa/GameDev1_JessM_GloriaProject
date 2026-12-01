@@ -22,36 +22,9 @@ MonoBehaviour:
   HalfBeatsEnabled: 0
   EnemyHealth: 15
   PlayerHealth: 5
-  TimingWindow: 100
   Tutorial: 0
   RandomPatterns: 0
-  Patterns:
-  - HalfBeats: 0
-    Notes: 0000000000000000000000000000000000000000000000000000000000000000
-  - HalfBeats: 0
-    Notes: 0300000003000000040000000400000003000000010000000200000002000000
-  - HalfBeats: 0
-    Notes: 0300000004000000030000000400000001000000020000000100000002000000
-  - HalfBeats: 0
-    Notes: 0100000002000000010000000200000002000000010000000200000002000000
-  - HalfBeats: 0
-    Notes: 0100000003000000020000000400000004000000010000000300000002000000
-  - HalfBeats: 0
-    Notes: 0400000004000000010000000200000003000000030000000100000002000000
-  - HalfBeats: 0
-    Notes: 0300000001000000040000000200000003000000020000000400000002000000
-  - HalfBeats: 1
-    Notes: 03000000040000000300000003000000040000000300000004000000040000000100000002000000010000000100000003000000040000000300000001000000
-  - HalfBeats: 1
-    Notes: 03000000030000000400000004000000030000000100000002000000020000000100000001000000040000000300000003000000020000000100000002000000
-  - HalfBeats: 1
-    Notes: 01000000020000000200000001000000010000000200000001000000030000000400000001000000020000000200000001000000020000000300000001000000
-  - HalfBeats: 1
-    Notes: 03000000040000000200000003000000010000000200000004000000010000000200000003000000040000000200000001000000040000000200000003000000
-  - HalfBeats: 1
-    Notes: 04000000030000000100000001000000040000000400000002000000020000000300000004000000010000000200000004000000020000000400000002000000
-  - HalfBeats: 1
-    Notes: 03000000040000000100000001000000040000000300000001000000040000000100000003000000030000000100000004000000010000000400000004000000
+  OrderedPatterns: 
   Dialogue:
   - Time: 0
     Dialogue:
@@ -61,41 +34,41 @@ MonoBehaviour:
     Dialogue:
     - Text: '[s="gloria"][patterns="0"]Well, well, WELL! What a curious little predicament
         we''ve found ourselves in!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 448c119f9fc13f341bc5eb6dd16c08ee, type: 3}
     - Text: '[s="gloria"]I simply must say, you have got such the interesting little
         world in here!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 551f5638864af0a4484896a06ddce544, type: 3}
     - Text: '[s="you"]It''s not mine'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 1edab1205b9723c4c8b0859469267152, type: 3}
     - Text: '[s="gloria"]Oh, don''t be modest! I''m sure you have had a hand in its
         creation somewhere!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 13a20d0f9e74f254192f4c2608d4fe88, type: 3}
     - Text: '[s="you"]I really haven''t'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 93e81539996c9a64d9f1a5deddfab09a, type: 3}
     - Text: "[s=\"gloria\"]Well, that's rather concerning, actually\u2026"
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: a9bad410b35ec4740b47a0e2630b5c34, type: 3}
     - Text: '[s="you"]Can you ever give it a rest?'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: a8a2cdef480d47e4296e1806347a9e86, type: 3}
     - Text: '[s="gloria"]REST?! '
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 9acd9851d71160346a82ce1088cee03f, type: 3}
     - Text: "[s=\"gloria\"]Darling, don\u2019t be so SILLY!"
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 93953bfdacba396479e20ec15e210914, type: 3}
     - Text: '[s="gloria"]We are in the middle of a perfectly wonderful production
         and you want an INTERMISSION?'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: fb6bbd39a88c6dc4f87fa8aff993c9fb, type: 3}
     - Text: '[s="you"]I want you to stop trying to attack me actually'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 28c6a3f2b0dc61649abdf9ed86df75a7, type: 3}
     - Text: '[s="gloria"]Oh, don''t be such a spoilsport!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: b180acd99bad5b440bba17a3bb0a8842, type: 3}
     - Text: '[s="gloria"]WHERE is your sense of whimsy and wonder?'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 4e6b351171e3b9b47a50b3589ea26e50, type: 3}
     - Text: '[s="gloria"]Besides, I haven''t even shown you my best trick yet!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 161e80cd6e7068c42abe8bab0d8e3e53, type: 3}
     - Text: '[s="gloria"]HA'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: bd86a08581de3034cbdcacc7298ce69d, type: 3}
     - Text: '[s="gloria"]OHHOHOHOO! '
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 81198c5f8540a52498dbcd246841ca60, type: 3}
     - Text: '[s="gloria"]HA HA HA'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 2c7141f018758b54b84ffc8fe6daea10, type: 3}
     - Text: '[s="gloria"][patterns="1,2,3,4,5,6"]OH, you''re going to LOVE this!!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 44a3a40da91c46b4cb4a39ee9921fa0d, type: 3}
