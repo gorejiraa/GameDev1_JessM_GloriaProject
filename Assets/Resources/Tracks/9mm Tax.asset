@@ -52,7 +52,7 @@ MonoBehaviour:
     - Text: '[s="gloria"]Are you enjoying the show tonight?'
       Audio: {fileID: 8300000, guid: a174730ed4a20854ea95bcc67d9efed5, type: 3}
     - Text: "[s=\"you\"]\u2026"
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 6b3d371e9648ceb4c9cb5315d3a88d68, type: 3}
     - Text: "[s=\"gloria\"]OH!! Don\u2019t be shy We have had such a lovely time
         together with all that jumping, dodging, and stumbling all about the stage"
       Audio: {fileID: 8300000, guid: 608583a8a44d9cf4cb2de3bc724a41ee, type: 3}
