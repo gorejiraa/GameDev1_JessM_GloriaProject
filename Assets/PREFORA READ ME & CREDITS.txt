@@ -73,7 +73,32 @@ Code Reviewers:
 Mattias Schroer
 Claude
 
-Additional Asset Credits:
+Software/ Resources:
+Unity 6.3
+Visual Studio 2022
+Github
+Github Desktop
+Reaper
+Audacity
+Ableton
+UTAU
+Pixelover
+Procreate
+Wigglypaint
+Paint.net
+Photoshop
+Lossless Scaling
+
+VSTs:
+Splice Instruments
+Delay Llama
+ReaComp (Reaper)
+ReaSynth (Reaper)
+ReEQ (Reaper)
+ReVerb (Reaper)
+Teto Voicebank (UTAU)
+
+Additional Assets:
 itch.io Sound Effects;
 Anime UI
 Cute UI
