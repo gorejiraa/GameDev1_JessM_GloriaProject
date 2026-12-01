@@ -1,0 +1,1495 @@
+fileFormatVersion: 2
+guid: 19c4585cab4ffac42896c789b08e72c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3261758322053698024
+    second: PlayerHealthBarUnfilled_0
+  - first:
+      213: -6016424835987113936
+    second: PlayerHealthBarUnfilled_1
+  - first:
+      213: 1793294374289197967
+    second: PlayerHealthBarUnfilled_2
+  - first:
+      213: -5498034634605290963
+    second: PlayerHealthBarUnfilled_3
+  - first:
+      213: 2095883728959711228
+    second: PlayerHealthBarUnfilled_4
+  - first:
+      213: -7307257569368315725
+    second: PlayerHealthBarUnfilled_5
+  - first:
+      213: 3796275040107230661
+    second: PlayerHealthBarUnfilled_6
+  - first:
+      213: 1829829207891299261
+    second: PlayerHealthBarUnfilled_7
+  - first:
+      213: -7399675428017427517
+    second: PlayerHealthBarUnfilled_8
+  - first:
+      213: 7588445731840904555
+    second: PlayerHealthBarUnfilled_9
+  - first:
+      213: 4811098795439191898
+    second: PlayerHealthBarUnfilled_10
+  - first:
+      213: -2829690417305349128
+    second: PlayerHealthBarUnfilled_11
+  - first:
+      213: -5571371560508631556
+    second: PlayerHealthBarUnfilled_12
+  - first:
+      213: 6537658682104078055
+    second: PlayerHealthBarUnfilled_13
+  - first:
+      213: 536822061987656305
+    second: PlayerHealthBarUnfilled_14
+  - first:
+      213: 2934498789049238836
+    second: PlayerHealthBarUnfilled_15
+  - first:
+      213: 6999358853680343178
+    second: PlayerHealthBarUnfilled_16
+  - first:
+      213: -7582665430723189168
+    second: PlayerHealthBarUnfilled_17
+  - first:
+      213: -2359368237415452460
+    second: PlayerHealthBarUnfilled_18
+  - first:
+      213: -977173632043094446
+    second: PlayerHealthBarUnfilled_19
+  - first:
+      213: 8819271554490226565
+    second: PlayerHealthBarUnfilled_20
+  - first:
+      213: 8505535072200491870
+    second: PlayerHealthBarUnfilled_21
+  - first:
+      213: 7836778712250285021
+    second: PlayerHealthBarUnfilled_22
+  - first:
+      213: -7179091929405462682
+    second: PlayerHealthBarUnfilled_23
+  - first:
+      213: -2329968209136805566
+    second: PlayerHealthBarUnfilled_24
+  - first:
+      213: 451625760048709944
+    second: PlayerHealthBarUnfilled_25
+  - first:
+      213: 3879203559351517921
+    second: PlayerHealthBarUnfilled_26
+  - first:
+      213: 7716176093141257878
+    second: PlayerHealthBarUnfilled_27
+  - first:
+      213: 7928873799237192333
+    second: PlayerHealthBarUnfilled_28
+  - first:
+      213: -587913896623305540
+    second: PlayerHealthBarUnfilled_29
+  - first:
+      213: -1096524445377059929
+    second: PlayerHealthBarUnfilled_30
+  - first:
+      213: 40583321113667944
+    second: PlayerHealthBarUnfilled_31
+  - first:
+      213: 6482373118027402674
+    second: PlayerHealthBarUnfilled_32
+  - first:
+      213: -6601486927918777488
+    second: PlayerHealthBarUnfilled_33
+  - first:
+      213: 8244029510941814162
+    second: PlayerHealthBarUnfilled_34
+  - first:
+      213: 5867203807178821378
+    second: PlayerHealthBarUnfilled_35
+  - first:
+      213: -2014331670992551980
+    second: PlayerHealthBarUnfilled_36
+  - first:
+      213: 5155350232681676688
+    second: PlayerHealthBarUnfilled_37
+  - first:
+      213: 8475066493368418181
+    second: PlayerHealthBarUnfilled_38
+  - first:
+      213: -1853015209072952424
+    second: PlayerHealthBarUnfilled_39
+  - first:
+      213: 3855388152171389578
+    second: PlayerHealthBarUnfilled_40
+  - first:
+      213: 5451500025917836778
+    second: PlayerHealthBarUnfilled_41
+  - first:
+      213: 8279639731177392131
+    second: PlayerHealthBarUnfilled_42
+  - first:
+      213: 2406360714266139318
+    second: PlayerHealthBarUnfilled_43
+  - first:
+      213: 215764679325382568
+    second: PlayerHealthBarUnfilled_44
+  - first:
+      213: -3793263938034317214
+    second: PlayerHealthBarUnfilled_45
+  - first:
+      213: -1140313605720469842
+    second: PlayerHealthBarUnfilled_46
+  - first:
+      213: 45465045991041485
+    second: PlayerHealthBarUnfilled_47
+  - first:
+      213: -3660257564724302657
+    second: PlayerHealthBarUnfilled_48
+  - first:
+      213: 2183798482984399887
+    second: PlayerHealthBarUnfilled_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 3504
+        width: 420
+        height: 1640
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ea0de6618ebb2d0800000000000000
+      internalID: -3261758322053698024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 5096
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0387621fc7d518ca0800000000000000
+      internalID: -6016424835987113936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_2
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 5133
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bc63d6bbf03e810800000000000000
+      internalID: 1793294374289197967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_3
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 3504
+        width: 420
+        height: 1640
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a9e8131ae03b3b0800000000000000
+      internalID: -5498034634605290963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_4
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 5096
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf72a23a523161d10800000000000000
+      internalID: 2095883728959711228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_5
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 5133
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b86487c4f7679a90800000000000000
+      internalID: -7307257569368315725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_6
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 3504
+        width: 420
+        height: 1640
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5f54319041fa430800000000000000
+      internalID: 3796275040107230661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_7
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 5096
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbceff38fbd46910800000000000000
+      internalID: 1829829207891299261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_8
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 5133
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cba5d347621f4990800000000000000
+      internalID: -7399675428017427517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_9
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 3504
+        width: 420
+        height: 1640
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6dc4b310339f4960800000000000000
+      internalID: 7588445731840904555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_10
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 5096
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5776793dd474c240800000000000000
+      internalID: 4811098795439191898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_11
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 5133
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3103cce8beab8d0800000000000000
+      internalID: -2829690417305349128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_12
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 3544
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf55b2885138ea2b0800000000000000
+      internalID: -5571371560508631556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_13
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 3479
+        width: 92
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eedf81feed6aba50800000000000000
+      internalID: 6537658682104078055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_14
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 3544
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172fd5832dc237700800000000000000
+      internalID: 536822061987656305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_15
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 3479
+        width: 92
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435081bd91f69b820800000000000000
+      internalID: 2934498789049238836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_16
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 3544
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a882a111bc7b22160800000000000000
+      internalID: 6999358853680343178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_17
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 3479
+        width: 92
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0562c1727f5f4c690800000000000000
+      internalID: -7582665430723189168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_18
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 3544
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0338aa617d14fd0800000000000000
+      internalID: -2359368237415452460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_19
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 3479
+        width: 92
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e613a42c16072f0800000000000000
+      internalID: -977173632043094446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_20
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1769
+        width: 420
+        height: 1640
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587d81790c8546a70800000000000000
+      internalID: 8819271554490226565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_21
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 3361
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53032b751bb90670800000000000000
+      internalID: 8505535072200491870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_22
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 3398
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb750fb7b4d1cc60800000000000000
+      internalID: 7836778712250285021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_23
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1769
+        width: 420
+        height: 1640
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667e9e93dedbe5c90800000000000000
+      internalID: -7179091929405462682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_24
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 3361
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249927c224a4aafd0800000000000000
+      internalID: -2329968209136805566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_25
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 3398
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8318e176c3f744600800000000000000
+      internalID: 451625760048709944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_26
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1769
+        width: 405
+        height: 1641
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e204969513b5d530800000000000000
+      internalID: 3879203559351517921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_27
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 3359
+        width: 67
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ecb00564d551b60800000000000000
+      internalID: 7716176093141257878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_28
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 3397
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a4f6026b4090e60800000000000000
+      internalID: 7928873799237192333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_29
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 1769
+        width: 405
+        height: 1641
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc80490d6f47d7f0800000000000000
+      internalID: -587913896623305540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_30
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 3359
+        width: 67
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3a4c993dc58c0f0800000000000000
+      internalID: -1096524445377059929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_31
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 3397
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86929c6c05e209000800000000000000
+      internalID: 40583321113667944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_32
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1809
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd8099710406f950800000000000000
+      internalID: 6482373118027402674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_33
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1744
+        width: 92
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b34008d9ec264a0800000000000000
+      internalID: -6601486927918777488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_34
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 1809
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d2685592da86270800000000000000
+      internalID: 8244029510941814162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_35
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1744
+        width: 92
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f86bfd6ce7c6150800000000000000
+      internalID: 5867203807178821378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_36
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 1748
+        width: 91
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df7ba28408ab04e0800000000000000
+      internalID: -2014331670992551980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_37
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 1748
+        width: 91
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ff7bfe8bb7b8740800000000000000
+      internalID: 5155350232681676688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_38
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 34
+        width: 405
+        height: 1641
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f3a09a21c7d9570800000000000000
+      internalID: 8475066493368418181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_39
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1624
+        width: 67
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b7fcb2c74c846e0800000000000000
+      internalID: -1853015209072952424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_40
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1662
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82ec610917118530800000000000000
+      internalID: 3855388152171389578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_41
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 34
+        width: 405
+        height: 1641
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed8dd9e36e97ab40800000000000000
+      internalID: 5451500025917836778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_42
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1624
+        width: 67
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3080a05d77037e270800000000000000
+      internalID: 8279639731177392131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_43
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1662
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bad947f15c156120800000000000000
+      internalID: 2406360714266139318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_44
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 34
+        width: 405
+        height: 1641
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7f34a25dc8ef200800000000000000
+      internalID: 215764679325382568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_45
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 1624
+        width: 67
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2684a22cb8e9b5bc0800000000000000
+      internalID: -3793263938034317214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_46
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 1662
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae8c7631dacc20f0800000000000000
+      internalID: -1140313605720469842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_47
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 13
+        width: 91
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc92efbe73681a000800000000000000
+      internalID: 45465045991041485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_48
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 13
+        width: 91
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbceb244327243dc0800000000000000
+      internalID: -3660257564724302657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerHealthBarUnfilled_49
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 13
+        width: 91
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04725766296e4e10800000000000000
+      internalID: 2183798482984399887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlayerHealthBarUnfilled_0: -3261758322053698024
+      PlayerHealthBarUnfilled_1: -6016424835987113936
+      PlayerHealthBarUnfilled_10: 4811098795439191898
+      PlayerHealthBarUnfilled_11: -2829690417305349128
+      PlayerHealthBarUnfilled_12: -5571371560508631556
+      PlayerHealthBarUnfilled_13: 6537658682104078055
+      PlayerHealthBarUnfilled_14: 536822061987656305
+      PlayerHealthBarUnfilled_15: 2934498789049238836
+      PlayerHealthBarUnfilled_16: 6999358853680343178
+      PlayerHealthBarUnfilled_17: -7582665430723189168
+      PlayerHealthBarUnfilled_18: -2359368237415452460
+      PlayerHealthBarUnfilled_19: -977173632043094446
+      PlayerHealthBarUnfilled_2: 1793294374289197967
+      PlayerHealthBarUnfilled_20: 8819271554490226565
+      PlayerHealthBarUnfilled_21: 8505535072200491870
+      PlayerHealthBarUnfilled_22: 7836778712250285021
+      PlayerHealthBarUnfilled_23: -7179091929405462682
+      PlayerHealthBarUnfilled_24: -2329968209136805566
+      PlayerHealthBarUnfilled_25: 451625760048709944
+      PlayerHealthBarUnfilled_26: 3879203559351517921
+      PlayerHealthBarUnfilled_27: 7716176093141257878
+      PlayerHealthBarUnfilled_28: 7928873799237192333
+      PlayerHealthBarUnfilled_29: -587913896623305540
+      PlayerHealthBarUnfilled_3: -5498034634605290963
+      PlayerHealthBarUnfilled_30: -1096524445377059929
+      PlayerHealthBarUnfilled_31: 40583321113667944
+      PlayerHealthBarUnfilled_32: 6482373118027402674
+      PlayerHealthBarUnfilled_33: -6601486927918777488
+      PlayerHealthBarUnfilled_34: 8244029510941814162
+      PlayerHealthBarUnfilled_35: 5867203807178821378
+      PlayerHealthBarUnfilled_36: -2014331670992551980
+      PlayerHealthBarUnfilled_37: 5155350232681676688
+      PlayerHealthBarUnfilled_38: 8475066493368418181
+      PlayerHealthBarUnfilled_39: -1853015209072952424
+      PlayerHealthBarUnfilled_4: 2095883728959711228
+      PlayerHealthBarUnfilled_40: 3855388152171389578
+      PlayerHealthBarUnfilled_41: 5451500025917836778
+      PlayerHealthBarUnfilled_42: 8279639731177392131
+      PlayerHealthBarUnfilled_43: 2406360714266139318
+      PlayerHealthBarUnfilled_44: 215764679325382568
+      PlayerHealthBarUnfilled_45: -3793263938034317214
+      PlayerHealthBarUnfilled_46: -1140313605720469842
+      PlayerHealthBarUnfilled_47: 45465045991041485
+      PlayerHealthBarUnfilled_48: -3660257564724302657
+      PlayerHealthBarUnfilled_49: 2183798482984399887
+      PlayerHealthBarUnfilled_5: -7307257569368315725
+      PlayerHealthBarUnfilled_6: 3796275040107230661
+      PlayerHealthBarUnfilled_7: 1829829207891299261
+      PlayerHealthBarUnfilled_8: -7399675428017427517
+      PlayerHealthBarUnfilled_9: 7588445731840904555
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
