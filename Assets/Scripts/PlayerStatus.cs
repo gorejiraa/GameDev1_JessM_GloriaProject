@@ -16,6 +16,9 @@ public class PlayerStatus : MonoBehaviour
     private SpriteRenderer _spriteRenderer;
     private bool _invincibility = false;
 
+    [Header("Debugging")]
+    [SerializeField] private bool _debugInvincible = false;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -43,7 +46,7 @@ public class PlayerStatus : MonoBehaviour
     private void TakeDamageOnFailedInput(bool success) 
     {
         if (success) return;
-        if (_invincibility) return;
+        if (_invincibility || _debugInvincible) return;
 
         _invincibility = true;
 

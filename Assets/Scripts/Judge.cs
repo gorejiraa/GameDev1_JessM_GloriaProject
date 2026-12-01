@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using System.Drawing;
 using UnityEngine;
 
 public enum Judgement
@@ -92,11 +91,13 @@ public class Judge : MonoBehaviour
         _nextCorrectInput = input;
     }
 
-    public double GetCalibrationProximity(double inputTime, int visualOffset) 
+    public void TestInputTime(double inputTime) 
     {
-        double expectedInputTime = GameManager.Instance.Metronome.BeatTimeMs(_targetBeat) + visualOffset;
-        double songInputTime = GameManager.Instance.Music.RealtimeToSongMs(inputTime);
-        return songInputTime - expectedInputTime;
+        _nextCorrectInput = 1;
+
+        ReceiveInput(1, inputTime);
+
+        _nextCorrectInput = 0;
     }
 
     public void ReceiveInput(int input, double inputTime)
@@ -105,7 +106,7 @@ public class Judge : MonoBehaviour
         {
             if (_debugMessages) Debug.Log($"Judge received player input: {(Note)input}");
 
-            double expectedInputTime = GameManager.Instance.Metronome.BeatTimeMs(_targetBeat) + GameManager.Instance.InputOffset;
+            double expectedInputTime = GameManager.Instance.Metronome.BeatTimeMs(_targetBeat) + GameManager.Instance.EffectiveOffset;
             double songInputTime = GameManager.Instance.Music.RealtimeToSongMs(inputTime);
             double inputProximity = songInputTime - expectedInputTime;
 
@@ -131,7 +132,7 @@ public class Judge : MonoBehaviour
 
         Judgement judgement = valid ? GetJudgementFromProximity(_lastInputProximity) : Judgement.Miss;
 
-        OnValidateInput?.Invoke(valid);
+        if (!GameManager.Instance.Calibrating) OnValidateInput?.Invoke(valid);
         OnJudgementRating?.Invoke(judgement, _lastInputProximity);
 
         if (valid) _audioSource.PlayOneShot(_hitSuccessSound);
@@ -163,5 +164,6 @@ public class Judge : MonoBehaviour
         _nextCorrectInput = 0;
         _inputReceived = false;
         _ranValidation = false;
+        _phase = new List<Note>();
     }
 }
