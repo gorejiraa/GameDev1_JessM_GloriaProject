@@ -24,6 +24,7 @@ public class MusicController : MonoBehaviour
         AudioSource = GetComponent<AudioSource>();
         AudioSource.clip = _titleScreenMusic;
         GameManager.ToggleMusic += ToggleMusic;
+        PlayMenuMusic();
     }
 
     private void Update()

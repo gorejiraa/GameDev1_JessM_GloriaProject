@@ -59,7 +59,6 @@ public class GameManager : MonoBehaviour
         TutorialManager.gameObject.SetActive(false);
         SongSelectMenu.gameObject.SetActive(false);
         DialogueManager.gameObject.SetActive(true);
-        Music.PlayMenuMusic();
 
         UIManager.ToggleFirstTimePopup(_firstTimePlaying);
         PlayerPrefs.SetInt("FirstTimePlaying", 1);

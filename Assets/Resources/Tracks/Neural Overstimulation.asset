@@ -23,7 +23,7 @@ MonoBehaviour:
   EnemyHealth: 15
   PlayerHealth: 5
   Tutorial: 0
-  RandomPatterns: 1
+  RandomPatterns: 0
   OrderedPatterns: 
   Dialogue:
   - Time: 0
