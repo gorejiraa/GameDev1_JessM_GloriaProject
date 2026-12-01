@@ -22,36 +22,9 @@ MonoBehaviour:
   HalfBeatsEnabled: 0
   EnemyHealth: 15
   PlayerHealth: 5
-  TimingWindow: 100
   Tutorial: 0
   RandomPatterns: 0
-  Patterns:
-  - HalfBeats: 0
-    Notes: 0000000000000000000000000000000000000000000000000000000000000000
-  - HalfBeats: 0
-    Notes: 0300000003000000040000000400000003000000010000000200000002000000
-  - HalfBeats: 0
-    Notes: 0300000004000000030000000400000001000000020000000100000002000000
-  - HalfBeats: 0
-    Notes: 0100000002000000010000000200000002000000010000000200000002000000
-  - HalfBeats: 0
-    Notes: 0100000003000000020000000400000004000000010000000300000002000000
-  - HalfBeats: 0
-    Notes: 0400000004000000010000000200000003000000030000000100000002000000
-  - HalfBeats: 0
-    Notes: 0300000001000000040000000200000003000000020000000400000002000000
-  - HalfBeats: 1
-    Notes: 03000000040000000300000003000000040000000300000004000000040000000100000002000000010000000100000003000000040000000300000001000000
-  - HalfBeats: 1
-    Notes: 03000000030000000400000004000000030000000100000002000000020000000100000001000000040000000300000003000000020000000100000002000000
-  - HalfBeats: 1
-    Notes: 01000000020000000200000001000000010000000200000001000000030000000400000001000000020000000200000001000000020000000300000001000000
-  - HalfBeats: 1
-    Notes: 03000000040000000200000003000000010000000200000004000000010000000200000003000000040000000200000001000000040000000200000003000000
-  - HalfBeats: 1
-    Notes: 04000000030000000100000001000000040000000400000002000000020000000300000004000000010000000200000004000000020000000400000002000000
-  - HalfBeats: 1
-    Notes: 03000000040000000100000001000000040000000300000001000000040000000100000003000000030000000100000004000000010000000400000004000000
+  OrderedPatterns: 
   Dialogue:
   - Time: 0
     Dialogue:
@@ -60,49 +33,49 @@ MonoBehaviour:
   - Time: 129
     Dialogue:
     - Text: '[s="gloria"][patterns="0"]Oh look at that!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: aedf1aad15c811e4fbe46b0ad280065d, type: 3}
     - Text: '[s="gloria"]You are still managing to stand on your own two feet after
         the first act!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: c878bb518894eab4e9bc92961f5599d6, type: 3}
     - Text: '[s="gloria"]I have to admit I was expecting you to take your final bow
         of the performance by now'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: bcc7b5b2a5f68e547b8acc9539f02fc2, type: 3}
     - Text: "[s=\"gloria\"]Not that I thought you were incapable or anything, I simply
         didn\u2019t realize we had such a fighter amongst us!!"
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 580c668d54d1b42469156c4420f71f25, type: 3}
     - Text: "[s=\"gloria\"]A true survivor\u2026"
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 8b226d5fac3a75541b56172470de4a48, type: 3}
     - Text: '[s="gloria"]A persistent little RISING STAR on our hands tonight!!!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: c0d758d28c665564f8714a7d4445571a, type: 3}
     - Text: "[s=\"gloria\"]Tell me DARLING\u2026"
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 4e3402e8c1156274a9938dfd3674fe90, type: 3}
     - Text: '[s="gloria"]Are you enjoying the show tonight?'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: a174730ed4a20854ea95bcc67d9efed5, type: 3}
     - Text: "[s=\"you\"]\u2026"
       Audio: {fileID: 0}
     - Text: "[s=\"gloria\"]OH!! Don\u2019t be shy We have had such a lovely time
         together with all that jumping, dodging, and stumbling all about the stage"
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 608583a8a44d9cf4cb2de3bc724a41ee, type: 3}
     - Text: "[s=\"gloria\"]AND Isn\u2019t it just PRECIOUS that you have started
         to get the hang of it?"
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 0fcd6693938195e43b3aca87e8898ab3, type: 3}
     - Text: "[s=\"gloria\"]but\u2026 PERSONALLY DARLING\u2026"
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 14c839014da46a34cb765b9e3f446722, type: 3}
     - Text: '[s="gloria"]I must admit this is all a little too choreographed for
         my taste'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 3eb0695b48a50394a99dba7fe2af967e, type: 3}
     - Text: '[s="gloria"]I was hoping for a little more FLAIR; A little more PASSION;
         I was hoping for some real IMPROVISATION on stage here tonight!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 6b7ac6c5dc7341746a4ee4a62d27ed9a, type: 3}
     - Text: "[s=\"gloria\"]and every great performer and every great performance
         of theirs comes with a little adversity and hardship, isn\u2019t that right
         darling?"
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: b81e53c546767af4982fdec02c414703, type: 3}
     - Text: '[s="gloria"]After all, how could I possibly be a star without someone
         to dance around on stage?'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: d3daae84aeeef6c47888c918555f16db, type: 3}
     - Text: '[s="gloria"][patterns="1,2,4,5,6"]PLACES AGAIN EVERYONE!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: cd9ec38b7413c374391071b5c3f7eba4, type: 3}
   - Time: 273
     Dialogue:
     - Text: '[s="gloria"][patterns="0"]A STAR IS BORN!'
