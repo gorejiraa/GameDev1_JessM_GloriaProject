@@ -7,6 +7,7 @@ public class Metronome : MonoBehaviour
     public static event Action OnBeatPassed;
     public static event Action OnBeatWindowClosed;
     public static event Action<int> OnJudgeWindowOpened;
+    public static event Action OnJudgeBeatPassed;
     public static event Action OnJudgeWindowClosed;
     public static event Action<int> OnBeatWindowOpenedWithBeat;
     public static event Action<double> OnBeatDurationSet;
@@ -42,6 +43,7 @@ public class Metronome : MonoBehaviour
         _audio.Passed += () => OnBeatPassed?.Invoke();
         _audio.Closed += () => OnBeatWindowClosed?.Invoke();
         _judge.Opened += beat => OnJudgeWindowOpened?.Invoke(beat);
+        _judge.Passed += () => OnJudgeBeatPassed?.Invoke();
         _judge.Closed += () => OnJudgeWindowClosed?.Invoke();
     }
 

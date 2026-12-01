@@ -155,7 +155,7 @@ public class UIManager : MonoBehaviour
     public void ToggleDisplayOffsetCalculation(bool toggle) 
     {
         _offsetCalculationDetailsPanel.SetActive(toggle);
-        _offsetDisplayText.text = GameManager.Instance.OffsetCalculator.GetOffsetAverageString();
+        _offsetDisplayText.text = $"{(GameManager.Instance.InputOffset > 0 ? "+" : "")}{GameManager.Instance.InputOffset}";
     }
 
     private void ResetState() 

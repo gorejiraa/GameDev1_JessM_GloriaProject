@@ -26,8 +26,9 @@ public class GameManager : MonoBehaviour
     public OffsetCalculator OffsetCalculator;
     public int InputOffset = 0;
     public int VisualOffset = 0;
+    public int EffectiveOffset => InputOffset + VisualOffset;
     public int TimingWindow = 160;
-    private bool _calibrating = false;
+    public bool Calibrating = false;
     private bool _firstTimePlaying = true;
 
     private Track _currentTrack;
@@ -71,7 +72,7 @@ public class GameManager : MonoBehaviour
         SetTrackDetails(track);
         Music.PlaySong(track.Song);
 
-        StartGameplay();
+        Metronome.ToggleGameplay(true);
 
         if (track.Tutorial) 
         {
@@ -82,11 +83,6 @@ public class GameManager : MonoBehaviour
         {
             EnableGameplayUI(true);
         }
-    }
-
-    public void StartGameplay() 
-    {
-        Metronome.ToggleGameplay(true);
     }
 
     public void EnableGameplayUI(bool healthbars) 
@@ -103,14 +99,14 @@ public class GameManager : MonoBehaviour
 
         SetTrackDetails(tutorialTrack);
 
-        StartGameplay();
+        StartTrack(tutorialTrack);
         EnableGameplayUI(false);
     }
 
     public void SetTrackDetails(Track track) 
     {
         Music.AudioSource.clip = track.Song;
-        Metronome.ResetValues(track, InputOffset, TimingWindow);
+        Metronome.ResetValues(track, EffectiveOffset, TimingWindow);
         Choreographer.ResetValues(track);
         LightingManager.SetStartBattleBeat(track.GameplayStartBeat);
         DialogueManager.AddAllTimedDialogue(track.Dialogue);
@@ -123,7 +119,8 @@ public class GameManager : MonoBehaviour
         OffsetCalculator.gameObject.SetActive(true);
         OffsetCalculator.Reset();
         InputOffset = 0;
-        _calibrating = true;
+        VisualOffset = 0;
+        Calibrating = true;
 
         Track track = OffsetCalculator.CalculationTrack;
 
@@ -138,18 +135,17 @@ public class GameManager : MonoBehaviour
     {
         InputOffset = inputOffset;
         VisualOffset = visualOffset;
-        OffsetCalculator.gameObject.SetActive(false);
         UIManager.ToggleDisplayOffsetCalculation(true);
-        _calibrating = false;
     }
 
     public void ExitOffsetCalculation() 
     {
         SaveOffset();
         UIManager.ToggleOffsetCalculationPanel(false);
+        OffsetCalculator.gameObject.SetActive(false);
         Music.AudioSource?.Stop();
         Metronome.ToggleGameplay(false);
-        _calibrating = false;
+        Calibrating = false;
         ReturnToMenu();
     }
 
@@ -193,10 +189,9 @@ public class GameManager : MonoBehaviour
         {
             LoseGame();
         }
-        if (_calibrating) 
+        if (Calibrating) 
         {
-            UIManager.ToggleOffsetCalculationPanel(false);
-            ReturnToMenu();
+            ExitOffsetCalculation();
         }
     }
 
@@ -245,7 +240,7 @@ public class GameManager : MonoBehaviour
     public void LoadSettings()
     {
         InputOffset = PlayerPrefs.GetInt("InputOffset", 0);
-        InputOffset = PlayerPrefs.GetInt("VisualOffset", 0);
+        VisualOffset = PlayerPrefs.GetInt("VisualOffset", 0);
         _firstTimePlaying = PlayerPrefs.GetInt("FirstTimePlaying", 0) == 0;
     }
 }
