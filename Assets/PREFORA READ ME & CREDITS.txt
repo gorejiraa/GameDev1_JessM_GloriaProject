@@ -1,7 +1,7 @@
 PREFORA READ ME & CREDITS
 
 
-Main Game Designer / Game Art / Writing / Voice Acting, Vocals & Audio Mixing:
+Main Game Designer / Game Art / Writing / Voice Acting / Vocals & Audio Mixing:
  
 Jess Matthews
 
@@ -11,7 +11,7 @@ Programming:
 Michael Tweedale
 
 
-Music: 
+Music Credits: 
 
 '9MM Tax'
 Original Song Composition, production, mixing by Kaelen Sheppard
@@ -27,6 +27,10 @@ Original Song Composition, production, mixing by Kaelen Sheppard
 
 'A Dance of Insanity'
 Original Song Composition, production, mixing by Kaelen Sheppard & vocals/lyrics by Jess Matthews
+
+
+'A Grand Delusion'
+Original Song Composition, production, mixing, & vocals/lyrics by Jess Matthews
 
 
 'Daisy Bell Waltz'
@@ -70,7 +74,10 @@ Mattias Schroer
 Claude
 
 Additional Asset Credits:
-itch.io 
+itch.io Sound Effects;
+Anime UI
+Cute UI
+Anime Sound Effects
 
 Special Thanks:
-Game Makers 4 Cooperative Futures, NSCC, Game Development Program, Reel Tides Media Collective, Jon Huffman of Phantom Rowboat Studios, Jordan Cameron of Cherry Bomb Interactive & Bee & Boo Games, Debbie Smith, & Sam Robichaud
+Game Makers 4 Cooperative Futures, NSCC, Game Development Program, Reel Tides Media Collective, Jon Huffman of Phantom Rowboat Studios, Jordan Cameron of Cherry Bomb Interactive & Bee & Boo Games, Matt Doucette, Debbie Smith, & Sam Robichaud
