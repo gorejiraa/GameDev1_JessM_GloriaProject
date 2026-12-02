@@ -53,6 +53,7 @@ MonoBehaviour:
   targetScale: 1
   maxOpacity: 0.5
   fadeDurationProgress: 0.2
+  offsetMax: 3
 --- !u!212 &7459117766447115056
 SpriteRenderer:
   serializedVersion: 2

@@ -5,6 +5,8 @@ public class TutorialManager : MonoBehaviour
 {
     private static readonly Regex _goalRegex = new Regex(@"\((?<number>\d+)\)");
 
+    public Track TutorialTrack;
+
     private int _progressGoal;
     private int _progress;
 

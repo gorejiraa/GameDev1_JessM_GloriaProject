@@ -20,7 +20,7 @@ MonoBehaviour:
   GameplayStartBeat: 26
   BeatsInBar: 8
   HalfBeatsEnabled: 0
-  EnemyHealth: 20
+  EnemyHealth: 200
   PlayerHealth: 10
   Tutorial: 0
   RandomPatterns: 0

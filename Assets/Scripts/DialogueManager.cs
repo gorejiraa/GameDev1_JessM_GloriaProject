@@ -159,6 +159,7 @@ public class DialogueManager : MonoBehaviour
     {
         _timedDialogueSections?.Clear();
         _dialogueQueue?.Clear();
+        _audioSource.Stop();
         _showingText = false;
         _dialogueStartTimer = 0;
     }
@@ -238,6 +239,8 @@ public class DialogueManager : MonoBehaviour
         _autoContinue = auto;
 
         string cleanText = _metaRegex.Replace(text, "").Trim();
+
+        if (cleanText == "") _showingText = false;
 
         return cleanText;
     }

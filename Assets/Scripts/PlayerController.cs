@@ -6,6 +6,7 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     public static event Action<int, double> OnPlayerAction;
+    public static event Action<double> OnCounterPress;
 
     [Header("Animation Details")]
     public Sprite DefaultSprite;
@@ -117,5 +118,12 @@ public class PlayerController : MonoBehaviour
         if (!context.started) return;
 
         OnMove(Note.Down, context.time);
+    }
+
+    public void OnCounter(InputAction.CallbackContext context) 
+    {
+        if (!context.started || GameManager.Instance.Calibrating) return; 
+        
+        OnCounterPress?.Invoke(context.time); 
     }
 }

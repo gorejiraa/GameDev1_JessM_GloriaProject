@@ -11,6 +11,7 @@ public class UIManager : MonoBehaviour
     private float _proxTextTimer = 0;
     [SerializeField] private Slider _playerHealthBar;
     [SerializeField] private Slider _enemyHealthBar;
+    [SerializeField] private Slider _chargeBar;
 
     [Header("Panels")]
     [SerializeField] private GameObject _lossPanel;
@@ -20,6 +21,8 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameObject _offsetCalculationDetailsPanel;
     [SerializeField] private TextMeshProUGUI _offsetDisplayText;
     [SerializeField] private GameObject _firstTimePopupPanel;
+    [SerializeField] private GameObject _settingsPanel;
+    [SerializeField] private TextMeshProUGUI _settingsOffsetDisplayText;
 
     [Header("Audio")]
     public AudioClip DefaultClickSound;
@@ -48,6 +51,7 @@ public class UIManager : MonoBehaviour
         Judge.OnJudgementRating += SetProximityText;
         PlayerStatus.OnPlayerHealthChange += UpdatePlayerHealthBar;
         EnemyEncounter.OnEnemyHealthChange += UpdateEnemyHealthBar;
+        CounterAttack.OnChargeChanged += UpdateChargeBar;
         GameManager.ResetGameState += ResetState;
 
         ResetState();
@@ -67,14 +71,14 @@ public class UIManager : MonoBehaviour
         _proximityText.color = proxTextColor;
     }
 
-    public void ClickSound(AudioClip clip) 
+    public void ClickSound(AudioClip clip)
     {
         if (clip == null) return;
 
         _audioSource.PlayOneShot(clip);
     }
 
-    private void AddButtonSoundListeners() 
+    private void AddButtonSoundListeners()
     {
         Button[] allButtons = FindObjectsByType<Button>(FindObjectsInactive.Include, FindObjectsSortMode.None);
 
@@ -98,18 +102,23 @@ public class UIManager : MonoBehaviour
         _enemyHealthBar.value = (float)health.CurrentHealth / health.MaxHealth;
     }
 
-    private void UpdatePlayerHealthBar(Health health) 
+    private void UpdatePlayerHealthBar(Health health)
     {
         if (_debugMessages) Debug.Log($"Player health bar value updated to {(float)health.CurrentHealth / health.MaxHealth}");
         _playerHealthBar.value = (float)health.CurrentHealth / health.MaxHealth;
     }
 
-    private void SetProximityText(Judgement judgement, double proximity) 
+    private void UpdateChargeBar(float charge) 
+    {
+        _chargeBar.value = charge;
+    }
+
+    private void SetProximityText(Judgement judgement, double proximity)
     {
         string text = "ERROR";
         Color color = Color.white;
 
-        switch (judgement) 
+        switch (judgement)
         {
             case Judgement.Perfect:
                 text = _perfectText;
@@ -137,7 +146,7 @@ public class UIManager : MonoBehaviour
         _proxTextTimer = _proximityTextDisplayTime;
     }
 
-    public void ShowWinPanel() 
+    public void ShowWinPanel()
     {
         _winPanel.SetActive(true);
     }
@@ -147,18 +156,18 @@ public class UIManager : MonoBehaviour
         _lossPanel.SetActive(true);
     }
 
-    public void ToggleOffsetCalculationPanel(bool toggle) 
+    public void ToggleOffsetCalculationPanel(bool toggle)
     {
         _offsetCalculationPanel.SetActive(toggle);
     }
 
-    public void ToggleDisplayOffsetCalculation(bool toggle) 
+    public void ToggleDisplayOffsetCalculation(bool toggle)
     {
         _offsetCalculationDetailsPanel.SetActive(toggle);
         _offsetDisplayText.text = $"{(GameManager.Instance.InputOffset > 0 ? "+" : "")}{GameManager.Instance.InputOffset}";
     }
 
-    private void ResetState() 
+    private void ResetState()
     {
         _lossPanel.SetActive(false);
         _winPanel.SetActive(false);
@@ -167,15 +176,34 @@ public class UIManager : MonoBehaviour
         ToggleMainMenu(true);
     }
 
-    public void ToggleGameplayUI(bool toggle) 
+    public void ToggleGameplayUI(bool toggle)
     {
         _playerHealthBar.gameObject.SetActive(toggle);
         _enemyHealthBar.gameObject.SetActive(toggle);
+        _chargeBar.gameObject.SetActive(toggle);
     }
 
-    public void ToggleMainMenu(bool toggle) 
+    public void ToggleMainMenu(bool toggle)
     {
         _menuPanel.SetActive(toggle);
+    }
+
+    public void ToggleSettings(bool toggle)
+    {
+        _settingsPanel.SetActive(toggle);
+
+        if (toggle) UpdateSettingsOffsetDisplayText();
+    }
+
+    private void UpdateSettingsOffsetDisplayText() 
+    {
+        int v = GameManager.Instance.VisualOffset;
+        int i = GameManager.Instance.InputOffset;
+
+        _settingsOffsetDisplayText.text = $"Visual Offset: " +
+            $"{(v > 0 ? "+" : "")}{v}" +
+            $"\r\nInput Offset: " +
+            $"{(i > 0 ? "+" : "")}{i}";
     }
 
     public void ToggleFirstTimePopup(bool toggle) 

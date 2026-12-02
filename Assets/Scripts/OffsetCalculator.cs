@@ -50,6 +50,8 @@ public class OffsetCalculator : MonoBehaviour
 
     public void OnBeatPress(InputAction.CallbackContext context)
     {
+        if (!GameManager.Instance.Calibrating) return;
+
         double songMs = GameManager.Instance.Music.RealtimeToSongMs(context.time);
         double proximity = GameManager.Instance.Metronome.GetProximityToNearestBeat(songMs - _tempVisualOffset);
 
