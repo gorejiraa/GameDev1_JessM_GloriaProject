@@ -14,6 +14,7 @@ public class EnemyEncounter : MonoBehaviour
     [Header("Animation Details")]
     public Sprite DefaultSprite;
     public List<NoteActionDetails> NoteActions;
+    public List<AudioClip> TakeDamageSounds;
     [SerializeField] private float _spriteAnimationTime = 0.4f;
     [SerializeField] private bool _matchAnimationTimerToTimingWindow = false;
     [SerializeField] private float _spriteAnimationSlideDistance;
@@ -81,6 +82,7 @@ public class EnemyEncounter : MonoBehaviour
 
             SetSlideDirection(noteAction.Note);
             if (noteAction.Sprite != null) SetSpriteWithTimer(noteAction.Sprite, _spriteAnimationTime);
+            _audioSource.pitch = 1f;
             _audioSource.clip = noteAction.Sound;
             if (noteAction.Sound != null) _audioSource.PlayScheduled(GameManager.Instance.Metronome.NextBeatPositionDspTime());
         }
@@ -128,7 +130,14 @@ public class EnemyEncounter : MonoBehaviour
 
     private void TakeDamage(int damage) 
     {
-        if (_invincible) return;
+        if (_invincible || damage == 0) return;
+
+        if (TakeDamageSounds.Count > 0) 
+        {
+            int i = UnityEngine.Random.Range(0, TakeDamageSounds.Count);
+            _audioSource.pitch = UnityEngine.Random.Range(0.8f, 1.2f);
+            _audioSource.PlayOneShot(TakeDamageSounds[i]);
+        }
 
         Health.TakeDamage(damage);
         OnEnemyHealthChange?.Invoke(Health);

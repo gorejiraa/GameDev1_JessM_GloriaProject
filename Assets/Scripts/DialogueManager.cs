@@ -53,11 +53,14 @@ public class DialogueManager : MonoBehaviour
     private string _currentText = "";
     private float _textIndex = 0;
     private bool _showingText = false;
-    private bool _autoContinue = false;
     private float _autoWaitTime = 99;
     private float _charPerSecond = 30;
     private float _dialogueStartTimer = 0;
-    private bool _progressAfterAudio = false;
+    private float _audioTimer = 0;
+    [Header("Debugging Information")]
+    [SerializeField] private bool _debugMessages = false;
+    [SerializeField] private bool _autoContinue = false;
+    [SerializeField] private bool _progressAfterAudio = false;
 
     private void Start()
     {
@@ -99,7 +102,9 @@ public class DialogueManager : MonoBehaviour
         {
             if (_progressAfterAudio)
             {
-                if (_audioSource.time >= _audioSource.clip.length) ProgressDialogue();
+                _audioTimer += Time.deltaTime;
+
+                if (!_audioSource.isPlaying && _audioTimer >= _audioSource.clip.length) ProgressDialogue();
             }
             else if (_textIndex >= _currentText.Length)
             {
@@ -138,12 +143,14 @@ public class DialogueManager : MonoBehaviour
     public void ProgressDialogue() 
     {
         _progressAfterAudio = false;
+        _audioSource.Stop();
 
         if (_dialogueQueue.TryDequeue(out VoicedDialogue line))
         {
             SetText(line.Text);
             if (line.Audio != null)
             {
+                _audioTimer = 0;
                 _audioSource.clip = line.Audio;
                 _audioSource.Play();
                 _progressAfterAudio = true;
@@ -161,6 +168,7 @@ public class DialogueManager : MonoBehaviour
         _dialogueQueue?.Clear();
         _audioSource.Stop();
         _showingText = false;
+        _progressAfterAudio = false;
         _dialogueStartTimer = 0;
     }
 
