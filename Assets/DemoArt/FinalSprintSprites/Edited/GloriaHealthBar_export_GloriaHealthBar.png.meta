@@ -1,0 +1,1209 @@
+fileFormatVersion: 2
+guid: f1cff853dbd21bc40b01c72ecb82ab00
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8587358103180588987
+    second: GloriaHealthBar_export_GloriaHealthBar_0
+  - first:
+      213: -2032722584794599622
+    second: GloriaHealthBar_export_GloriaHealthBar_1
+  - first:
+      213: -2556627773830272048
+    second: GloriaHealthBar_export_GloriaHealthBar_2
+  - first:
+      213: 5695610258898510536
+    second: GloriaHealthBar_export_GloriaHealthBar_3
+  - first:
+      213: 1475035212257795186
+    second: GloriaHealthBar_export_GloriaHealthBar_4
+  - first:
+      213: -469141918838896040
+    second: GloriaHealthBar_export_GloriaHealthBar_5
+  - first:
+      213: -886258264675475573
+    second: GloriaHealthBar_export_GloriaHealthBar_6
+  - first:
+      213: 3063042324655079269
+    second: GloriaHealthBar_export_GloriaHealthBar_7
+  - first:
+      213: -2268807971597284577
+    second: GloriaHealthBar_export_GloriaHealthBar_8
+  - first:
+      213: -5889736493702655915
+    second: GloriaHealthBar_export_GloriaHealthBar_9
+  - first:
+      213: -8307278749679852186
+    second: GloriaHealthBar_export_GloriaHealthBar_10
+  - first:
+      213: -690745706780613996
+    second: GloriaHealthBar_export_GloriaHealthBar_11
+  - first:
+      213: -8963018573123323580
+    second: GloriaHealthBar_export_GloriaHealthBar_12
+  - first:
+      213: -6794089059019788099
+    second: GloriaHealthBar_export_GloriaHealthBar_13
+  - first:
+      213: -8334477500739225548
+    second: GloriaHealthBar_export_GloriaHealthBar_14
+  - first:
+      213: 1812616316265059295
+    second: GloriaHealthBar_export_GloriaHealthBar_15
+  - first:
+      213: -8316982224830286646
+    second: GloriaHealthBar_export_GloriaHealthBar_16
+  - first:
+      213: -2759190581066624796
+    second: GloriaHealthBar_export_GloriaHealthBar_17
+  - first:
+      213: -5194193928371607422
+    second: GloriaHealthBar_export_GloriaHealthBar_18
+  - first:
+      213: -6893041442280433573
+    second: GloriaHealthBar_export_GloriaHealthBar_19
+  - first:
+      213: -5367091783746867254
+    second: GloriaHealthBar_export_GloriaHealthBar_20
+  - first:
+      213: 5966254306722806653
+    second: GloriaHealthBar_export_GloriaHealthBar_21
+  - first:
+      213: 2495222709670583047
+    second: GloriaHealthBar_export_GloriaHealthBar_22
+  - first:
+      213: -726850868114196093
+    second: GloriaHealthBar_export_GloriaHealthBar_23
+  - first:
+      213: 1817856263881989813
+    second: GloriaHealthBar_export_GloriaHealthBar_24
+  - first:
+      213: 7087958855855356160
+    second: GloriaHealthBar_export_GloriaHealthBar_25
+  - first:
+      213: -9207667048412772413
+    second: GloriaHealthBar_export_GloriaHealthBar_26
+  - first:
+      213: -2280254739307064766
+    second: GloriaHealthBar_export_GloriaHealthBar_27
+  - first:
+      213: 8986312689505602525
+    second: GloriaHealthBar_export_GloriaHealthBar_28
+  - first:
+      213: 6402839443765620334
+    second: GloriaHealthBar_export_GloriaHealthBar_29
+  - first:
+      213: 122766683600739446
+    second: GloriaHealthBar_export_GloriaHealthBar_30
+  - first:
+      213: -6240022683721690595
+    second: GloriaHealthBar_export_GloriaHealthBar_31
+  - first:
+      213: -6479372803647352458
+    second: GloriaHealthBar_export_GloriaHealthBar_32
+  - first:
+      213: -2335237645348103366
+    second: GloriaHealthBar_export_GloriaHealthBar_33
+  - first:
+      213: -6842471524372863427
+    second: GloriaHealthBar_export_GloriaHealthBar_34
+  - first:
+      213: 8782594407620456338
+    second: GloriaHealthBar_export_GloriaHealthBar_35
+  - first:
+      213: 2358347981844282074
+    second: GloriaHealthBar_export_GloriaHealthBar_36
+  - first:
+      213: 6701115527716565824
+    second: GloriaHealthBar_export_GloriaHealthBar_37
+  - first:
+      213: 639083900551856133
+    second: GloriaHealthBar_export_GloriaHealthBar_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1603
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7b62372bc6c2770800000000000000
+      internalID: 8587358103180588987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1643
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f676634915ac3e0800000000000000
+      internalID: -2032722584794599622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_2
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1314
+        width: 1558
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbe2f5d598058cd0800000000000000
+      internalID: -2556627773830272048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_3
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 1603
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c267b49a5fda0f40800000000000000
+      internalID: 5695610258898510536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_4
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 1643
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c91d1e5b0687410800000000000000
+      internalID: 1475035212257795186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_5
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 1314
+        width: 1558
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85acc5219e54d79f0800000000000000
+      internalID: -469141918838896040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_6
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 1603
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f93cacdc063b3f0800000000000000
+      internalID: -886258264675475573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_7
+      rect:
+        serializedVersion: 2
+        x: 3254
+        y: 1643
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f7d0df3cc128a20800000000000000
+      internalID: 3063042324655079269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_8
+      rect:
+        serializedVersion: 2
+        x: 3288
+        y: 1314
+        width: 1558
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b8e55ab239380e0800000000000000
+      internalID: -2268807971597284577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_9
+      rect:
+        serializedVersion: 2
+        x: 4854
+        y: 1603
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550d2383dd3734ea0800000000000000
+      internalID: -5889736493702655915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_10
+      rect:
+        serializedVersion: 2
+        x: 4869
+        y: 1643
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6656e23bdfd96bc80800000000000000
+      internalID: -8307278749679852186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_11
+      rect:
+        serializedVersion: 2
+        x: 4903
+        y: 1314
+        width: 1558
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492273d707af966f0800000000000000
+      internalID: -690745706780613996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_12
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1181
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44971c98816fc9380800000000000000
+      internalID: -8963018573123323580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_13
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1219
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0f1c85ffb86b1a0800000000000000
+      internalID: -6794089059019788099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_14
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 875
+        width: 1556
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438f3fbfedcf55c80800000000000000
+      internalID: -8334477500739225548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_15
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 1181
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd35e0d9fe4b72910800000000000000
+      internalID: 1812616316265059295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_16
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1219
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4b0c55bb4249c80800000000000000
+      internalID: -8316982224830286646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_17
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 875
+        width: 1556
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e09beb09c265b9d0800000000000000
+      internalID: -2759190581066624796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_18
+      rect:
+        serializedVersion: 2
+        x: 3241
+        y: 1181
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2886be464248ae7b0800000000000000
+      internalID: -5194193928371607422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_19
+      rect:
+        serializedVersion: 2
+        x: 3257
+        y: 1219
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5814d2445ff650a0800000000000000
+      internalID: -6893041442280433573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_20
+      rect:
+        serializedVersion: 2
+        x: 3288
+        y: 875
+        width: 1556
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfa9d075724485b0800000000000000
+      internalID: -5367091783746867254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_21
+      rect:
+        serializedVersion: 2
+        x: 4856
+        y: 1181
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b7bdf6ea46cc250800000000000000
+      internalID: 5966254306722806653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_22
+      rect:
+        serializedVersion: 2
+        x: 4872
+        y: 1219
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b176d85dfc0a220800000000000000
+      internalID: 2495222709670583047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_23
+      rect:
+        serializedVersion: 2
+        x: 4903
+        y: 875
+        width: 1556
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3897e598cf4b9e5f0800000000000000
+      internalID: -726850868114196093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 743
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be976df3a25a3910800000000000000
+      internalID: 1817856263881989813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_25
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 781
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009b7d9960d7d5260800000000000000
+      internalID: 7087958855855356160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_26
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 437
+        width: 1556
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c789419a9bc73080800000000000000
+      internalID: -9207667048412772413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_27
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 767
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242933a5568ea50e0800000000000000
+      internalID: -2280254739307064766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_28
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 438
+        width: 1558
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb019297cbc5bc70800000000000000
+      internalID: 8986312689505602525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_29
+      rect:
+        serializedVersion: 2
+        x: 3254
+        y: 767
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e6287ec847bd850800000000000000
+      internalID: 6402839443765620334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_30
+      rect:
+        serializedVersion: 2
+        x: 3288
+        y: 438
+        width: 1558
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c5646f5a724b100800000000000000
+      internalID: 122766683600739446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_31
+      rect:
+        serializedVersion: 2
+        x: 4869
+        y: 767
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1293622e6cf669a0800000000000000
+      internalID: -6240022683721690595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_32
+      rect:
+        serializedVersion: 2
+        x: 4903
+        y: 438
+        width: 1558
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671d547a3c4a416a0800000000000000
+      internalID: -6479372803647352458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_33
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 727
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b18e2fbb1979fd0800000000000000
+      internalID: -2335237645348103366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_34
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 727
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36a70cc668aa01a0800000000000000
+      internalID: -6842471524372863427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_35
+      rect:
+        serializedVersion: 2
+        x: 4854
+        y: 727
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fac80e41b02e970800000000000000
+      internalID: 8782594407620456338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_36
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 289
+        width: 51
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada76929ef88ab020800000000000000
+      internalID: 2358347981844282074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_37
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 329
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043766481152ffc50800000000000000
+      internalID: 6701115527716565824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GloriaHealthBar_export_GloriaHealthBar_38
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 0
+        width: 1558
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500801aeb6b7ed800800000000000000
+      internalID: 639083900551856133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GloriaHealthBar_export_GloriaHealthBar_0: 8587358103180588987
+      GloriaHealthBar_export_GloriaHealthBar_1: -2032722584794599622
+      GloriaHealthBar_export_GloriaHealthBar_10: -8307278749679852186
+      GloriaHealthBar_export_GloriaHealthBar_11: -690745706780613996
+      GloriaHealthBar_export_GloriaHealthBar_12: -8963018573123323580
+      GloriaHealthBar_export_GloriaHealthBar_13: -6794089059019788099
+      GloriaHealthBar_export_GloriaHealthBar_14: -8334477500739225548
+      GloriaHealthBar_export_GloriaHealthBar_15: 1812616316265059295
+      GloriaHealthBar_export_GloriaHealthBar_16: -8316982224830286646
+      GloriaHealthBar_export_GloriaHealthBar_17: -2759190581066624796
+      GloriaHealthBar_export_GloriaHealthBar_18: -5194193928371607422
+      GloriaHealthBar_export_GloriaHealthBar_19: -6893041442280433573
+      GloriaHealthBar_export_GloriaHealthBar_2: -2556627773830272048
+      GloriaHealthBar_export_GloriaHealthBar_20: -5367091783746867254
+      GloriaHealthBar_export_GloriaHealthBar_21: 5966254306722806653
+      GloriaHealthBar_export_GloriaHealthBar_22: 2495222709670583047
+      GloriaHealthBar_export_GloriaHealthBar_23: -726850868114196093
+      GloriaHealthBar_export_GloriaHealthBar_24: 1817856263881989813
+      GloriaHealthBar_export_GloriaHealthBar_25: 7087958855855356160
+      GloriaHealthBar_export_GloriaHealthBar_26: -9207667048412772413
+      GloriaHealthBar_export_GloriaHealthBar_27: -2280254739307064766
+      GloriaHealthBar_export_GloriaHealthBar_28: 8986312689505602525
+      GloriaHealthBar_export_GloriaHealthBar_29: 6402839443765620334
+      GloriaHealthBar_export_GloriaHealthBar_3: 5695610258898510536
+      GloriaHealthBar_export_GloriaHealthBar_30: 122766683600739446
+      GloriaHealthBar_export_GloriaHealthBar_31: -6240022683721690595
+      GloriaHealthBar_export_GloriaHealthBar_32: -6479372803647352458
+      GloriaHealthBar_export_GloriaHealthBar_33: -2335237645348103366
+      GloriaHealthBar_export_GloriaHealthBar_34: -6842471524372863427
+      GloriaHealthBar_export_GloriaHealthBar_35: 8782594407620456338
+      GloriaHealthBar_export_GloriaHealthBar_36: 2358347981844282074
+      GloriaHealthBar_export_GloriaHealthBar_37: 6701115527716565824
+      GloriaHealthBar_export_GloriaHealthBar_38: 639083900551856133
+      GloriaHealthBar_export_GloriaHealthBar_4: 1475035212257795186
+      GloriaHealthBar_export_GloriaHealthBar_5: -469141918838896040
+      GloriaHealthBar_export_GloriaHealthBar_6: -886258264675475573
+      GloriaHealthBar_export_GloriaHealthBar_7: 3063042324655079269
+      GloriaHealthBar_export_GloriaHealthBar_8: -2268807971597284577
+      GloriaHealthBar_export_GloriaHealthBar_9: -5889736493702655915
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
