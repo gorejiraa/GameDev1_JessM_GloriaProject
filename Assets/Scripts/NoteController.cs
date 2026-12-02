@@ -18,20 +18,25 @@ public class NoteController : MonoBehaviour
     [SerializeField] private float maxOpacity = 0.5f;
     [SerializeField] private float fadeDurationProgress = 0.2f;
 
+    [Header("Counterattack Positioning")]
+    [SerializeField] private float offsetMax = 10f;
+
     private void Start()
     {
         GameManager.EndBattle += Cancel;
         PlayerStatus.OnPlayerHealthEmpty += Cancel;
         EnemyEncounter.OnEnemyHealthEmpty += Cancel;
+        Judge.OnCounterStarted += HoverEnemy;
     }
 
-    public void Initialize(float hitTime, Note note)
+    public void Initialize(float hitTime, Note note, bool gold = false)
     {
         TargetHitTime = hitTime;
         transform.position = GameManager.Instance.IndicatorManager.GetIndicatorPosition(note);
         targetScale = GameManager.Instance.IndicatorManager.GetIndicatorScale(note).x;
         startingScale = targetScale * startingScaleRatio;
         Color color = spriteRenderer.color;
+        if (gold) color = Color.gold;
         color.a = 0f;
         spriteRenderer.color = color;
     }
@@ -45,6 +50,15 @@ public class NoteController : MonoBehaviour
         float progress = 1f - (timeRemaining / PreBeatsVisualTime);
 
         return Mathf.Clamp01(progress);
+    }
+
+    private void HoverEnemy() 
+    {
+        Vector3 enemyPos = GameManager.Instance.Enemy.transform.position;
+
+        Vector3 randomOffset = new Vector3(Random.Range(-offsetMax, offsetMax), Random.Range(0, offsetMax));
+
+        transform.position = enemyPos + randomOffset;
     }
 
     void Update()
@@ -79,5 +93,6 @@ public class NoteController : MonoBehaviour
         GameManager.EndBattle -= Cancel;
         PlayerStatus.OnPlayerHealthEmpty -= Cancel;
         EnemyEncounter.OnEnemyHealthEmpty -= Cancel;
+        Judge.OnCounterStarted -= HoverEnemy;
     }
 }

@@ -11,6 +11,7 @@ public class UIManager : MonoBehaviour
     private float _proxTextTimer = 0;
     [SerializeField] private Slider _playerHealthBar;
     [SerializeField] private Slider _enemyHealthBar;
+    [SerializeField] private Slider _chargeBar;
 
     [Header("Panels")]
     [SerializeField] private GameObject _lossPanel;
@@ -50,6 +51,7 @@ public class UIManager : MonoBehaviour
         Judge.OnJudgementRating += SetProximityText;
         PlayerStatus.OnPlayerHealthChange += UpdatePlayerHealthBar;
         EnemyEncounter.OnEnemyHealthChange += UpdateEnemyHealthBar;
+        CounterAttack.OnChargeChanged += UpdateChargeBar;
         GameManager.ResetGameState += ResetState;
 
         ResetState();
@@ -104,6 +106,11 @@ public class UIManager : MonoBehaviour
     {
         if (_debugMessages) Debug.Log($"Player health bar value updated to {(float)health.CurrentHealth / health.MaxHealth}");
         _playerHealthBar.value = (float)health.CurrentHealth / health.MaxHealth;
+    }
+
+    private void UpdateChargeBar(float charge) 
+    {
+        _chargeBar.value = charge;
     }
 
     private void SetProximityText(Judgement judgement, double proximity)
@@ -173,6 +180,7 @@ public class UIManager : MonoBehaviour
     {
         _playerHealthBar.gameObject.SetActive(toggle);
         _enemyHealthBar.gameObject.SetActive(toggle);
+        _chargeBar.gameObject.SetActive(toggle);
     }
 
     public void ToggleMainMenu(bool toggle)

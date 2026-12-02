@@ -52,6 +52,7 @@ MonoBehaviour:
   _spawnMoveSpeed: 10
   _targetBeat: 0
   _queueGap: 0.3
+  _fallSpeed: 16
 --- !u!95 &7551598020354523977
 Animator:
   serializedVersion: 7

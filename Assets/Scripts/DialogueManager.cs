@@ -240,6 +240,8 @@ public class DialogueManager : MonoBehaviour
 
         string cleanText = _metaRegex.Replace(text, "").Trim();
 
+        if (cleanText == "") _showingText = false;
+
         return cleanText;
     }
 

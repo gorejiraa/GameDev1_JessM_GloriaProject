@@ -21,6 +21,7 @@ public class GameManager : MonoBehaviour
     public SongSelectMenu SongSelectMenu;
     public AudioManager AudioManager;
 
+    public CounterAttack Counter;
     public PlayerStatus PlayerStatus;
     public EnemyEncounter Enemy;
 

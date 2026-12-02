@@ -49,7 +49,7 @@ public class EnemyEncounter : MonoBehaviour
         Choreographer.OnBeatDemo += DemoBeat;
         Choreographer.OnNoteSpawned += SpawnAttackProjectile;
         Metronome.OnBeatPassed += DemoBeatPassed;
-        Judge.OnSequenceEnd += LoseHealthOnSuccessfulPlayerSequence;
+        CounterAttack.OnCounterDamage += TakeDamage;
         GameManager.ResetGameState += ResetState;
         Choreographer.OnPatternZero += ToggleInvincibility;
 
@@ -176,7 +176,7 @@ public class EnemyEncounter : MonoBehaviour
         if (anim == null) return;
 
         GameObject attack = Instantiate(AttackPrefab);
-        attack.GetComponent<AttackProjectile>().Initialize(anim, targetBeat, orderInQueue, baseSortingOrder, idlePos, AttackPositions.Target.position);
+        attack.GetComponent<AttackProjectile>().Initialize(note, anim, targetBeat, orderInQueue, baseSortingOrder, idlePos, AttackPositions.Target.position);
     }
 
     private void ResetState() 

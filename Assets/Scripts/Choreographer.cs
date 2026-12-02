@@ -20,10 +20,11 @@ public class Choreographer : MonoBehaviour
     public static event Action OnEndListenPhase;
     public static event Action<int, Note, int> OnNoteSpawned;
     public static event Action<bool> OnPatternZero;
+    public static event Action OnCounterPrompt;
 
     private static readonly Regex _patternSetRegex = new Regex(@"\d+");
 
-    
+    [SerializeField] private int _counterPromptBeats = 3;
     public int BeatsBeforeSetting = 4;
     [SerializeField] private GameObject _notePrefab;
     [SerializeField] private PresetPatternList _patternList;
@@ -117,6 +118,14 @@ public class Choreographer : MonoBehaviour
 
                 _nextDemoBeat++;
 
+                if (_currentPatternBeat == (_currentPatternLength - 1) - _counterPromptBeats && GameManager.Instance.Counter.IsFull)
+                {
+                    OnCounterPrompt?.Invoke();
+                    float promptHitTime = (float)GameManager.Instance.Metronome.BeatTimeMs(_activeBeat + _counterPromptBeats)
+                    + GameManager.Instance.VisualOffset;
+                    SpawnNote(promptHitTime, Note.Blank, true);
+                }
+
                 _currentPatternBeat++;
             }
             if (_nextDemoBeat == _nextListenBeat)
@@ -124,7 +133,7 @@ public class Choreographer : MonoBehaviour
                 _nextDemoBeat += _currentPatternLength;
                 _currentPatternBeat = 0;
                 _state = ChoreographerState.Listening;
-                GameManager.Instance.Judge.SetListenPhase(_currentPattern, _nextListenBeat);
+                GameManager.Instance.Judge.SetListenPhase(_currentPattern, _nextListenBeat, GameManager.Instance.Counter.IsFull);
                 OnSwitchToListenState?.Invoke();
             }
         }
@@ -150,14 +159,14 @@ public class Choreographer : MonoBehaviour
         }
     }
 
-    public void SpawnNote(float hitTime, Note note)
+    public void SpawnNote(float hitTime, Note note, bool counterPrompt = false)
     {
-        if (note == Note.Blank || note == Note.Finish) return;
+        if ((note == Note.Blank || note == Note.Finish) && !counterPrompt) return;
 
         // Pass the prefab reference, position, and rotation
         OnNoteSpawned.Invoke(_activeBeat + _currentPatternLength, note, _currentPatternBeat);
         GameObject newNote = Instantiate(_notePrefab);
-        newNote.GetComponent<NoteController>().Initialize(hitTime, note);
+        newNote.GetComponent<NoteController>().Initialize(hitTime, note, counterPrompt);
     }
 
     public void SetNextPattern()
