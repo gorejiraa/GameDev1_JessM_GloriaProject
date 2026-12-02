@@ -574,9 +574,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b4441899b264fe1448df7741989e88cd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  _counterBarFilledSound: {fileID: 8300000, guid: d7f6db64681cea842ac6f8a1ac1bcb2c, type: 3}
+  _initiateCounterAttackSound: {fileID: 8300000, guid: b10c3edaf2b8c1141b21aea731a2d604, type: 3}
   _chargePerDodge: 5
   _perfectBonus: 3
-  _maxCharge: 5
+  _maxCharge: 100
   _damagePerHit: 2
   _perfectDamage: 3
 --- !u!1 &275158538
@@ -1248,6 +1250,10 @@ PrefabInstance:
       propertyPath: OffsetCalculator
       value: 
       objectReference: {fileID: 566343470}
+    - target: {fileID: 1832140048698065360, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1882621079227224254, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_SizeDelta.x
       value: 180.1851
