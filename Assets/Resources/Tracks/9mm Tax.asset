@@ -17,9 +17,11 @@ MonoBehaviour:
   Song: {fileID: 8300000, guid: fb4e304a6605df44bb7f5f9c8ce84a9b, type: 3}
   BPM: 142
   Offset: 55
-  GameplayStartBeat: 8
+  GameplayStartBeat: 16
   BeatsInBar: 8
   HalfBeatsEnabled: 0
+  LoopRegionStartBeat: 0
+  LoopRegionEndBeat: 0
   EnemyHealth: 150
   PlayerHealth: 5
   Tutorial: 0
