@@ -20,6 +20,7 @@ public class GameManager : MonoBehaviour
     public TutorialManager TutorialManager;
     public SongSelectMenu SongSelectMenu;
     public AudioManager AudioManager;
+    public Animator CameraAnimator;
 
     public CounterAttack Counter;
     public PlayerStatus PlayerStatus;
@@ -53,6 +54,7 @@ public class GameManager : MonoBehaviour
         EnemyEncounter.OnEnemyHealthEmpty += WinGame;
         PlayerStatus.OnPlayerHealthEmpty += LoseGame;
         OffsetCalculator.Complete += OnCompleteOffsetCalculation;
+        Judge.OnCounterStarted += ShakeCamera;
 
         LoadSettings();
 
@@ -227,6 +229,11 @@ public class GameManager : MonoBehaviour
     {
         UIManager.ToggleSettings(toggle);
         UIManager.ToggleMainMenu(!toggle);
+    }
+
+    private void ShakeCamera() 
+    {
+        CameraAnimator.SetTrigger("Shake");
     }
 
     public void QuitGame() 

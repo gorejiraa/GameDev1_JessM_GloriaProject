@@ -74,6 +74,7 @@ public class LightingManager : MonoBehaviour
     private void PlayerLighting()
     {
         if (_debugMessages) Debug.Log("Swapping to player light");
+        if (GameManager.Instance.Judge.CounterActive) return;
 
         PlayerLight.SetActive(true);
         EnemyLight.SetActive(false);
