@@ -86,7 +86,6 @@ public class Judge : MonoBehaviour
         _windowOpen = true;
         _counterPressed = false;
         _targetBeat = beat;
-        if (_counterAvailable && beat == _phaseFirstBeat - 1 && beat <= _phaseFirstBeat) _counterWindowOpen = true;
 
         int i = beat - _phaseFirstBeat;
 
@@ -94,12 +93,7 @@ public class Judge : MonoBehaviour
 
         if (_counterActive && beat >= _phaseFirstBeat)
         {
-            if (GameManager.Instance.Metronome.HalfBeatsEnabled) 
-            {
-                _halfBeatCounter++;
-
-                if (_halfBeatCounter % 2 != 1) return;
-            }
+            if (GameManager.Instance.Metronome.HalfBeatsEnabled && ((beat - _phaseFirstBeat) % 2 != 0)) return;
 
             OnCounterWindowOpen?.Invoke();
             SetNextInput(0);
@@ -115,7 +109,7 @@ public class Judge : MonoBehaviour
     {
         _windowOpen = false;
 
-        if (_counterWindowOpen && _targetBeat == _phaseFirstBeat + 1)
+        if (_counterWindowOpen && _targetBeat == _phaseFirstBeat)
         {
             _counterWindowOpen = false;
             _counterAvailable = false;
@@ -167,7 +161,8 @@ public class Judge : MonoBehaviour
 
     private void ReceiveCounterPress(double inputTime)
     {
-        if (!_counterWindowOpen || _counterPressed) return;
+        if (!_counterWindowOpen || _counterPressed || _counterActive) return;
+        _counterWindowOpen = false;
         _counterPressed = true;
         _counterActive = true;
         _counterAvailable = false;
