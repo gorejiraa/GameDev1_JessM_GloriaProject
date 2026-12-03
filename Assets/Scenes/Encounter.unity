@@ -1467,11 +1467,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 323998315897533082, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -236.1
+      value: -235.2
       objectReference: {fileID: 0}
     - target: {fileID: 323998315897533082, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 169.8
+      value: 196.3
       objectReference: {fileID: 0}
     - target: {fileID: 323998315897533082, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -1479,11 +1479,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 425414885757056788, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 9
+      value: 4.6
       objectReference: {fileID: 0}
     - target: {fileID: 425414885757056788, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -126.77
+      value: -162.5
       objectReference: {fileID: 0}
     - target: {fileID: 427969246028182306, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_Sprite
@@ -1787,7 +1787,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1832140048698065360, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1891141318308549577, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_Color.b
@@ -3723,11 +3723,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8651153673672493532, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -232.55
+      value: -232.54999
       objectReference: {fileID: 0}
     - target: {fileID: 8651153673672493532, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -5.5071
+      value: -5.5071106
       objectReference: {fileID: 0}
     - target: {fileID: 8664432445456020572, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_fontSize
@@ -3835,11 +3835,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9099748699560076451, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -228.9
+      value: -227.2
       objectReference: {fileID: 0}
     - target: {fileID: 9099748699560076451, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -197.2
+      value: -223.3
       objectReference: {fileID: 0}
     - target: {fileID: 9099748699560076451, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -3996,7 +3996,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 53.8, y: -16.5}
+  m_AnchoredPosition: {x: 2.3547974, y: -6.799999}
   m_SizeDelta: {x: 162.7088, y: 47.1314}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &759311908
@@ -4053,8 +4053,8 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 1
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -4888,7 +4888,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 49.1, y: -82.5}
+  m_AnchoredPosition: {x: 29.009, y: -94.2}
   m_SizeDelta: {x: 162.7088, y: 47.1314}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1440440721
@@ -4945,8 +4945,8 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 1
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
