@@ -167,10 +167,16 @@ public class UIManager : MonoBehaviour
         _offsetDisplayText.text = $"{(GameManager.Instance.InputOffset > 0 ? "+" : "")}{GameManager.Instance.InputOffset}";
     }
 
+    public void ToggleProximityText(bool toggle) 
+    {
+        _proximityText.gameObject.SetActive(toggle);
+    }
+
     private void ResetState()
     {
         _lossPanel.SetActive(false);
         _winPanel.SetActive(false);
+        ToggleProximityText(true);
         ToggleGameplayUI(false);
         ToggleOffsetCalculationPanel(false);
         ToggleMainMenu(true);

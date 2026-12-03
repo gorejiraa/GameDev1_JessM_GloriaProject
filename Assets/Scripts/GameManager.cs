@@ -129,6 +129,7 @@ public class GameManager : MonoBehaviour
         UIManager.ToggleFirstTimePopup(false);
         UIManager.ToggleDisplayOffsetCalculation(false);
         UIManager.ToggleSettings(false);
+        UIManager.ToggleProximityText(false);
 
         Track track = OffsetCalculator.CalculationTrack;
 
@@ -141,6 +142,7 @@ public class GameManager : MonoBehaviour
         InputOffset = inputOffset;
         VisualOffset = visualOffset;
         UIManager.ToggleDisplayOffsetCalculation(true);
+        UIManager.ToggleProximityText(true);
     }
 
     public void ExitOffsetCalculation() 

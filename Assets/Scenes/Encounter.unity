@@ -1586,7 +1586,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 630290223921279329, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
-      value: 2
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 630290223921279329, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -1724,6 +1724,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 5136787846983897528, guid: 4d6fd5d1f4ddaaf4d9271e525e6ace48, type: 3}
+    - target: {fileID: 1265287195752268591, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
+      propertyPath: m_text
+      value: Perfect! (+23)
+      objectReference: {fileID: 0}
     - target: {fileID: 1277679284982371288, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: -0.0000076293945
@@ -1854,7 +1858,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1832140048698065360, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1882621079227224254, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 190
+      objectReference: {fileID: 0}
+    - target: {fileID: 1882621079227224254, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 47
       objectReference: {fileID: 0}
     - target: {fileID: 1883470802221041797, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_IsActive
@@ -2226,7 +2238,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3121165541622166555, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
-      value: -2
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 3121165541622166555, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -2757,6 +2769,10 @@ PrefabInstance:
       value: 0.9528302
       objectReference: {fileID: 0}
     - target: {fileID: 4360170360280446158, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
+      propertyPath: m_text
+      value: Press spacebar to get your input offset :P
+      objectReference: {fileID: 0}
+    - target: {fileID: 4360170360280446158, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_fontColor.b
       value: 0.08627451
       objectReference: {fileID: 0}
@@ -3008,6 +3024,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 5491343668736796197, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ExitOffsetCalculation
+      objectReference: {fileID: 0}
     - target: {fileID: 5497064256211271826, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: -9.5
@@ -3035,6 +3055,10 @@ PrefabInstance:
     - target: {fileID: 5519564800513012503, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 65.509
+      objectReference: {fileID: 0}
+    - target: {fileID: 5569589742848538978, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
+      propertyPath: m_Name
+      value: CompleteButton
       objectReference: {fileID: 0}
     - target: {fileID: 5653089561808741363, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_fontColor.b
@@ -3090,7 +3114,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5887810480888718725, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6027407805633361397, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -3103,6 +3127,10 @@ PrefabInstance:
     - target: {fileID: 6048574532611735558, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6054158588540916627, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: BeginOffsetCalculation
       objectReference: {fileID: 0}
     - target: {fileID: 6111010575638945802, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_LocalScale.x
@@ -3229,7 +3257,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6277694798863327694, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6282044454821737696, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_fontSize
@@ -3810,6 +3838,10 @@ PrefabInstance:
     - target: {fileID: 8514116363059122576, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8578033719057855671, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
+      propertyPath: m_text
+      value: Looks good!
       objectReference: {fileID: 0}
     - target: {fileID: 8578033719057855671, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_fontSize

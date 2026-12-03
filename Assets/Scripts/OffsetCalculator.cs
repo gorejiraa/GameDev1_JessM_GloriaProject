@@ -144,7 +144,8 @@ public class OffsetCalculator : MonoBehaviour
         _phase = 2;
         PhaseOnePanel.SetActive(false);
         PhaseTwoPanel.SetActive(true);
-        OffsetDialogueText.SetText("Now, press spacebar in timing with the flash 10 times to find your input offset!");
+        OffsetDialogueText.SetText("Now, press spacebar in timing with the flash 10 times to find your input latency!");
+        CompletePhaseTwo();
     }
 
     private void CompletePhaseTwo() 
@@ -157,7 +158,7 @@ public class OffsetCalculator : MonoBehaviour
         GameManager.Instance.Metronome.ShiftJudgeDelta(GetOffsetAverageInt());
         foreach (Image i in VisualizerImages) i.gameObject.SetActive(false);
         TargetCircle.SetActive(true);
-        OffsetDialogueText.SetText("This is your input offset! You can tap the spacebar when the circles meet and adjust again until it feels right.");
+        OffsetDialogueText.SetText("Now to find your input latency, tap the spacebar when the circles meet and adjust the offset manually until you're able to get Perfect consistently! If you can't get it to feel right, feel free to try the last step again.");
     }
 
     private void SpawnNote() 
