@@ -1035,7 +1035,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &869424725196294741
 RectTransform:
   m_ObjectHideFlags: 0
@@ -4029,6 +4029,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   _perfectRange: 30
   _greatRange: 80
+  _counterWindowOpen: 0
   _hitSuccessSound: {fileID: 8300000, guid: 165247dfaa8e32443894d11bea44a47d, type: 3}
   _hitFailureSound: {fileID: 8300000, guid: 00b27680df0dc7f41acc1476bb0bbef4, type: 3}
   _nextCorrectInput: 0
@@ -5216,6 +5217,8 @@ MonoBehaviour:
   BeatsInBar: 8
   TimingWindowMargin: 80
   HalfBeatsEnabled: 0
+  _debugMessages: 0
+  _activeBeat: 0
   _beatDurationMs: 0
   _bufferTimeMs: 50
 --- !u!1 &2829986206579916648
@@ -5603,6 +5606,9 @@ MonoBehaviour:
     Sprite: {fileID: 1214736979298526842, guid: 30e1332f80fab224f9782fa000f9aea3, type: 3}
   - Name: tutorial
     Sprite: {fileID: -4591193824254702024, guid: 30e1332f80fab224f9782fa000f9aea3, type: 3}
+  _debugMessages: 0
+  _autoContinue: 0
+  _progressAfterAudio: 0
 --- !u!82 &6908686730751325964
 AudioSource:
   m_ObjectHideFlags: 0
