@@ -108,7 +108,7 @@ public class OffsetCalculator : MonoBehaviour
     private void FlashImage()
     {
         var img = VisualizerImages[_visImageIndex];
-        img.color = Color.yellow;
+        img.color = Color.cyan;
         StartCoroutine(Unflash(img));
         _visImageIndex = (_visImageIndex + 1) % VisualizerImages.Count;
     }
