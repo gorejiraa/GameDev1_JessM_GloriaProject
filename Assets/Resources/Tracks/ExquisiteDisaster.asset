@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Track
   Name: Exquisite Disaster
   Difficulty: 0
-  Song: {fileID: 0}
+  Song: {fileID: 8300000, guid: 82eddae71df6ccb4594ab1cf65536daa, type: 3}
   BPM: 120
   Offset: 80
   GameplayStartBeat: 0
@@ -28,26 +28,26 @@ MonoBehaviour:
   RandomPatterns: 1
   OrderedPatterns: 
   Dialogue:
-  - Time: 0
+  - Time: 72
     Dialogue:
     - Text: '[s="gloria"]Oh, honestly! You''re terribly difficult to get a read on!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 3a8e389391edb124985e28aa11be2fd2, type: 3}
     - Text: '[s="you"]Have you tried asking nicely?'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 1a9b3341a433fdd48908fd8d588b68e4, type: 3}
     - Text: '[s="gloria"]ASKING NICELY?! Where''s the fun in that?'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: d653f31538073924fa07a377ca7890bb, type: 3}
     - Text: '[s="you"]I thought you''d appreciate good manners'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 7fd6c9c9dfc3fb542a2db09892826fef, type: 3}
     - Text: '[s="gloria"]Oh, I appreciate LOTS of things, sweetheart!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: efc9f9bf1811d774faf6cf1c8996b8fd, type: 3}
     - Text: '[s="gloria"]OH! I HAVE JUST THE THING!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: d5a9160282281494980c4fb8be6c3ddd, type: 3}
     - Text: '[s="you"]I don''t like the sound of that'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: f2ff09b82bb8696438b37b773dd9fa96, type: 3}
     - Text: '[s="gloria"]Nonsense! It''s going to be MARVELLOUS!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: cc9a059edee10b0479332c922fdab3d6, type: 3}
     - Text: '[s="you"]That''s what I''m worried about'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: a9d62157b3a568049abf8beb993474aa, type: 3}
     - Text: '[s="gloria"]NOW, CUE MY MOST EXQUISTISELY DREADFUL SURPRISE MADE JUST
         FOR YOU!!!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 7b73927f4c9692f48995110a1fd7e4a3, type: 3}
