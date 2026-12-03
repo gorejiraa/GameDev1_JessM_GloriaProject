@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74dedcd54da02394a892896cb1029da0, type: 3}
+  m_Name: CastInSilver
+  m_EditorClassIdentifier: Assembly-CSharp::Track
+  Name: Cast In Silver
+  Difficulty: 2
+  Song: {fileID: 8300000, guid: c0fa57594e9f4c8499e2eee6f83d71c3, type: 3}
+  BPM: 141
+  Offset: 0
+  GameplayStartBeat: 1
+  BeatsInBar: 8
+  HalfBeatsEnabled: 0
+  LoopRegionStartBeat: 0
+  LoopRegionEndBeat: 0
+  EnemyHealth: 140
+  PlayerHealth: 10
+  Tutorial: 0
+  RandomPatterns: 0
+  OrderedPatterns: 01000000020000000100000003000000040000000200000005000000010000000200000004000000050000000300000001000000060000000200000005000000040000000300000006000000010000000500000002000000060000000400000003000000050000000100000006000000020000000400000005000000030000000100000003000000020000000400000001000000050000000300000002000000060000000400000005000000060000000400000002000000030000000500000006000000010000000400000005000000020000000600000004000000060000000500000003000000020000000600000004000000050000000600000001000000030000000400000005000000060000000500000004000000060000000200000003000000050000000600000004000000010000000500000006000000040000000300000002000000050000000400000006000000030000000500000006000000
+  Dialogue:
+  - Time: 0
+    Dialogue:
+    - Text: '[s="gloria"]Think you can keep up with me?'
+      Audio: {fileID: 8300000, guid: 0d2a0b55a3a65da4e91116bd4508100b, type: 3}
+    - Text: '[s="you"]Think you can keep up with me?'
+      Audio: {fileID: 8300000, guid: 20bf7236074166d4bb8a5db9919776cf, type: 3}
+    - Text: '[s="gloria"]OH, copying my routine already? CHEEKY! I LIKE IT!'
+      Audio: {fileID: 8300000, guid: dd6a4580afe21e54a83114f3eef21148, type: 3}
+  - Time: 100
+    Dialogue:
+    - Text: '[s="gloria"]Oh, I must say, you''ve got some rather impressive footwork!'
+      Audio: {fileID: 8300000, guid: 9b77e951988b62a47959d595a6e5f9b8, type: 3}
+    - Text: '[s="you"]You sound surprised'
+      Audio: {fileID: 8300000, guid: 92d6199db62a44042a80730b69482040, type: 3}
+    - Text: '[s="gloria"]Well, I wasn''t expecting such a NATURAL on my stage this
+        evening!'
+      Audio: {fileID: 8300000, guid: 19b97013245f87b41be7eb9a97e755f1, type: 3}
+    - Text: '[s="you"]Your stage? I thought this was a fight?'
+      Audio: {fileID: 8300000, guid: 068be35c06585c8418f2e9117d0bb8ce, type: 3}
+    - Text: '[s="gloria"]Why must you insist on separating the two?'
+      Audio: {fileID: 8300000, guid: 29baeb1e379f31d4fa39f901cc225cfd, type: 3}
+    - Text: '[s="you"]Because you''re trying to hit me!'
+      Audio: {fileID: 8300000, guid: 32c08c0ef90bebf4d94da37f3aeca629, type: 3}
+    - Text: '[s="gloria"]AND YOU''RE MAKING IT SO DIFFICULT!'
+      Audio: {fileID: 8300000, guid: 26698607c583473449200e33b89c4e26, type: 3}
+    - Text: '[s="you"]Funny, you seemed pretty confident a minute ago, don''t let
+        me steal your spotlight!'
+      Audio: {fileID: 8300000, guid: 466fd59a190eb77499706eef1c972492, type: 3}
+    - Text: '[s="gloria"]HA! Oh, we''re going to get along just wonderfully!'
+      Audio: {fileID: 8300000, guid: 96015d60d0bcc4f42b149315da219554, type: 3}

@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: ExquisiteDisaster
   m_EditorClassIdentifier: Assembly-CSharp::Track
   Name: Exquisite Disaster
-  Difficulty: 0
-  Song: {fileID: 0}
+  Difficulty: 1
+  Song: {fileID: 8300000, guid: 82eddae71df6ccb4594ab1cf65536daa, type: 3}
   BPM: 120
   Offset: 80
   GameplayStartBeat: 0
@@ -22,32 +22,32 @@ MonoBehaviour:
   HalfBeatsEnabled: 0
   LoopRegionStartBeat: 0
   LoopRegionEndBeat: 0
-  EnemyHealth: 10
-  PlayerHealth: 5
+  EnemyHealth: 115
+  PlayerHealth: 15
   Tutorial: 0
-  RandomPatterns: 1
-  OrderedPatterns: 
+  RandomPatterns: 0
+  OrderedPatterns: 01000000020000000100000003000000020000000400000001000000020000000400000005000000010000000300000002000000040000000100000005000000020000000600000004000000030000000500000002000000060000000400000005000000060000000400000002000000030000000500000006000000010000000400000006000000010000000300000002000000010000000400000005000000060000000400000003000000050000000200000006000000040000000500000001000000060000000300000004000000050000000600000002000000010000000300000004000000020000000500000001000000030000000500000004000000060000000200000005000000010000000400000006000000030000000500000004000000020000000600000005000000040000000600000005000000030000000600000004000000050000000200000006000000040000000500000006000000
   Dialogue:
-  - Time: 0
+  - Time: 72
     Dialogue:
     - Text: '[s="gloria"]Oh, honestly! You''re terribly difficult to get a read on!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 3a8e389391edb124985e28aa11be2fd2, type: 3}
     - Text: '[s="you"]Have you tried asking nicely?'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 1a9b3341a433fdd48908fd8d588b68e4, type: 3}
     - Text: '[s="gloria"]ASKING NICELY?! Where''s the fun in that?'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: d653f31538073924fa07a377ca7890bb, type: 3}
     - Text: '[s="you"]I thought you''d appreciate good manners'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 7fd6c9c9dfc3fb542a2db09892826fef, type: 3}
     - Text: '[s="gloria"]Oh, I appreciate LOTS of things, sweetheart!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: efc9f9bf1811d774faf6cf1c8996b8fd, type: 3}
     - Text: '[s="gloria"]OH! I HAVE JUST THE THING!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: d5a9160282281494980c4fb8be6c3ddd, type: 3}
     - Text: '[s="you"]I don''t like the sound of that'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: f2ff09b82bb8696438b37b773dd9fa96, type: 3}
     - Text: '[s="gloria"]Nonsense! It''s going to be MARVELLOUS!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: cc9a059edee10b0479332c922fdab3d6, type: 3}
     - Text: '[s="you"]That''s what I''m worried about'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: a9d62157b3a568049abf8beb993474aa, type: 3}
     - Text: '[s="gloria"]NOW, CUE MY MOST EXQUISTISELY DREADFUL SURPRISE MADE JUST
         FOR YOU!!!'
-      Audio: {fileID: 0}
+      Audio: {fileID: 8300000, guid: 7b73927f4c9692f48995110a1fd7e4a3, type: 3}
