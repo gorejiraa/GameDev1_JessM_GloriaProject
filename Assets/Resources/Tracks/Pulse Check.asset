@@ -17,14 +17,16 @@ MonoBehaviour:
   Song: {fileID: 8300000, guid: 62bcc70e8fb83d74da86115415e12f1f, type: 3}
   BPM: 135
   Offset: 50
-  GameplayStartBeat: 16
+  GameplayStartBeat: 26
   BeatsInBar: 8
   HalfBeatsEnabled: 0
+  LoopRegionStartBeat: 330
+  LoopRegionEndBeat: 458
   EnemyHealth: 250
   PlayerHealth: 5
   Tutorial: 0
   RandomPatterns: 0
-  OrderedPatterns: 
+  OrderedPatterns: 01000000020000000300000001000000
   Dialogue:
   - Time: 1
     Dialogue:
@@ -34,10 +36,9 @@ MonoBehaviour:
       Audio: {fileID: 8300000, guid: af522d15c7ca3f9499cd1ba04cb977b1, type: 3}
     - Text: '[s="gloria"]Keeping COUNT, DARLING! Someone has to!'
       Audio: {fileID: 8300000, guid: 1d0dd8662d07eeb4089ec26c858f4a45, type: 3}
-    - Text: '[s="you"]You are the one always changing the rhythm!'
+    - Text: '[s="gloria"]You are getting ever so slightly ahead of yourself!'
       Audio: {fileID: 8300000, guid: da3b5c6e7fd635948ad378f47fe4d7a9, type: 3}
-    - Text: '[s="gloria"]A performer must learn to ADAPT!'
+    - Text: '[s="you"]You''re the one always changing the rhythm!'
       Audio: {fileID: 8300000, guid: db5418c5594ea0845bec0334f0ea46e0, type: 3}
-    - Text: '[s="gloria"][patterns="1,2,3,4,5,6"]So come on now! Let''s put that
-        little pulse to the TEST!'
+    - Text: '[s="gloria"][patterns="1,2,3,4,5,6"]A performer must learn to ADAPT!'
       Audio: {fileID: 8300000, guid: ac961ed682dd44a4ba8ecf98dc1dc942, type: 3}

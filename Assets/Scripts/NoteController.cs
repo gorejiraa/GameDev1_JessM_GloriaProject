@@ -26,7 +26,7 @@ public class NoteController : MonoBehaviour
         GameManager.EndBattle += Cancel;
         PlayerStatus.OnPlayerHealthEmpty += Cancel;
         EnemyEncounter.OnEnemyHealthEmpty += Cancel;
-        Judge.OnCounterStarted += HoverEnemy;
+        Judge.OnCounterStarted += Cancel;
     }
 
     public void Initialize(float hitTime, Note note, bool gold = false)
@@ -59,6 +59,7 @@ public class NoteController : MonoBehaviour
         Vector3 randomOffset = new Vector3(Random.Range(-offsetMax, offsetMax), Random.Range(0, offsetMax));
 
         transform.position = enemyPos + randomOffset;
+        targetScale = 0;
     }
 
     void Update()
@@ -93,6 +94,6 @@ public class NoteController : MonoBehaviour
         GameManager.EndBattle -= Cancel;
         PlayerStatus.OnPlayerHealthEmpty -= Cancel;
         EnemyEncounter.OnEnemyHealthEmpty -= Cancel;
-        Judge.OnCounterStarted -= HoverEnemy;
+        Judge.OnCounterStarted -= Cancel;
     }
 }

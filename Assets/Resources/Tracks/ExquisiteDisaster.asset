@@ -12,14 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 74dedcd54da02394a892896cb1029da0, type: 3}
   m_Name: ExquisiteDisaster
   m_EditorClassIdentifier: Assembly-CSharp::Track
-  Name: 
+  Name: Exquisite Disaster
   Difficulty: 0
   Song: {fileID: 0}
-  BPM: 0
-  Offset: 0
+  BPM: 120
+  Offset: 80
   GameplayStartBeat: 0
   BeatsInBar: 8
   HalfBeatsEnabled: 0
+  LoopRegionStartBeat: 0
+  LoopRegionEndBeat: 0
   EnemyHealth: 10
   PlayerHealth: 5
   Tutorial: 0

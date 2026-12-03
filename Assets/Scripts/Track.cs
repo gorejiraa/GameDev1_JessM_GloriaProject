@@ -24,6 +24,8 @@ public class Track : ScriptableObject
     public int GameplayStartBeat = 0;
     public int BeatsInBar = 8;
     public bool HalfBeatsEnabled = false;
+    public int LoopRegionStartBeat = 0;
+    public int LoopRegionEndBeat = 0;
 
     [Header("Difficulty")]
     public int EnemyHealth = 10;

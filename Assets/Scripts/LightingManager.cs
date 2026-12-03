@@ -10,9 +10,9 @@ public class LightingManager : MonoBehaviour
     [SerializeField] private float BattleDimness = 0.8f;
     [SerializeField] private int BeatsToDim = 8;
     [SerializeField] private int BeatsToBeDimBeforeStart = 8;
+    private float _effectiveDimness;
 
     private int _startBattleBeat = 999;
-    private bool _spotlightsEnabled = true;
 
     [SerializeField] private bool _debugMessages = false;
 
@@ -20,12 +20,15 @@ public class LightingManager : MonoBehaviour
     void Start()
     {
         GlobalLight.intensity = 1f;
+        _effectiveDimness = BattleDimness;
 
         Choreographer.OnSwitchToDemoState += EnemyLighting;
         Choreographer.OnSwitchToListenState += PlayerLighting;
         GameManager.ResetGameState += ResetState;
-        EnemyEncounter.OnEnemyHealthEmpty += DisableSpotlights;
-        PlayerStatus.OnPlayerHealthEmpty += DisableSpotlights;
+        EnemyEncounter.OnEnemyHealthEmpty += ResetState;
+        PlayerStatus.OnPlayerHealthEmpty += ResetState;
+        Judge.OnCounterStarted += StartCounterAttack;
+        Judge.OnCounterEnded += EndCounterAttack;
     }
 
     // Update is called once per frame
@@ -36,7 +39,7 @@ public class LightingManager : MonoBehaviour
         int dimEnd = _startBattleBeat - BeatsToBeDimBeforeStart;
 
         //Debug.Log($"Current beat: {currentBeat} (Waiting to dim at beat {dimStart})");
-        if (currentBeat < dimStart) 
+        if (currentBeat < dimStart || !GameManager.Instance.Metronome.GameplayActive) 
         {
             GlobalLight.intensity = 1f;
         }
@@ -44,13 +47,13 @@ public class LightingManager : MonoBehaviour
         {
             float progress = Mathf.InverseLerp(dimStart, dimEnd, (float)currentBeat);
 
-            GlobalLight.intensity = Mathf.Lerp(1f, BattleDimness, progress);
+            GlobalLight.intensity = Mathf.Lerp(1f, _effectiveDimness, progress);
 
             //Debug.Log($"Dimming lights to {GlobalLight.intensity}");
         }
         else if (currentBeat > dimEnd)
         {
-            GlobalLight.intensity = BattleDimness;
+            GlobalLight.intensity = _effectiveDimness;
         }
     }
 
@@ -62,7 +65,6 @@ public class LightingManager : MonoBehaviour
 
     private void EnemyLighting() 
     {
-        if (!_spotlightsEnabled) return;
         if (_debugMessages) Debug.Log("Swapping to enemy light");
 
         PlayerLight.SetActive(false);
@@ -71,25 +73,45 @@ public class LightingManager : MonoBehaviour
 
     private void PlayerLighting()
     {
-        if (!_spotlightsEnabled) return;
         if (_debugMessages) Debug.Log("Swapping to player light");
 
         PlayerLight.SetActive(true);
         EnemyLight.SetActive(false);
     }
 
-    private void ResetState() 
+    private void DisableSpotlights() 
     {
         if (_debugMessages) Debug.Log("Resetting lights");
 
         PlayerLight.SetActive(false);
         EnemyLight.SetActive(false);
-        _spotlightsEnabled = true;
     }
 
-    private void DisableSpotlights() 
+    private void StartCounterAttack() 
     {
-        ResetState();
-        _spotlightsEnabled = false;
+        DisableSpotlights();
+
+        _effectiveDimness = BattleDimness / 2;
+
+        Judge.OnCounterWindowOpen += EnemyLighting;
+        Judge.OnCounterWindowClosed += DisableSpotlights;
+    }
+
+    private void EndCounterAttack() 
+    {
+        _effectiveDimness = BattleDimness;
+
+        Judge.OnCounterWindowOpen -= EnemyLighting;
+        Judge.OnCounterWindowClosed -= DisableSpotlights;
+    }
+
+    private void ResetState()
+    {
+        DisableSpotlights();
+        _effectiveDimness = BattleDimness;
+        GlobalLight.intensity = 1f;
+
+        Judge.OnCounterWindowOpen -= EnemyLighting;
+        Judge.OnCounterWindowClosed -= DisableSpotlights;
     }
 }
