@@ -24,8 +24,13 @@ public class Metronome : MonoBehaviour
     private readonly WindowClock _judge = new WindowClock();
 
     private double _trackOffsetMs;
+    private int _beatLoopOffset;
+    private int _loopRegionStartBeat;
+    private int _loopRegionEndBeat;
 
     [Header("Debug Info")]
+    [SerializeField] private bool _debugMessages = false;
+    [SerializeField] private int _activeBeat;
     [SerializeField] private double _beatDurationMs;
     [SerializeField] private double _bufferTimeMs = 50;
 
@@ -38,7 +43,9 @@ public class Metronome : MonoBehaviour
         _audio.Opened += beat => 
         { 
             OnBeatWindowOpened?.Invoke(); 
-            OnBeatWindowOpenedWithBeat?.Invoke(beat); 
+            OnBeatWindowOpenedWithBeat?.Invoke(beat);
+            _activeBeat = _audio.ActiveBeat;
+            LoopCheck(beat);
         };
         _audio.Passed += () => OnBeatPassed?.Invoke();
         _audio.Closed += () => OnBeatWindowClosed?.Invoke();
@@ -64,6 +71,10 @@ public class Metronome : MonoBehaviour
         
         HalfBeatsEnabled = track.HalfBeatsEnabled;
         TimingWindowMargin = timingWindow;
+
+        _beatLoopOffset = 0;
+        _loopRegionEndBeat = track.LoopRegionEndBeat;
+        _loopRegionStartBeat = track.LoopRegionStartBeat;
 
         _beatDurationMs = (60 / BPM) * 1000;
         if (HalfBeatsEnabled) _beatDurationMs /= 2;
@@ -107,6 +118,25 @@ public class Metronome : MonoBehaviour
     public double BeatTimeMs(int beat)
     {
         return _beatDurationMs * (beat - 1) + _trackOffsetMs;
+    }
+
+    private void LoopCheck(int beat) 
+    {
+        if (_loopRegionEndBeat == 0 || _loopRegionStartBeat == 0) return;
+
+        if (beat >= _loopRegionEndBeat + _beatLoopOffset) 
+        {
+            if (_debugMessages) Debug.Log($"Beat: {beat} vs Loop Time: {_loopRegionEndBeat + _beatLoopOffset} (LoopEnd {_loopRegionEndBeat} + LoopOffset {_beatLoopOffset}");
+
+            _beatLoopOffset += _loopRegionEndBeat - _loopRegionStartBeat;
+
+            SetSongTimeAtBeat(_loopRegionStartBeat);
+        }
+    }
+
+    public void SetSongTimeAtBeat(int beat) 
+    {
+        _music.AudioSource.time = (float)BeatTimeMs(beat + 1) / 1000;
     }
 
     public double NextBeatPositionDspTime()

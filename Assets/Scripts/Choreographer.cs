@@ -126,6 +126,8 @@ public class Choreographer : MonoBehaviour
                     SpawnNote(promptHitTime, Note.Blank, true);
                 }
 
+                if (_currentPatternBeat >= _currentPatternLength - 2) GameManager.Instance.Judge.TryOpenCounterWindow();
+
                 _currentPatternBeat++;
             }
             if (_nextDemoBeat == _nextListenBeat)
@@ -133,7 +135,7 @@ public class Choreographer : MonoBehaviour
                 _nextDemoBeat += _currentPatternLength;
                 _currentPatternBeat = 0;
                 _state = ChoreographerState.Listening;
-                GameManager.Instance.Judge.SetListenPhase(_currentPattern, _nextListenBeat, GameManager.Instance.Counter.IsFull);
+                GameManager.Instance.Judge.SetListenPhase(_currentPattern, _nextListenBeat);
                 OnSwitchToListenState?.Invoke();
             }
         }
