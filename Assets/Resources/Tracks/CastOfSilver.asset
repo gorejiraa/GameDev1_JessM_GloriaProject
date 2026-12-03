@@ -22,7 +22,7 @@ MonoBehaviour:
   HalfBeatsEnabled: 0
   LoopRegionStartBeat: 0
   LoopRegionEndBeat: 0
-  EnemyHealth: 10
+  EnemyHealth: 150
   PlayerHealth: 5
   Tutorial: 0
   RandomPatterns: 1

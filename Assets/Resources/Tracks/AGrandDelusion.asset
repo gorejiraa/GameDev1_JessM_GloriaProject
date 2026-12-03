@@ -12,16 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 74dedcd54da02394a892896cb1029da0, type: 3}
   m_Name: AGrandDelusion
   m_EditorClassIdentifier: Assembly-CSharp::Track
-  Name: 
-  Difficulty: 0
-  Song: {fileID: 0}
+  Name: A Grand Delusiom
+  Difficulty: 3
+  Song: {fileID: 8300000, guid: aa696576e045e034eb95968c215b6d2e, type: 3}
   BPM: 0
   Offset: 0
   GameplayStartBeat: 0
   BeatsInBar: 8
   HalfBeatsEnabled: 0
-  EnemyHealth: 10
-  PlayerHealth: 5
+  LoopRegionStartBeat: 0
+  LoopRegionEndBeat: 0
+  EnemyHealth: 100
+  PlayerHealth: 10
   Tutorial: 0
   RandomPatterns: 1
   OrderedPatterns: 
