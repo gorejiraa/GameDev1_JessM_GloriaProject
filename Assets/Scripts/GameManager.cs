@@ -35,6 +35,9 @@ public class GameManager : MonoBehaviour
 
     private Track _currentTrack;
 
+    [SerializeField] private AudioClip _winSoundEffect;
+    private AudioSource _audioSource;
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -67,6 +70,8 @@ public class GameManager : MonoBehaviour
 
         UIManager.ToggleFirstTimePopup(_firstTimePlaying);
         PlayerPrefs.SetInt("FirstTimePlaying", 1);
+
+        _audioSource = GetComponent<AudioSource>();
     }
 
     public void StartTrack(Track track) 
@@ -113,6 +118,7 @@ public class GameManager : MonoBehaviour
         DialogueManager.AddAllTimedDialogue(track.Dialogue);
         PlayerStatus.Health.SetMaxHealth(track.PlayerHealth);
         Enemy.Health.SetMaxHealth(track.EnemyHealth);
+        Counter.ResetValues();
     }
 
     public void BeginOffsetCalculation() 
@@ -167,7 +173,7 @@ public class GameManager : MonoBehaviour
     {
         EndBattle?.Invoke();
 
-        ToggleMusic?.Invoke(false);
+        Music.WinEffect();
         Metronome.ToggleGameplay(false);
         Choreographer.ResetValues();
 
@@ -192,9 +198,13 @@ public class GameManager : MonoBehaviour
         {
             LoseGame();
         }
-        if (Calibrating) 
+        if (Calibrating)
         {
             ExitOffsetCalculation();
+        }
+        else 
+        {
+            ReturnToMenu();
         }
     }
 

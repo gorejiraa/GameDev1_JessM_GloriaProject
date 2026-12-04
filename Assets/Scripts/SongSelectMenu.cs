@@ -1,12 +1,15 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class SongSelectMenu : MonoBehaviour
 {
     public List<Track> Songs;
 
+    public Button StartButton;
     public TextMeshProUGUI TitleText;
+    public TextMeshProUGUI SubtitleText;
     public TextMeshProUGUI DifficultyText;
 
     private int _trackIndex = 0;
@@ -15,6 +18,12 @@ public class SongSelectMenu : MonoBehaviour
     [SerializeField] private Color _mediumColor = Color.orange;
     [SerializeField] private Color _hardColor = Color.red;
     [SerializeField] private Color _impossibleColor = Color.darkRed;
+
+    private void Start()
+    {
+        MusicController.StartingSongLoad += DisableStartButton;
+        MusicController.SongLoaded += EnableStartButton;
+    }
 
     private void OnEnable()
     {
@@ -44,6 +53,7 @@ public class SongSelectMenu : MonoBehaviour
     {
         if (Songs[_trackIndex].Song.loadState != AudioDataLoadState.Loaded) return;
 
+        GameManager.Instance.Music.UnloadSongsExcept(Songs[_trackIndex].Song);
         GameManager.Instance.StartTrack(Songs[_trackIndex]);
     }
 
@@ -57,6 +67,7 @@ public class SongSelectMenu : MonoBehaviour
     public void DisplaySongDetails() 
     {
         TitleText.text = Songs[_trackIndex].Name;
+        SubtitleText.text = Songs[_trackIndex].Subtitle;
         DifficultyText.text = $"{Songs[_trackIndex].Difficulty.ToString()}\n{Songs[_trackIndex].BPM.ToString()} BPM";
 
         GameManager.Instance.Music.PreviewSong(Songs[_trackIndex].Song, 30f);
@@ -76,5 +87,15 @@ public class SongSelectMenu : MonoBehaviour
                 DifficultyText.color = _impossibleColor;
                 break;
         }
+    }
+
+    private void DisableStartButton() 
+    {
+        StartButton.interactable = false;
+    }
+
+    private void EnableStartButton() 
+    {
+        StartButton.interactable = true;
     }
 }

@@ -17,6 +17,7 @@ public class CounterAttack : MonoBehaviour
     [SerializeField] private int _damagePerHit = 2;
     [SerializeField] private int _perfectDamage = 3;
     private float _charge;
+    private bool _enabled;
     public bool IsFull => _charge >= _maxCharge;
     public float ChargePercent => _charge / _maxCharge;
 
@@ -39,6 +40,8 @@ public class CounterAttack : MonoBehaviour
 
     private void Add(float amount)
     {
+        if (!_enabled) return;
+
         bool wasFull = IsFull;
         _charge = Mathf.Min(_charge + amount, _maxCharge);
         OnChargeChanged?.Invoke(_charge / _maxCharge);
@@ -47,5 +50,22 @@ public class CounterAttack : MonoBehaviour
             if (_counterBarFilledSound != null) _audioSource.PlayOneShot(_counterBarFilledSound);
             OnChargeFull?.Invoke();
         }
+    }
+
+    public void ToggleEnabled(bool toggle)
+    {
+        _enabled = toggle;
+    }
+
+    public void Fill() 
+    {
+        Add(_maxCharge);
+    }
+
+    public void ResetValues() 
+    {
+        _enabled = true;
+        _charge = 0;
+        OnChargeChanged?.Invoke(_charge / _maxCharge);
     }
 }

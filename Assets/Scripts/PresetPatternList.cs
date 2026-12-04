@@ -15,7 +15,10 @@ public enum PatternName
     I_VerticalChaos,
     J_Whiplash,
     K_Barrage,
-    L_GrandFinale
+    L_GrandFinale,
+    RandomEasy = 101,
+    RandomMedium = 102,
+    RandomHalfbeat = 103
 }
 
 [CreateAssetMenu(fileName = "PresetPatternList", menuName = "Scriptable Objects/PresetPatternList")]

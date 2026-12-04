@@ -116,6 +116,11 @@ public class AudioManager : MonoBehaviour
         GameManager.Instance.SaveVolume(volume, setting);
     }
 
+    public float GetMusicVolume() 
+    {
+        return _musicVolume * _masterVolume;
+    }
+
     public void LoadVolumeSettings(float master, float music, float sfx, float dialogue, float ui) 
     {
         _masterVolume = master;

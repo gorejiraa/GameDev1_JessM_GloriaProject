@@ -16,6 +16,7 @@ MonoBehaviour:
   Difficulty: 2
   Song: {fileID: 8300000, guid: 62bcc70e8fb83d74da86115415e12f1f, type: 3}
   BPM: 135
+  Subtitle: from SHEP's upcoming EP\n"Flesh and Machine"
   Offset: 50
   GameplayStartBeat: 26
   BeatsInBar: 8

@@ -52,7 +52,9 @@ public class EnemyEncounter : MonoBehaviour
         Metronome.OnBeatPassed += DemoBeatPassed;
         CounterAttack.OnCounterDamage += TakeDamage;
         GameManager.ResetGameState += ResetState;
-        Choreographer.OnPatternZero += ToggleInvincibility;
+        Choreographer.OnBlankPattern += ToggleInvincibility;
+        Judge.OnCounterStarted += OnCounterStart;
+        Judge.OnCounterEnded += OnCounterEnd;
 
         if (_matchAnimationTimerToTimingWindow) _spriteAnimationTime = (TimingWindow * 2) / 1000;
     }
@@ -86,6 +88,16 @@ public class EnemyEncounter : MonoBehaviour
             _audioSource.clip = noteAction.Sound;
             if (noteAction.Sound != null) _audioSource.PlayScheduled(GameManager.Instance.Metronome.NextBeatPositionDspTime());
         }
+    }
+
+    private void OnCounterStart() 
+    {
+    
+    }
+
+    private void OnCounterEnd() 
+    {
+    
     }
 
     private void DemoBeatPassed() 
