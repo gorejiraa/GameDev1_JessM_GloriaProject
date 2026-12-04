@@ -30,7 +30,7 @@ MonoBehaviour:
   Dialogue:
   - Time: 0
     Dialogue:
-    - Text: '[s="gloria"][patterns="1,2,3,4,5,6"]A proper waltz! How positively delightful!'
+    - Text: '[s="gloria"]A proper waltz! How positively delightful!'
       Audio: {fileID: 8300000, guid: f3cf83d3e7a944443ac4e4777caf7f88, type: 3}
     - Text: '[s="gloria"]Now, let''s see if you can manage a little three step...'
       Audio: {fileID: 8300000, guid: 0ec7dd3481c0b42458667297d60dfe5a, type: 3}

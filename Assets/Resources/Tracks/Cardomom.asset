@@ -30,7 +30,7 @@ MonoBehaviour:
   Dialogue:
   - Time: 0
     Dialogue:
-    - Text: '[s="gloria"][patterns="0"]Oh, I do LOVE a little persistence!'
+    - Text: '[s="gloria"][pause]Oh, I do LOVE a little persistence!'
       Audio: {fileID: 8300000, guid: c801411ac9a9c844b818f128d9cc7dab, type: 3}
     - Text: '[s="you"]You talk too much'
       Audio: {fileID: 8300000, guid: 96c2e26acb4b2fc4d88da3c91ea6898a, type: 3}
@@ -45,5 +45,5 @@ MonoBehaviour:
       Audio: {fileID: 8300000, guid: e0d249317a7f44e42b46496bc08ecb0e, type: 3}
     - Text: '[s="you"]Can we just finish this?'
       Audio: {fileID: 8300000, guid: 60cbd766b7bc8ff419751db2c1218275, type: 3}
-    - Text: '[s="gloria"][patterns="1,2,3,4,5,6"]With PLEASURE!'
+    - Text: '[s="gloria"][resume]With PLEASURE!'
       Audio: {fileID: 8300000, guid: 1c2cb267411e86e49aec6f146c9dca43, type: 3}

@@ -148,7 +148,7 @@ public class EnemyEncounter : MonoBehaviour
             case Note.Finish: _slideDirection = Vector2.zero; break;
         }
     }
-    private void ResetSprite() 
+    public void ResetSprite() 
     {
         _spriteRenderer.sprite = DefaultSprite;
         _spriteTimerActive = false;

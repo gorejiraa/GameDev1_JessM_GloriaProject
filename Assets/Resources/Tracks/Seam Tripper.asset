@@ -16,25 +16,22 @@ MonoBehaviour:
   Difficulty: 0
   Song: {fileID: 8300000, guid: 47e7e7bbe7b5e4d4f9db8a73cbc9ab1f, type: 3}
   BPM: 113
+  Subtitle: 
   Offset: 0
   GameplayStartBeat: 16
   BeatsInBar: 8
   HalfBeatsEnabled: 0
   LoopRegionStartBeat: 0
   LoopRegionEndBeat: 0
-  EnemyHealth: 150
+  EnemyHealth: 100
   PlayerHealth: 5
   Tutorial: 0
   RandomPatterns: 0
   OrderedPatterns: 010000000200000003000000010000000400000002000000050000000400000006000000020000000300000005000000010000000600000004000000060000000500000004000000060000000300000005000000020000000600000004000000050000000600000004000000050000000600000003000000060000000500000004000000060000000600000002000000050000000100000003000000040000000200000005000000060000000400000006000000
   Dialogue:
-  - Time: 0
-    Dialogue:
-    - Text: '[patterns="1,2,3,4,5,6"][auto="0"]'
-      Audio: {fileID: 0}
   - Time: 92
     Dialogue:
-    - Text: '[s="gloria"][patterns="0"]Well, well, WELL! What a curious little predicament
+    - Text: '[s="gloria"][pause]Well, well, WELL! What a curious little predicament
         we''ve found ourselves in!'
       Audio: {fileID: 8300000, guid: 448c119f9fc13f341bc5eb6dd16c08ee, type: 3}
     - Text: '[s="gloria"]I simply must say, you have got such the interesting little
@@ -72,5 +69,5 @@ MonoBehaviour:
       Audio: {fileID: 8300000, guid: 81198c5f8540a52498dbcd246841ca60, type: 3}
     - Text: '[s="gloria"]HA HA HA'
       Audio: {fileID: 8300000, guid: 2c7141f018758b54b84ffc8fe6daea10, type: 3}
-    - Text: '[s="gloria"][patterns="1,2,3,4,5,6"]OH, you''re going to LOVE this!!'
+    - Text: '[s="gloria"][resume]OH, you''re going to LOVE this!!'
       Audio: {fileID: 8300000, guid: 44a3a40da91c46b4cb4a39ee9921fa0d, type: 3}

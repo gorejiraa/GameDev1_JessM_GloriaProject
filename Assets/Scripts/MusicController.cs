@@ -10,6 +10,7 @@ public class MusicController : MonoBehaviour
 
     public AudioSource AudioSource;
     [SerializeField] private float _pitchReduction = 1f;
+    [SerializeField] private float _songFadeoutTime = 4f; 
     [SerializeField] private double _leadInSeconds = 0.25;
     [SerializeField] private AudioClip _titleScreenMusic;
     private bool _playingMusic = true;
@@ -42,7 +43,7 @@ public class MusicController : MonoBehaviour
 
         if (_fade)
         {
-            Mathf.Max(0f, AudioSource.volume - Time.deltaTime * GameManager.Instance.AudioManager.GetMusicVolume());
+            AudioSource.volume = Mathf.Max(0f, AudioSource.volume - (Time.deltaTime / _songFadeoutTime) * GameManager.Instance.AudioManager.GetMusicVolume());
         }
         else if (_playingMusic)
         {

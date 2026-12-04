@@ -169,6 +169,7 @@ public class GameManager : MonoBehaviour
         ToggleMusic?.Invoke(false);
         Metronome.ToggleGameplay(false);
         Choreographer.ResetValues();
+        Enemy.ResetSprite();
 
         UIManager.ShowLossPanel();
     }
@@ -177,9 +178,12 @@ public class GameManager : MonoBehaviour
     {
         EndBattle?.Invoke();
 
+        _audioSource.clip = _winSoundEffect;
+        _audioSource.Play();
         Music.WinEffect();
         Metronome.ToggleGameplay(false);
         Choreographer.ResetValues();
+        Enemy.ResetSprite();
 
         UIManager.ShowWinPanel();
     }
@@ -224,6 +228,8 @@ public class GameManager : MonoBehaviour
         ResetGameState?.Invoke();
         IndicatorManager.ToggleIndicators(false);
         Music.PlayMenuMusic();
+        Enemy.ResetSprite();
+        if (_audioSource.isPlaying) _audioSource.Stop();
     }
 
     public void SongSelectButton() 

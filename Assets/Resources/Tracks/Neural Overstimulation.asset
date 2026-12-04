@@ -16,25 +16,22 @@ MonoBehaviour:
   Difficulty: 3
   Song: {fileID: 8300000, guid: 12dbf4baa7333ea43a1e3ffcccd22682, type: 3}
   BPM: 175
+  Subtitle: 
   Offset: 52
   GameplayStartBeat: 16
   BeatsInBar: 8
   HalfBeatsEnabled: 1
   LoopRegionStartBeat: 0
   LoopRegionEndBeat: 0
-  EnemyHealth: 150
+  EnemyHealth: 200
   PlayerHealth: 5
   Tutorial: 0
   RandomPatterns: 0
   OrderedPatterns: 010000000200000003000000010000000400000005000000020000000600000004000000030000000500000006000000050000000400000006000000020000000500000004000000060000000300000005000000060000000400000006000000060000000500000004000000060000000500000006000000030000000600000002000000010000000400000003000000
   Dialogue:
-  - Time: 0
-    Dialogue:
-    - Text: '[patterns="7,8,9"][auto="0"]'
-      Audio: {fileID: 0}
   - Time: 75
     Dialogue:
-    - Text: '[s="gloria"][patterns="0"]OHOHO!'
+    - Text: '[s="gloria"][pause]OHOHO!'
       Audio: {fileID: 8300000, guid: 4bb3e7cd6b294d44ea518536136b18d4, type: 3}
     - Text: '[s="gloria"]A little footwork!'
       Audio: {fileID: 8300000, guid: 0f825a63553245e49a39cbbaa00f0715, type: 3}
@@ -59,6 +56,5 @@ MonoBehaviour:
       Audio: {fileID: 8300000, guid: 1129bd45081b76248b487ab76dcf6476, type: 3}
     - Text: '[s="you"]What is wrong with you..?'
       Audio: {fileID: 8300000, guid: 637e6f51e4129044b825f730852aa368, type: 3}
-    - Text: '[s="gloria"][patterns="2,4,5,6"]Don''t look so serious! This is supposed
-        to be FUN!'
+    - Text: '[s="gloria"][resume]Don''t look so serious! This is supposed to be FUN!'
       Audio: {fileID: 8300000, guid: 8013292ea6c920244940498528375a6c, type: 3}

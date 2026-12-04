@@ -30,7 +30,7 @@ MonoBehaviour:
   Dialogue:
   - Time: 72
     Dialogue:
-    - Text: '[s="gloria"]Oh, honestly! You''re terribly difficult to get a read on!'
+    - Text: '[s="gloria"][pause]Oh, honestly! You''re terribly difficult to get a read on!'
       Audio: {fileID: 8300000, guid: 3a8e389391edb124985e28aa11be2fd2, type: 3}
     - Text: '[s="you"]Have you tried asking nicely?'
       Audio: {fileID: 8300000, guid: 1a9b3341a433fdd48908fd8d588b68e4, type: 3}
@@ -48,6 +48,6 @@ MonoBehaviour:
       Audio: {fileID: 8300000, guid: cc9a059edee10b0479332c922fdab3d6, type: 3}
     - Text: '[s="you"]That''s what I''m worried about'
       Audio: {fileID: 8300000, guid: a9d62157b3a568049abf8beb993474aa, type: 3}
-    - Text: '[s="gloria"]NOW, CUE MY MOST EXQUISTISELY DREADFUL SURPRISE MADE JUST
+    - Text: '[s="gloria"][resume]NOW, CUE MY MOST EXQUISTISELY DREADFUL SURPRISE MADE JUST
         FOR YOU!!!'
       Audio: {fileID: 8300000, guid: 7b73927f4c9692f48995110a1fd7e4a3, type: 3}

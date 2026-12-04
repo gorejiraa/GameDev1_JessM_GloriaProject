@@ -16,13 +16,14 @@ MonoBehaviour:
   Difficulty: 0
   Song: {fileID: 8300000, guid: c286b05a0085d23469bac3b9e456e4b8, type: 3}
   BPM: 150
+  Subtitle: 
   Offset: 60
   GameplayStartBeat: 16
   BeatsInBar: 8
   HalfBeatsEnabled: 0
   LoopRegionStartBeat: 0
   LoopRegionEndBeat: 0
-  EnemyHealth: 150
+  EnemyHealth: 100
   PlayerHealth: 5
   Tutorial: 0
   RandomPatterns: 0
@@ -40,7 +41,7 @@ MonoBehaviour:
       Audio: {fileID: 8300000, guid: e0b5d00f6ab551441aaad3d2083eb584, type: 3}
   - Time: 100
     Dialogue:
-    - Text: "[s=\"gloria\"]Just a thought I had my dear\u2026 "
+    - Text: "[s=\"gloria\"][pause]Just a thought I had my dear\u2026 "
       Audio: {fileID: 0}
     - Text: '[s="gloria"]but have you ever wondered why dreams never make any sense?'
       Audio: {fileID: 0}
@@ -53,5 +54,5 @@ MonoBehaviour:
       Audio: {fileID: 0}
     - Text: '[s="gloria"]OOHOHOH  '
       Audio: {fileID: 0}
-    - Text: '[s="gloria"]HAHAHA! '
+    - Text: '[s="gloria"][resume]HAHAHA! '
       Audio: {fileID: 0}

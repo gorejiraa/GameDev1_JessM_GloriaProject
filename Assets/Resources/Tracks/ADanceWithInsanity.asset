@@ -16,6 +16,7 @@ MonoBehaviour:
   Difficulty: 2
   Song: {fileID: 8300000, guid: ffc73f499c73bc043aad77f4d3565abb, type: 3}
   BPM: 150
+  Subtitle: 
   Offset: 0
   GameplayStartBeat: 24
   BeatsInBar: 8
@@ -28,14 +29,9 @@ MonoBehaviour:
   RandomPatterns: 0
   OrderedPatterns: 01000000020000000100000003000000020000000100000004000000030000000200000005000000040000000600000001000000050000000200000006000000030000000400000005000000060000000100000002000000030000000100000004000000020000000500000006000000040000000500000006000000030000000400000006000000020000000500000004000000060000000500000006000000050000000400000006000000030000000500000006000000040000000600000002000000050000000600000004000000050000000600000003000000060000000500000006000000040000000600000006000000050000000400000006000000050000000200000001000000040000000500000006000000030000000400000006000000
   Dialogue:
-  - Time: 0
-    Dialogue:
-    - Text: '[patterns="1,2,3,4,5,6"][auto="0"]'
-      Audio: {fileID: 0}
   - Time: 150
     Dialogue:
-    - Text: '[s="gloria"][patterns="0"]Well, well, WELL! Somebody''s been paying
-        attention!'
+    - Text: '[s="gloria"][pause]Well, well, WELL! Somebody''s been paying attention!'
       Audio: {fileID: 8300000, guid: 645954ad060b5114b942bd70f340ed1f, type: 3}
     - Text: '[s="you"]You''re not exactly subtle'
       Audio: {fileID: 8300000, guid: 723fe6ee866f97444898c0e9ef9b7ce7, type: 3}
@@ -49,6 +45,6 @@ MonoBehaviour:
       Audio: {fileID: 8300000, guid: 0bb348b10995f6248bda15ac880d97df, type: 3}
     - Text: '[s="gloria"]Now, chin up! Shoulders back!'
       Audio: {fileID: 8300000, guid: 676085869fe5bfa46aec0a083d91359c, type: 3}
-    - Text: '[s="gloria"][patterns="1,2,3,4,5,6"]If we''re going to do this, we''re
-        going to do it PROPERLY!'
+    - Text: '[s="gloria"][resume]If we''re going to do this, we''re going to do it
+        PROPERLY!'
       Audio: {fileID: 8300000, guid: d88345fbd170f764893e9582bd460321, type: 3}
