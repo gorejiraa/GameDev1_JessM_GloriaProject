@@ -17,6 +17,7 @@ public class Track : ScriptableObject
     public SongDifficulty Difficulty;
     public AudioClip Song;
     public float BPM;
+    public string Subtitle;
 
     [Header("Gameplay Numbers")]
     public float Offset;

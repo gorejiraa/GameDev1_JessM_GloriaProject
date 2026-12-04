@@ -236,9 +236,25 @@ public class DialogueManager : MonoBehaviour
                 auto = false;
                 GameManager.Instance.TutorialManager.ReceiveTutorialPrompt(value);
             }
-            else if (key == "patterns") 
+            else if (key == "EnableUI")
+            {
+                GameManager.Instance.UIManager.ToggleGameplayUI(true);
+            }
+            else if (key == "DisableUI")
+            {
+                GameManager.Instance.UIManager.ToggleGameplayUI(false);
+            }
+            else if (key == "patterns")
             {
                 GameManager.Instance.Choreographer.SetActivePatterns(value);
+            }
+            else if (key == "pause")
+            {
+                GameManager.Instance.Choreographer.ToggleBlankPatterns(true);
+            }
+            else if (key == "resume") 
+            {
+                GameManager.Instance.Choreographer.ToggleBlankPatterns(false);
             }
         }
 

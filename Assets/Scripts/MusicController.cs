@@ -1,14 +1,19 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class MusicController : MonoBehaviour
 {
+    public static event Action StartingSongLoad;
+    public static event Action SongLoaded;
+
     public AudioSource AudioSource;
     [SerializeField] private float _pitchReduction = 1f;
     [SerializeField] private double _leadInSeconds = 0.25;
     [SerializeField] private AudioClip _titleScreenMusic;
     private bool _playingMusic = true;
+    private bool _fade = false;
     [SerializeField] private bool _debugging = false;
 
     private readonly HashSet<AudioClip> _loadedAudio = new HashSet<AudioClip>();
@@ -35,11 +40,15 @@ public class MusicController : MonoBehaviour
             return;
         }
 
-        if (_playingMusic)
+        if (_fade)
+        {
+            Mathf.Max(0f, AudioSource.volume - Time.deltaTime * GameManager.Instance.AudioManager.GetMusicVolume());
+        }
+        else if (_playingMusic)
         {
             AudioSource.pitch = Mathf.Min(1f, AudioSource.pitch + Time.deltaTime * _pitchReduction);
         }
-        else 
+        else
         {
             AudioSource.pitch = Mathf.Max(0f, AudioSource.pitch - Time.deltaTime * _pitchReduction);
         }
@@ -83,6 +92,8 @@ public class MusicController : MonoBehaviour
     {
         if (_previewRoutine != null) StopCoroutine(_previewRoutine);
         AudioSource.Stop();
+        StartingSongLoad?.Invoke();
+
         _previewRoutine = StartCoroutine(PreviewRoutine(clip, startTime, delay));
     }
 
@@ -94,6 +105,7 @@ public class MusicController : MonoBehaviour
         while (clip.loadState == AudioDataLoadState.Loading) yield return null;
         if (clip.loadState != AudioDataLoadState.Loaded) yield break;
 
+        SongLoaded?.Invoke();
         _loadedAudio.Add(clip);
         AudioSource.clip = clip;
         AudioSource.pitch = 1f;
@@ -141,11 +153,28 @@ public class MusicController : MonoBehaviour
     private void ToggleMusic(bool toggle) 
     {
         _playingMusic = toggle;
+        if (toggle)
+        {
+            _fade = false;
+            ResetVolume();
+        }
+    }
+
+    public void WinEffect() 
+    {
+        _fade = true;
     }
 
     public void PlayMenuMusic() 
     {
+        _fade = false;
+        ResetVolume();
         PlaySong(_titleScreenMusic);
+    }
+
+    private void ResetVolume() 
+    {
+        GameManager.Instance.AudioManager.ApplyMasterVolume();
     }
 
     public double RealtimeToSongMs(double realtime)
