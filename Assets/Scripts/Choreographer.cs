@@ -4,22 +4,35 @@ using System.Linq;
 using System.Text.RegularExpressions;
 using UnityEngine;
 
-public enum ChoreographerState
-{
-    Setting,
-    Waiting,
-    Demonstrating,
-    Listening
-}
-
 public class Choreographer : MonoBehaviour
 {
+    private enum ChoreographerState
+    {
+        Setting,
+        Waiting,
+        Demonstrating,
+        Listening
+    }
+
+    private enum PatternMode
+    {
+        Random,
+        Pool,
+        Ordered
+    }
+
+    private static readonly Dictionary<PatternName, int[]> PatternPools = new Dictionary<PatternName, int[]>
+    {
+        { PatternName.RandomEasy, new[] { 1, 2, 3, 4, 5, 6 } },
+        { PatternName.RandomHalfbeat, new[] { 7, 8, 9 } },
+    };
+
     public static event Action<int> OnBeatDemo;
     public static event Action OnSwitchToDemoState;
     public static event Action OnSwitchToListenState;
     public static event Action OnEndListenPhase;
     public static event Action<int, Note, int> OnNoteSpawned;
-    public static event Action<bool> OnPatternZero;
+    public static event Action<bool> OnBlankPattern;
     public static event Action OnCounterPrompt;
 
     private static readonly Regex _patternSetRegex = new Regex(@"\d+");
@@ -32,9 +45,17 @@ public class Choreographer : MonoBehaviour
     private List<Pattern> _allPresetPatterns;
     private List<Pattern> _activePresetPatterns;
     private List<Note> _currentPattern;
+    private List<PatternName> _orderedPatterns;
+    private bool _specificPatterns;
+    private int _orderedPatternIndex;
+    private bool _onBlanks;
+
+    private PatternMode _mode = PatternMode.Random;
+    private List<int> _poolIndexes = new List<int>();
+    private bool _blankOverride;
+    private int BarLength => _halfBeats ? _beatsInBar * 2 : _beatsInBar;
 
     private int _currentPatternBeat = 0;
-    private bool _randomPatterns = true;
     private int _currentPatternLength = 8;
     private int _beatsInBar = 8;
 
@@ -55,7 +76,7 @@ public class Choreographer : MonoBehaviour
         _allPresetPatterns = _patternList.Patterns.ToList();
     }
 
-    public void ResetValues() 
+    public void ResetValues()
     {
         _state = ChoreographerState.Waiting;
         _currentPattern = new List<Note>();
@@ -71,21 +92,27 @@ public class Choreographer : MonoBehaviour
     {
         _state = ChoreographerState.Waiting;
         _currentPattern = new List<Note>();
-        _halfBeats = track.HalfBeatsEnabled;
-        _activeBeat = 0;
-        _nextDemoBeat = _halfBeats ? (track.GameplayStartBeat * 2) + 1 : track.GameplayStartBeat + 1;
-        _nextListenBeat = _nextDemoBeat;
+
         _currentPatternBeat = 0;
-        _randomPatterns = track.RandomPatterns;
-        
+        _activeBeat = 0;
+        _orderedPatternIndex = 0;
+        _blankOverride = false;
 
         _beatsInBar = track.BeatsInBar;
-
         _currentPatternLength = _beatsInBar;
+        _halfBeats = track.HalfBeatsEnabled;
+        _orderedPatterns = track.OrderedPatterns;
+        _specificPatterns = track.OrderedPatterns.Count > 0 ? true : false;
+        
 
-        if (_allPresetPatterns.Count <= 0) _randomPatterns = true;
-
+        _mode = (track.OrderedPatterns != null && track.OrderedPatterns.Count > 0) ? PatternMode.Ordered
+              : (track.RandomPatterns || _allPresetPatterns.Count == 0) ? PatternMode.Random
+              : PatternMode.Pool;
+        _poolIndexes = DefaultPool();
         _activePresetPatterns = _allPresetPatterns.ToList();
+
+        _nextDemoBeat = _halfBeats ? (track.GameplayStartBeat * 2) + 1 : track.GameplayStartBeat + 1;
+        _nextListenBeat = _nextDemoBeat;
     }
 
     // Update is called once per frame
@@ -93,7 +120,7 @@ public class Choreographer : MonoBehaviour
     {
         if (GameManager.Instance.Metronome.GetActiveBeat() != -1) _activeBeat = GameManager.Instance.Metronome.GetActiveBeat();
 
-        if (_state == ChoreographerState.Waiting) 
+        if (_state == ChoreographerState.Waiting)
         {
             if (_activeBeat >= _nextDemoBeat - BeatsBeforeSetting) _state = ChoreographerState.Setting;
         }
@@ -110,7 +137,7 @@ public class Choreographer : MonoBehaviour
             {
                 // Demo the beat using pattern[CurrentPatternBeat]
                 OnBeatDemo.Invoke((int)_currentPattern[_currentPatternBeat]);
-                float noteHitTime = (float)GameManager.Instance.Metronome.BeatTimeMs(_activeBeat + _currentPatternLength) 
+                float noteHitTime = (float)GameManager.Instance.Metronome.BeatTimeMs(_activeBeat + _currentPatternLength)
                     + GameManager.Instance.VisualOffset;
                 SpawnNote(noteHitTime, (Note)_currentPattern[_currentPatternBeat]);
 
@@ -173,78 +200,71 @@ public class Choreographer : MonoBehaviour
 
     public void SetNextPattern()
     {
-        if (_randomPatterns)
+        List<Note> notes;
+        if (_blankOverride) notes = FromPreset(0);
+        else
         {
-            GenerateRandomPattern();
-        }
-        else 
-        {
-            SelectRandomPatternPreset();
-        }
-    }
-
-    private void GenerateRandomPattern() 
-    {
-        int minRange = 0;
-        if (_disableBlanks) minRange = 1;
-
-        _currentPattern.Clear();
-
-        for (int i = 0; i < _currentPatternLength; i++)
-        {
-            int note = UnityEngine.Random.Range(minRange, 5);
-            _currentPattern.Add((Note)note);
-        }
-
-        if (_lastSequenceNoteIsGo) _currentPattern[_currentPatternLength - 1] = Note.Finish;
-
-        if (_debugMessages) Debug.Log($"Next random pattern: {string.Join(", ", _currentPattern)}");
-    }
-
-    private void SelectRandomPatternPreset() 
-    {
-        int index = UnityEngine.Random.Range(0, _activePresetPatterns.Count);
-
-        SetCurrentPattern(index);
-
-        if (_debugMessages) Debug.Log($"Selected preset pattern {index}: {string.Join(", ", _currentPattern)}");
-    }
-
-    private void SetCurrentPattern(int index) 
-    {
-        _currentPattern = new List<Note>(_activePresetPatterns[index].Notes);
-
-        int barLength = _currentPattern.Count < _beatsInBar ? _currentPattern.Count : _beatsInBar;
-
-        if (!_activePresetPatterns[index].HalfBeats && GameManager.Instance.Metronome.HalfBeatsEnabled) 
-        {
-            for (int i = _currentPattern.Count - 1; i >= 0; i--)
+            switch (_mode)
             {
-                _currentPattern.Insert(i + 1, Note.Blank);
+                case PatternMode.Random: notes = GenerateRandom(); break;
+                case PatternMode.Pool: notes = FromPreset(PickFrom(_poolIndexes)); break;
+                default: notes = FromPreset(NextOrderedIndex()); break;
             }
         }
-
-        _currentPatternLength = _halfBeats ? barLength * 2 : barLength;
+        _currentPattern = notes;
+        _currentPatternLength = notes.Count;
     }
 
-    public void SetActivePatterns(string patternIndexes) 
+    private int NextOrderedIndex()
     {
-        if (_debugMessages) Debug.Log("Setting active patterns...");
+        PatternName entry = _orderedPatterns[_orderedPatternIndex];
+        if (_orderedPatternIndex < _orderedPatterns.Count - 1) _orderedPatternIndex++;
+        return PatternPools.TryGetValue(entry, out int[] pool) ? PickFrom(pool) : (int)entry;
+    }
 
-        _activePresetPatterns.Clear();
+    private static int PickFrom(IList<int> pool) => pool[UnityEngine.Random.Range(0, pool.Count)];
 
-        MatchCollection matches = _patternSetRegex.Matches(patternIndexes);
+    private List<Note> FromPreset(int index)
+    {
+        if (index < 0 || index >= _allPresetPatterns.Count) { Debug.LogError($"Pattern {index} doesn't exist"); index = 0; }
+        Pattern p = _allPresetPatterns[index];
+        var notes = new List<Note>(p.Notes);
 
-        foreach (Match match in matches)
+        if (_halfBeats && !p.HalfBeats)
         {
-            int index = int.Parse(match.Value);
-
-            if (index == 0) OnPatternZero?.Invoke(true);
-            else OnPatternZero?.Invoke(false);
-
-            if (_debugMessages) Debug.Log($"Activating pattern: {index}");
-
-            _activePresetPatterns.Add(_allPresetPatterns[index]);
+            notes = notes.SelectMany(n => new[] { n, Note.Blank }).ToList();
         }
+
+        if (notes.Count > BarLength) notes.RemoveRange(BarLength, notes.Count - BarLength);
+        return notes;
+    }
+
+    private List<Note> GenerateRandom()
+    {
+        int min = _disableBlanks ? 1 : 0;
+        var notes = new List<Note>();
+        for (int i = 0; i < BarLength; i++) notes.Add((Note)UnityEngine.Random.Range(min, 5));
+        if (_lastSequenceNoteIsGo) notes[notes.Count - 1] = Note.Finish;
+        return notes;
+    }
+
+    public void ToggleBlankPatterns(bool toggle)
+    {
+        _blankOverride = toggle;
+        OnBlankPattern?.Invoke(toggle);
+    }
+
+    public void SetActivePatterns(string patternIndexes)
+    {
+        _poolIndexes = _patternSetRegex.Matches(patternIndexes).Cast<Match>()
+            .Select(m => int.Parse(m.Value))
+            .Where(i => i >= 0 && i < _allPresetPatterns.Count).ToList();
+        if (_poolIndexes.Count == 0) _poolIndexes = DefaultPool();
+        _mode = PatternMode.Pool;
+    }
+
+    private List<int> DefaultPool()
+    {
+        return new List<int> { 1, 2, 3, 4, 5, 6 };
     }
 }
