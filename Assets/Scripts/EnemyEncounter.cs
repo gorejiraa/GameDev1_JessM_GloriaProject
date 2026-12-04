@@ -114,16 +114,6 @@ public class EnemyEncounter : MonoBehaviour
         }
     }
 
-    private void OnCounterStart() 
-    {
-    
-    }
-
-    private void OnCounterEnd() 
-    {
-    
-    }
-
     private void DemoBeatPassed() 
     {
         foreach (NoteActionDetails noteAction in NoteActions)

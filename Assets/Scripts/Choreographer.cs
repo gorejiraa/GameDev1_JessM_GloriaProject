@@ -43,12 +43,9 @@ public class Choreographer : MonoBehaviour
     [SerializeField] private PresetPatternList _patternList;
 
     private List<Pattern> _allPresetPatterns;
-    private List<Pattern> _activePresetPatterns;
     private List<Note> _currentPattern;
     private List<PatternName> _orderedPatterns;
-    private bool _specificPatterns;
     private int _orderedPatternIndex;
-    private bool _onBlanks;
 
     private PatternMode _mode = PatternMode.Random;
     private List<int> _poolIndexes = new List<int>();
@@ -102,14 +99,12 @@ public class Choreographer : MonoBehaviour
         _currentPatternLength = _beatsInBar;
         _halfBeats = track.HalfBeatsEnabled;
         _orderedPatterns = track.OrderedPatterns;
-        _specificPatterns = track.OrderedPatterns.Count > 0 ? true : false;
         
 
         _mode = (track.OrderedPatterns != null && track.OrderedPatterns.Count > 0) ? PatternMode.Ordered
               : (track.RandomPatterns || _allPresetPatterns.Count == 0) ? PatternMode.Random
               : PatternMode.Pool;
         _poolIndexes = DefaultPool();
-        _activePresetPatterns = _allPresetPatterns.ToList();
 
         _nextDemoBeat = _halfBeats ? (track.GameplayStartBeat * 2) + 1 : track.GameplayStartBeat + 1;
         _nextListenBeat = _nextDemoBeat;
