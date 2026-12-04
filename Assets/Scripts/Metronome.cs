@@ -45,9 +45,12 @@ public class Metronome : MonoBehaviour
             OnBeatWindowOpened?.Invoke(); 
             OnBeatWindowOpenedWithBeat?.Invoke(beat);
             _activeBeat = _audio.ActiveBeat;
-            LoopCheck(beat);
         };
-        _audio.Passed += () => OnBeatPassed?.Invoke();
+        _audio.Passed += () =>
+        {
+            OnBeatPassed?.Invoke();
+            LoopCheck(_audio.ActiveBeat);
+        };
         _audio.Closed += () => OnBeatWindowClosed?.Invoke();
         _judge.Opened += beat => OnJudgeWindowOpened?.Invoke(beat);
         _judge.Passed += () => OnJudgeBeatPassed?.Invoke();
@@ -122,16 +125,12 @@ public class Metronome : MonoBehaviour
 
     private void LoopCheck(int beat) 
     {
-        if (_loopRegionEndBeat == 0 || _loopRegionStartBeat == 0) return;
+        if (_loopRegionEndBeat <= _loopRegionStartBeat) return;
+        if (beat < _loopRegionEndBeat + 1 + _beatLoopOffset) return;
 
-        if (beat >= _loopRegionEndBeat + _beatLoopOffset) 
-        {
-            if (_debugMessages) Debug.Log($"Beat: {beat} vs Loop Time: {_loopRegionEndBeat + _beatLoopOffset} (LoopEnd {_loopRegionEndBeat} + LoopOffset {_beatLoopOffset}");
-
-            _beatLoopOffset += _loopRegionEndBeat - _loopRegionStartBeat;
-
-            SetSongTimeAtBeat(_loopRegionStartBeat);
-        }
+        double overshootMs = _music.SongTimeInMilliseconds() - BeatTimeMs(beat);
+        _beatLoopOffset += _loopRegionEndBeat - _loopRegionStartBeat;
+        _music.AudioSource.time = (float)((BeatTimeMs(_loopRegionStartBeat + 1) + overshootMs) / 1000.0);
     }
 
     public void SetSongTimeAtBeat(int beat) 

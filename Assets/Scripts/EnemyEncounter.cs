@@ -13,11 +13,16 @@ public class EnemyEncounter : MonoBehaviour
 
     [Header("Animation Details")]
     public Sprite DefaultSprite;
+    public Sprite HurtSprite;
     public List<NoteActionDetails> NoteActions;
     public List<AudioClip> TakeDamageSounds;
     [SerializeField] private float _spriteAnimationTime = 0.4f;
     [SerializeField] private bool _matchAnimationTimerToTimingWindow = false;
     [SerializeField] private float _spriteAnimationSlideDistance;
+    [SerializeField] private float _damagePushDistance = 1f;
+    [SerializeField] private float _damageFlickerTime = 0.15f;
+    private bool _downed;
+    private float _damageTimer = 0f;
 
     [Header("Song Details")]
     public Track EncounterTrack;
@@ -71,11 +76,30 @@ public class EnemyEncounter : MonoBehaviour
             float distancePercentage = _spriteTimer / _spriteAnimationTime;
             transform.localPosition = _basePosition + _slideDirection * (Mathf.Sin(distancePercentage * Mathf.PI) * _spriteAnimationSlideDistance);
         }
-        else if (_spriteTimerActive && _spriteTimer < -_spriteAnimationTime) ResetSprite();
+        else if (_spriteTimerActive && _spriteTimer < -_spriteAnimationTime)
+        {
+            if (!_downed) ResetSprite();
+            else 
+            {
+                _spriteTimerActive = false;
+                transform.localPosition = _basePosition;
+            }
+        }
+
+        if (_damageTimer > 0f)
+        {
+            _damageTimer -= Time.deltaTime;
+            if (_damageTimer <= 0f)
+            {
+                ToggleDamageFlash(false);
+            }
+        }
     }
 
     private void DemoBeat(int beat) 
     {
+        if (_downed) return;
+
         _beatToCue = beat;
 
         foreach (NoteActionDetails noteAction in NoteActions) 
@@ -117,6 +141,12 @@ public class EnemyEncounter : MonoBehaviour
         _spriteTimerActive = true;
     }
 
+    private void ToggleDamageFlash(bool toggle)
+    {
+        if (toggle) _spriteRenderer.color = Color.red;
+        else _spriteRenderer.color = Color.white;
+    }
+
     private void SetSlideDirection(Note note) 
     {
         switch (note) 
@@ -151,10 +181,32 @@ public class EnemyEncounter : MonoBehaviour
             _audioSource.PlayOneShot(TakeDamageSounds[i]);
         }
 
+        float randX = UnityEngine.Random.Range(-_damagePushDistance, _damagePushDistance);
+        float randY = UnityEngine.Random.Range(-_damagePushDistance, _damagePushDistance);
+        _spriteTimerActive = true;
+        _slideDirection = new Vector2(randX, randY);
+        _spriteTimer = _damageFlickerTime;
+
+        _damageTimer = _damageFlickerTime;
+        ToggleDamageFlash(true);
+
         Health.TakeDamage(damage);
         OnEnemyHealthChange?.Invoke(Health);
 
         if (Health.Empty) OnEnemyHealthEmpty?.Invoke();
+    }
+
+    private void OnCounterStart() 
+    {
+        _spriteRenderer.sprite = HurtSprite;
+        _downed = true;
+    }
+
+    private void OnCounterEnd() 
+    {
+        _spriteRenderer.sprite = DefaultSprite;
+        _spriteTimerActive = false;
+        _downed = false;
     }
 
     private void LoseHealthOnSuccessfulPlayerSequence(bool successfulSequence) 

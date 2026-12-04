@@ -3216,7 +3216,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &238990218816740
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3229,9 +3229,9 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 8651153673672493532}
   - {fileID: 2125802611281062566}
   - {fileID: 136165279063974582}
-  - {fileID: 8651153673672493532}
   - {fileID: 323998315897533082}
   - {fileID: 9099748699560076451}
   m_Father: {fileID: 5473874141442631130}
@@ -4032,6 +4032,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   _perfectRange: 30
   _greatRange: 80
+  _counterWindowOpen: 0
+  CounterActive: 0
   _hitSuccessSound: {fileID: 8300000, guid: 165247dfaa8e32443894d11bea44a47d, type: 3}
   _hitFailureSound: {fileID: 8300000, guid: 00b27680df0dc7f41acc1476bb0bbef4, type: 3}
   _nextCorrectInput: 0
@@ -4160,7 +4162,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2145336977057973552}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -4169,7 +4171,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -232.55, y: 126}
+  m_AnchoredPosition: {x: -232.55, y: 125.999985}
   m_SizeDelta: {x: 51.7083, y: 36.795}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6752992573809412340
@@ -5219,6 +5221,8 @@ MonoBehaviour:
   BeatsInBar: 8
   TimingWindowMargin: 80
   HalfBeatsEnabled: 0
+  _debugMessages: 0
+  _activeBeat: 0
   _beatDurationMs: 0
   _bufferTimeMs: 50
 --- !u!1 &2829986206579916648
@@ -5606,6 +5610,9 @@ MonoBehaviour:
     Sprite: {fileID: 1214736979298526842, guid: 30e1332f80fab224f9782fa000f9aea3, type: 3}
   - Name: tutorial
     Sprite: {fileID: -4591193824254702024, guid: 30e1332f80fab224f9782fa000f9aea3, type: 3}
+  _debugMessages: 0
+  _autoContinue: 0
+  _progressAfterAudio: 0
 --- !u!82 &6908686730751325964
 AudioSource:
   m_ObjectHideFlags: 0
@@ -6476,6 +6483,7 @@ MonoBehaviour:
   TutorialManager: {fileID: 2668761635591706034}
   SongSelectMenu: {fileID: 3162608417309628367}
   AudioManager: {fileID: 0}
+  CameraAnimator: {fileID: 0}
   Counter: {fileID: 0}
   PlayerStatus: {fileID: 0}
   Enemy: {fileID: 0}
@@ -7517,7 +7525,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4477387231106405688}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0

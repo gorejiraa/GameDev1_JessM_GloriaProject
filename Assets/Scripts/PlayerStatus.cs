@@ -38,7 +38,7 @@ public class PlayerStatus : MonoBehaviour
             _damageTimer -= Time.deltaTime;
             if (_damageTimer <= 0f) 
             {
-                ToggleDamageVisual(false);
+                ToggleDamageFlash(false);
             }
         }
     }
@@ -61,10 +61,10 @@ public class PlayerStatus : MonoBehaviour
         }
 
         _damageTimer = _damageFlickerTime;
-        ToggleDamageVisual(true);
+        ToggleDamageFlash(true);
     }
 
-    private void ToggleDamageVisual(bool toggle) 
+    private void ToggleDamageFlash(bool toggle) 
     {
         if (toggle) _spriteRenderer.color = Color.red;
         else _spriteRenderer.color = Color.white;

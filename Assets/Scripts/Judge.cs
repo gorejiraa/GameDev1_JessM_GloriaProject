@@ -38,14 +38,12 @@ public class Judge : MonoBehaviour
     private bool _ranValidation = false;
     private bool _successfulSequence = true;
 
-    private bool _windowOpen;
     private bool _counterAvailable;
     [SerializeField] private bool _counterWindowOpen;
     private bool _counterPressed;
-    private bool _counterActive;
+    public bool CounterActive;
     private bool _counterBeatLive;
     private bool _counterBeatHit;
-    private int _halfBeatCounter;
 
     [Header("Audio")]
     [SerializeField] private AudioClip _hitSuccessSound;
@@ -83,23 +81,16 @@ public class Judge : MonoBehaviour
     private void OnWindowOpened(int beat)
     {
         _counterAvailable = GameManager.Instance.Counter.IsFull;
-        _windowOpen = true;
         _counterPressed = false;
         _targetBeat = beat;
-        if (_counterAvailable && beat == _phaseFirstBeat - 1 && beat <= _phaseFirstBeat) _counterWindowOpen = true;
 
         int i = beat - _phaseFirstBeat;
 
         Note note = (i >= 0 && i < _phase.Count) ? _phase[i] : Note.Blank;
 
-        if (_counterActive && beat >= _phaseFirstBeat)
+        if (CounterActive && beat >= _phaseFirstBeat)
         {
-            if (GameManager.Instance.Metronome.HalfBeatsEnabled) 
-            {
-                _halfBeatCounter++;
-
-                if (_halfBeatCounter % 2 != 1) return;
-            }
+            if (GameManager.Instance.Metronome.HalfBeatsEnabled && ((beat - _phaseFirstBeat) % 2 != 0)) return;
 
             OnCounterWindowOpen?.Invoke();
             SetNextInput(0);
@@ -113,15 +104,13 @@ public class Judge : MonoBehaviour
 
     private void OnWindowClosed()
     {
-        _windowOpen = false;
-
-        if (_counterWindowOpen && _targetBeat == _phaseFirstBeat + 1)
+        if (_counterWindowOpen && _targetBeat == _phaseFirstBeat)
         {
             _counterWindowOpen = false;
             _counterAvailable = false;
         }
 
-        if (_counterActive)
+        if (CounterActive)
         {
             //if (GameManager.Instance.Metronome.HalfBeatsEnabled && _halfBeatCounter % 2 != 1) return;
 
@@ -131,8 +120,7 @@ public class Judge : MonoBehaviour
 
             if (_targetBeat - _phaseFirstBeat == _phase.Count - 1)
             {
-                _counterActive = false;
-                _halfBeatCounter = 0;
+                CounterActive = false;
                 OnCounterEnded?.Invoke();
             }
             return;
@@ -167,9 +155,10 @@ public class Judge : MonoBehaviour
 
     private void ReceiveCounterPress(double inputTime)
     {
-        if (!_counterWindowOpen || _counterPressed) return;
+        if (!_counterWindowOpen || _counterPressed || CounterActive) return;
+        _counterWindowOpen = false;
         _counterPressed = true;
-        _counterActive = true;
+        CounterActive = true;
         _counterAvailable = false;
         _successfulSequence = true;
         OnCounterStarted?.Invoke();
@@ -191,7 +180,7 @@ public class Judge : MonoBehaviour
 
     public void ReceiveInput(int input, double inputTime)
     {
-        if (_counterActive) { HandleCounterInput(inputTime); return; }
+        if (CounterActive) { HandleCounterInput(inputTime); return; }
 
         if (!_inputReceived) 
         {
@@ -259,13 +248,11 @@ public class Judge : MonoBehaviour
         _ranValidation = false;
         _phase = new List<Note>();
 
-        _windowOpen = false;
         _counterAvailable = false;
         _counterWindowOpen = false;
         _counterPressed = false;
-        _counterActive = false;
+        CounterActive = false;
         _counterBeatLive = false;
         _counterBeatHit = false;
-        _halfBeatCounter = 0;
     }
 }
