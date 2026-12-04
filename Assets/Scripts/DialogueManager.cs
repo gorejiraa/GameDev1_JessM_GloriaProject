@@ -132,6 +132,8 @@ public class DialogueManager : MonoBehaviour
 
     public void InitiateDialogue(List<VoicedDialogue> dialogue) 
     {
+        _dialogueText.text = "";
+
         foreach (VoicedDialogue line in dialogue) 
         {
             _dialogueQueue.Enqueue(line);

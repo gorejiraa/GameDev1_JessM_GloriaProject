@@ -24,7 +24,7 @@ public class Choreographer : MonoBehaviour
     private static readonly Dictionary<PatternName, int[]> PatternPools = new Dictionary<PatternName, int[]>
     {
         { PatternName.RandomEasy, new[] { 1, 2, 3, 4, 5, 6 } },
-        { PatternName.RandomHalfbeat, new[] { 7, 8, 9 } },
+        { PatternName.RandomHalfbeat, new[] { 7, 8, 9, 10 } },
     };
 
     public static event Action<int> OnBeatDemo;

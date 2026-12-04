@@ -21,8 +21,8 @@ MonoBehaviour:
   GameplayStartBeat: 16
   BeatsInBar: 8
   HalfBeatsEnabled: 0
-  LoopRegionStartBeat: 0
-  LoopRegionEndBeat: 0
+  LoopRegionStartBeat: 224
+  LoopRegionEndBeat: 480
   EnemyHealth: 100
   PlayerHealth: 10
   Tutorial: 0
