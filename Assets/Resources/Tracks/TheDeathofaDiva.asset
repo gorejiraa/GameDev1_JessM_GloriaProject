@@ -32,7 +32,7 @@ MonoBehaviour:
   - Time: 100
     Dialogue:
     - Text: '[pause][s="you"]...'
-      Audio: {fileID: 8300000, guid: 6b3d371e9648ceb4c9cb5315d3a88d68, type: 3}
+      Audio: {fileID: 8300000, guid: 8ac873fd2ba988b4ebda709b7a8be74d, type: 3}
     - Text: '[s="gloria"]Oh, sweetheart!!! How are you still standing?'
       Audio: {fileID: 8300000, guid: 663b7af8376c8ee4cb1df58b0d433302, type: 3}
     - Text: '[s="you"]You sound disappointed by that, gloria.'
