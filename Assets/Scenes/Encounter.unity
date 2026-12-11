@@ -2076,7 +2076,7 @@ PrefabInstance:
     - target: {fileID: 1268343128465528568, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -7516342049021962738, guid: d66c4ca0745151e4ba80f69d5e3ec58b, type: 3}
+      objectReference: {fileID: 1567005646115126449, guid: b1680d01432eb8d42bff41da32738063, type: 3}
     - target: {fileID: 1277679284982371288, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: -0.0000076293945
@@ -2123,7 +2123,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1553175592532109342, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 81
+      value: 74
       objectReference: {fileID: 0}
     - target: {fileID: 1660541861142554435, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -3800,7 +3800,7 @@ PrefabInstance:
     - target: {fileID: 6196883135602493327, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: _titleScreenMusic
       value: 
-      objectReference: {fileID: 8300000, guid: 8636d72869b01b64ca7c3509dfb9fcec, type: 3}
+      objectReference: {fileID: 8300000, guid: 4a55cca4867a4434bbd1de7c65307852, type: 3}
     - target: {fileID: 6208755657944782568, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_Type
       value: 0
@@ -4723,11 +4723,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8750353767832567968, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 6.9
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8750353767832567968, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -9.4
+      value: -13.757
       objectReference: {fileID: 0}
     - target: {fileID: 8836832888218149842, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: m_Name

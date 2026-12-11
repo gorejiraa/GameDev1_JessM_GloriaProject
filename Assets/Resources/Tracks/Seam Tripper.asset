@@ -34,40 +34,43 @@ MonoBehaviour:
     - Text: '[s="gloria"][pause]Well, well, WELL! What a curious little predicament
         we''ve found ourselves in!'
       Audio: {fileID: 8300000, guid: 448c119f9fc13f341bc5eb6dd16c08ee, type: 3}
+    - Text: '[s="gloria"][resume][s="gloria"][pause]Well, well, WELL! What a curious
+        little predicament we''ve found ourselves in!'
+      Audio: {fileID: 8300000, guid: 551f5638864af0a4484896a06ddce544, type: 3}
     - Text: '[s="gloria"]I simply must say, you have got such the interesting little
         world in here!'
-      Audio: {fileID: 8300000, guid: 551f5638864af0a4484896a06ddce544, type: 3}
-    - Text: '[s="you"]It''s not mine'
       Audio: {fileID: 8300000, guid: 1edab1205b9723c4c8b0859469267152, type: 3}
+    - Text: '[s="you"]It''s not mine'
+      Audio: {fileID: 8300000, guid: 13a20d0f9e74f254192f4c2608d4fe88, type: 3}
     - Text: '[s="gloria"]Oh, don''t be modest! I''m sure you have had a hand in its
         creation somewhere!'
-      Audio: {fileID: 8300000, guid: 13a20d0f9e74f254192f4c2608d4fe88, type: 3}
-    - Text: '[s="you"]I really haven''t'
       Audio: {fileID: 8300000, guid: 93e81539996c9a64d9f1a5deddfab09a, type: 3}
+    - Text: '[s="you"]I really haven''t'
+      Audio: {fileID: 8300000, guid: 9594add2f5f5ef24da11165e5a2f07ec, type: 3}
     - Text: "[s=\"gloria\"]Well, that's rather concerning, actually\u2026"
-      Audio: {fileID: 8300000, guid: a9bad410b35ec4740b47a0e2630b5c34, type: 3}
-    - Text: '[s="you"]Can you ever give it a rest?'
       Audio: {fileID: 8300000, guid: a8a2cdef480d47e4296e1806347a9e86, type: 3}
-    - Text: '[s="gloria"]REST?! '
+    - Text: '[s="you"]Can you ever give it a rest?'
       Audio: {fileID: 8300000, guid: 9acd9851d71160346a82ce1088cee03f, type: 3}
-    - Text: "[s=\"gloria\"]Darling, don\u2019t be so SILLY!"
+    - Text: '[s="gloria"]REST?! '
       Audio: {fileID: 8300000, guid: 93953bfdacba396479e20ec15e210914, type: 3}
+    - Text: "[s=\"gloria\"]Darling, don\u2019t be so SILLY!"
+      Audio: {fileID: 8300000, guid: fb6bbd39a88c6dc4f87fa8aff993c9fb, type: 3}
     - Text: '[s="gloria"]We are in the middle of a perfectly wonderful production
         and you want an INTERMISSION?'
-      Audio: {fileID: 8300000, guid: fb6bbd39a88c6dc4f87fa8aff993c9fb, type: 3}
-    - Text: '[s="you"]I want you to stop trying to attack me actually'
       Audio: {fileID: 8300000, guid: 28c6a3f2b0dc61649abdf9ed86df75a7, type: 3}
-    - Text: '[s="gloria"]Oh, don''t be such a spoilsport!'
+    - Text: '[s="you"]I want you to stop trying to attack me actually'
       Audio: {fileID: 8300000, guid: b180acd99bad5b440bba17a3bb0a8842, type: 3}
-    - Text: '[s="gloria"]WHERE is your sense of whimsy and wonder?'
+    - Text: '[s="gloria"]Oh, don''t be such a spoilsport!'
       Audio: {fileID: 8300000, guid: 4e6b351171e3b9b47a50b3589ea26e50, type: 3}
-    - Text: '[s="gloria"]Besides, I haven''t even shown you my best trick yet!'
+    - Text: '[s="gloria"]WHERE is your sense of whimsy and wonder?'
       Audio: {fileID: 8300000, guid: 161e80cd6e7068c42abe8bab0d8e3e53, type: 3}
-    - Text: '[s="gloria"]HA'
+    - Text: '[s="gloria"]Besides, I haven''t even shown you my best trick yet!'
       Audio: {fileID: 8300000, guid: bd86a08581de3034cbdcacc7298ce69d, type: 3}
-    - Text: '[s="gloria"]OHHOHOHOO! '
+    - Text: '[s="gloria"]HA'
       Audio: {fileID: 8300000, guid: 81198c5f8540a52498dbcd246841ca60, type: 3}
-    - Text: '[s="gloria"]HA HA HA'
+    - Text: '[s="gloria"]OHHOHOHOO! '
       Audio: {fileID: 8300000, guid: 2c7141f018758b54b84ffc8fe6daea10, type: 3}
-    - Text: '[s="gloria"][resume]OH, you''re going to LOVE this!!'
+    - Text: '[s="gloria"]HA HA HA'
       Audio: {fileID: 8300000, guid: 44a3a40da91c46b4cb4a39ee9921fa0d, type: 3}
+    - Text: '[s="gloria"][resume]OH, you''re going to LOVE this!!'
+      Audio: {fileID: 8300000, guid: c17c3fd97451a8d4eb1f3a6a1dca5f0d, type: 3}
