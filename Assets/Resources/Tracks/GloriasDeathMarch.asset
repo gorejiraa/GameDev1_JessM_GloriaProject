@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74dedcd54da02394a892896cb1029da0, type: 3}
+  m_Name: GloriasDeathMarch
+  m_EditorClassIdentifier: Assembly-CSharp::Track
+  Name: Gloria's Death March
+  Difficulty: 1
+  Song: {fileID: 8300000, guid: 3a00a11e7947cea4fbc9d028cc00966e, type: 3}
+  BPM: 120
+  Subtitle: 
+  Offset: 0
+  GameplayStartBeat: 0
+  BeatsInBar: 8
+  HalfBeatsEnabled: 0
+  LoopRegionStartBeat: 0
+  LoopRegionEndBeat: 0
+  EnemyHealth: 10
+  PlayerHealth: 5
+  Tutorial: 0
+  RandomPatterns: 1
+  OrderedPatterns: 01000000020000000300000001000000040000000200000003000000050000000600000002000000070000000100000004000000030000000800000005000000060000000200000007000000040000000900000003000000080000000f00000006000000090000000e00000004000000070000000a000000080000000d0000000f000000110000000e00000013000000
+  Dialogue:
+  - Time: 0
+    Dialogue:
+    - Text: '[s="gloria"]Well, well, well...'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]Look what the cat dragged in!'
+      Audio: {fileID: 0}
+    - Text: '[s="you"]...'
+      Audio: {fileID: 8300000, guid: a2c2c696e45b10c42be4f4472f6a0f0a, type: 3}
+    - Text: '[s="gloria"]Look what the cat dragged in!'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]Oh, DARLING!! Where are my manners?'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]Gloria, at your service! Star of the show, mistress of ceremonies,
+        and your gracious hostess for this evening''s entertainment, OHOHOHO!'
+      Audio: {fileID: 0}
+    - Text: '[s="you"]What is this place? '
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]My stage, naturally!  '
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]And you''ve been terribly rude, arriving without an invitation.. '
+      Audio: {fileID: 0}
+    - Text: '[s="you"]I need to get out of here'
+      Audio: {fileID: 0}
+    - Text: '[s="you"]...'
+      Audio: {fileID: 8300000, guid: 8ac873fd2ba988b4ebda709b7a8be74d, type: 3}
+    - Text: '[s="gloria"]Oh, sweetheart...'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]You haven''t even heard the music yet!'
+      Audio: {fileID: 0}
+    - Text: '[s="gloria"]Now, shall we give them a show MY LITTLE STAR?'
+      Audio: {fileID: 0}

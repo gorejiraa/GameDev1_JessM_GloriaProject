@@ -16,8 +16,16 @@ public enum PatternName
     J_Whiplash,
     K_Barrage,
     L_GrandFinale,
+    M_DirectionalSweeps,
+    N_ReverseWaltz,
+    O_VerticalWaltz,
+    P_FinalStraw,
+    Q_BrokenWaltz,
+    R_HatTrick,
+    S_CurtainCallShimmy,
     RandomEasy = 101,
     RandomHalfbeat = 102
+ 
 }
 
 [CreateAssetMenu(fileName = "PresetPatternList", menuName = "Scriptable Objects/PresetPatternList")]
