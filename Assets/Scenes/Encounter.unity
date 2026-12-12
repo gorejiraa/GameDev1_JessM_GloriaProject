@@ -3013,7 +3013,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3162608417309628367, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: Songs.Array.size
-      value: 11
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 3162608417309628367, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: _impossibleColor.b
@@ -3066,9 +3066,13 @@ PrefabInstance:
     - target: {fileID: 3162608417309628367, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: 'Songs.Array.data[9]'
       value: 
-      objectReference: {fileID: 11400000, guid: ae101579b19e60a46b56045f7f8baddc, type: 2}
+      objectReference: {fileID: 11400000, guid: 32f03fd76cb122c4cbefef1c24560ec0, type: 2}
     - target: {fileID: 3162608417309628367, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
       propertyPath: 'Songs.Array.data[10]'
+      value: 
+      objectReference: {fileID: 11400000, guid: ae101579b19e60a46b56045f7f8baddc, type: 2}
+    - target: {fileID: 3162608417309628367, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
+      propertyPath: 'Songs.Array.data[11]'
       value: 
       objectReference: {fileID: 11400000, guid: 8f88ca487b3716d41be476464a222df2, type: 2}
     - target: {fileID: 3195848837819076265, guid: 06f749fc0af71504bae395f3619361b3, type: 3}
