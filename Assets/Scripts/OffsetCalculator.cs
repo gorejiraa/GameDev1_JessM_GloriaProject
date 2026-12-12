@@ -33,13 +33,6 @@ public class OffsetCalculator : MonoBehaviour
     private int _tempVisualOffset = 0;
     private int _noteSpawnIndex = 0;
 
-    private void OnEnable()
-    {
-        
-
-        Debug.Log("offset calculator enabled");
-    }
-
     private void OnDisable()
     {
         Metronome.OnJudgeBeatPassed -= FlashImage;

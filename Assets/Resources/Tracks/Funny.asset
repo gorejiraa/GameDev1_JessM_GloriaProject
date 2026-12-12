@@ -12,9 +12,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 74dedcd54da02394a892896cb1029da0, type: 3}
   m_Name: Funny
   m_EditorClassIdentifier: Assembly-CSharp::Track
+  Name: 
+  Difficulty: 0
   Song: {fileID: 8300000, guid: 75340e39e319a484d8cac2511d06009f, type: 3}
   BPM: 120
+  Subtitle: 
   Offset: 0
   GameplayStartBeat: 16
   BeatsInBar: 8
   HalfBeatsEnabled: 0
+  LoopRegionStartBeat: 0
+  LoopRegionEndBeat: 0
+  EnemyHealth: 10
+  PlayerHealth: 10
+  Tutorial: 0
+  RandomPatterns: 1
+  OrderedPatterns: 
+  Dialogue: []

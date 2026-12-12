@@ -57,7 +57,6 @@ public class EnemyEncounter : MonoBehaviour
         Metronome.OnBeatPassed += DemoBeatPassed;
         CounterAttack.OnCounterDamage += TakeDamage;
         GameManager.ResetGameState += ResetState;
-        Choreographer.OnBlankPattern += ToggleInvincibility;
         Judge.OnCounterStarted += OnCounterStart;
         Judge.OnCounterEnded += OnCounterEnd;
 
@@ -199,13 +198,6 @@ public class EnemyEncounter : MonoBehaviour
         _downed = false;
     }
 
-    private void LoseHealthOnSuccessfulPlayerSequence(bool successfulSequence) 
-    {
-        if (!successfulSequence) return;
-
-        TakeDamage(1);
-    }
-
     private void SpawnAttackProjectile(int targetBeat, Note note, int orderInQueue) 
     {
         AnimatorOverrideController anim = null;
@@ -249,10 +241,6 @@ public class EnemyEncounter : MonoBehaviour
         _spriteTimer = 0f;
         _beatToCue = 0;
         _invincible = false;
-    }
-
-    private void ToggleInvincibility(bool toggle) 
-    {
-        _invincible = toggle;
+        _downed = false;
     }
 }
