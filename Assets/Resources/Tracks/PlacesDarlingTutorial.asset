@@ -24,7 +24,7 @@ MonoBehaviour:
   LoopRegionStartBeat: 0
   LoopRegionEndBeat: 336
   EnemyHealth: 99999
-  PlayerHealth: 99999
+  PlayerHealth: 10
   Tutorial: 1
   RandomPatterns: 0
   OrderedPatterns: 

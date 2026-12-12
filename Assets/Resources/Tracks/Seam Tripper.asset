@@ -23,19 +23,18 @@ MonoBehaviour:
   HalfBeatsEnabled: 0
   LoopRegionStartBeat: 160
   LoopRegionEndBeat: 400
-  EnemyHealth: 100
-  PlayerHealth: 5
+  EnemyHealth: 80
+  PlayerHealth: 10
   Tutorial: 0
   RandomPatterns: 0
   OrderedPatterns: 010000000200000003000000010000000400000002000000050000000400000006000000020000000300000005000000010000000600000004000000060000000500000004000000060000000300000005000000020000000600000004000000050000000600000004000000050000000600000003000000060000000500000004000000060000000600000002000000050000000100000003000000040000000200000005000000060000000400000006000000
   Dialogue:
   - Time: 92
     Dialogue:
-    - Text: '[s="gloria"][pause]Well, well, WELL! What a curious little predicament
-        we''ve found ourselves in!'
+    - Text: '[s="gloria"][pause]Well, well, WELL!'
       Audio: {fileID: 8300000, guid: 448c119f9fc13f341bc5eb6dd16c08ee, type: 3}
-    - Text: '[s="gloria"][resume][s="gloria"][pause]Well, well, WELL! What a curious
-        little predicament we''ve found ourselves in!'
+    - Text: '[s="gloria"][s="gloria"]What a curious little predicament we''ve found
+        ourselves in!'
       Audio: {fileID: 8300000, guid: 551f5638864af0a4484896a06ddce544, type: 3}
     - Text: '[s="gloria"]I simply must say, you have got such the interesting little
         world in here!'

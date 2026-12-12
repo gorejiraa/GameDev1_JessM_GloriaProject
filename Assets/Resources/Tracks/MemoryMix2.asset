@@ -16,12 +16,15 @@ MonoBehaviour:
   Difficulty: 0
   Song: {fileID: 8300000, guid: 3d7ad3daac804fb49bffb40084514249, type: 3}
   BPM: 138
+  Subtitle: 
   Offset: 0
   GameplayStartBeat: 16
   BeatsInBar: 8
   HalfBeatsEnabled: 0
+  LoopRegionStartBeat: 0
+  LoopRegionEndBeat: 0
   EnemyHealth: 10
-  PlayerHealth: 5
+  PlayerHealth: 10
   Tutorial: 0
   RandomPatterns: 1
   OrderedPatterns: 
