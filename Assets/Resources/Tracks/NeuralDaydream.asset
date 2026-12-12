@@ -41,10 +41,10 @@ MonoBehaviour:
       Audio: {fileID: 8300000, guid: e0b5d00f6ab551441aaad3d2083eb584, type: 3}
   - Time: 100
     Dialogue:
-    - Text: '[s="gloria"]But have you ever wondered why dreams never make any sense?'
-      Audio: {fileID: 8300000, guid: a6f0693339f51cb4bb3cdaa0cb4dc746, type: 3}
     - Text: "[s=\"gloria\"][pause]Just a thought I had my dear\u2026 "
       Audio: {fileID: 8300000, guid: 8a7df48d95be4de49ae4f4b72540ff80, type: 3}
+    - Text: '[s="gloria"]But have you ever wondered why dreams never make any sense?'
+      Audio: {fileID: 8300000, guid: a6f0693339f51cb4bb3cdaa0cb4dc746, type: 3}
     - Text: "[s=\"you\"]I can\u2019t say I spend much time thinking about it"
       Audio: {fileID: 8300000, guid: 689ba3bc1b569a14fa0d31763af188f0, type: 3}
     - Text: '[s="gloria"]A staircase made of jelly! A fish wearing a waistcoat! OOHOHOH
