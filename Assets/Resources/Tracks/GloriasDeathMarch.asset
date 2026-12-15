@@ -16,7 +16,7 @@ MonoBehaviour:
   Difficulty: 0
   Song: {fileID: 8300000, guid: 3a00a11e7947cea4fbc9d028cc00966e, type: 3}
   BPM: 120
-  Subtitle: 
+  Subtitle: By gorejiraa
   Offset: 0
   GameplayStartBeat: 16
   BeatsInBar: 8
@@ -31,32 +31,7 @@ MonoBehaviour:
   Dialogue:
   - Time: 0
     Dialogue:
-    - Text: '[s="gloria"]Well, well, well...'
-      Audio: {fileID: 0}
-    - Text: '[s="gloria"]Look what the cat dragged in!'
-      Audio: {fileID: 0}
     - Text: '[s="you"]...'
       Audio: {fileID: 8300000, guid: a2c2c696e45b10c42be4f4472f6a0f0a, type: 3}
-    - Text: '[s="gloria"]Look what the cat dragged in!'
-      Audio: {fileID: 0}
-    - Text: '[s="gloria"]Oh, DARLING!! Where are my manners?'
-      Audio: {fileID: 0}
-    - Text: '[s="gloria"]Gloria, at your service! Star of the show, mistress of ceremonies,
-        and your gracious hostess for this evening''s entertainment, OHOHOHO!'
-      Audio: {fileID: 0}
-    - Text: '[s="you"]What is this place? '
-      Audio: {fileID: 0}
-    - Text: '[s="gloria"]My stage, naturally!  '
-      Audio: {fileID: 0}
-    - Text: '[s="gloria"]And you''ve been terribly rude, arriving without an invitation.. '
-      Audio: {fileID: 0}
-    - Text: '[s="you"]I need to get out of here'
-      Audio: {fileID: 0}
-    - Text: '[s="you"]...'
+    - Text: '[s="gloria"]...'
       Audio: {fileID: 8300000, guid: 8ac873fd2ba988b4ebda709b7a8be74d, type: 3}
-    - Text: '[s="gloria"]Oh, sweetheart...'
-      Audio: {fileID: 0}
-    - Text: '[s="gloria"]You haven''t even heard the music yet!'
-      Audio: {fileID: 0}
-    - Text: '[s="gloria"]Now, shall we give them a show MY LITTLE STAR?'
-      Audio: {fileID: 0}

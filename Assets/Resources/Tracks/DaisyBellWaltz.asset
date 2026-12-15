@@ -16,7 +16,7 @@ MonoBehaviour:
   Difficulty: 2
   Song: {fileID: 8300000, guid: 8f48a851a4e32b54c993ab05b85b59d1, type: 3}
   BPM: 175
-  Subtitle: 
+  Subtitle: (Remix)
   Offset: 30
   GameplayStartBeat: 54
   BeatsInBar: 6
