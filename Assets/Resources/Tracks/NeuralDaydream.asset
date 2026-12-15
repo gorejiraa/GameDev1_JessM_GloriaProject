@@ -16,7 +16,7 @@ MonoBehaviour:
   Difficulty: 0
   Song: {fileID: 8300000, guid: c286b05a0085d23469bac3b9e456e4b8, type: 3}
   BPM: 150
-  Subtitle: By SHEP
+  Subtitle: SHEP
   Offset: 60
   GameplayStartBeat: 40
   BeatsInBar: 8
